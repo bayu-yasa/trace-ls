@@ -1,0 +1,8 @@
+{
+  "ledger_head": "018e86f1412046851bfd6bb086c371ea71f2c88853f7a6f0bc1f4f18b11461fa",
+  "merkle_roots": {
+    "priority:units": "42efa3e0f61a0bd81e9df310dc0443760c2ba190059dd3bb270cacd485839554",
+    "susceptibility:cells": "b9c532df9b675851621c4724bc881d43ee568c1c4d5aa8e7ac05193787b807f9"
+  },
+  "n_blocks": 13
+}

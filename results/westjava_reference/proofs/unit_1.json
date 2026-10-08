@@ -1,0 +1,43 @@
+{
+  "how_to_verify": "trace-ls verify-proof <this file> --ledger ledger.jsonl",
+  "ledger_step": "priority",
+  "proof": [
+    [
+      "L",
+      "59b2e4e3bf0da8c67f8d91062749d4a8dfb099ab2fe5b521298650d0e77b3d4c"
+    ],
+    [
+      "R",
+      "7228361cf89b275a38d559571451161484d70dd844cd9c4e133ef232688ce90e"
+    ],
+    [
+      "R",
+      "e67ea1d3712c1599e21fa8c76c019e89a54631be31a5563cc66d47271c5b22ce"
+    ],
+    [
+      "L",
+      "504385c3912df2abe18419869e4f10a332b72f7c9e99ec7dacc317b0a8931de5"
+    ],
+    [
+      "R",
+      "512987cc23f0c246cfd0387cee18870cb6f423f784d3be15ab4321e3e79fbd68"
+    ]
+  ],
+  "record": {
+    "E_share": 0.069499,
+    "E_top": 276633.49,
+    "H_top": 0.225885,
+    "config_sha256": "322aad4362bc90f0ff2c6db5edc47751de5c14087943fe35946b9fcaba3add6a",
+    "consensus": 0.648148,
+    "priority_class": "Medium",
+    "rank": 10,
+    "score_PROM": 0.399728,
+    "score_SAW": 0.68547,
+    "score_TOPSIS": 0.684435,
+    "unit": 1,
+    "unit_name": "Bandung"
+  },
+  "root": "42efa3e0f61a0bd81e9df310dc0443760c2ba190059dd3bb270cacd485839554",
+  "root_key": "units",
+  "unit": 1
+}

@@ -1,0 +1,149 @@
+{
+  "accuracy_km_counts": {
+    "0.25": 1,
+    "0.33": 1,
+    "0.39": 2,
+    "0.43": 2,
+    "0.54": 1,
+    "0.6": 1,
+    "0.61": 1,
+    "0.74": 1,
+    "1.0": 15,
+    "1.01": 1,
+    "1.08": 1,
+    "1.14": 1,
+    "1.2": 1,
+    "1.27": 1,
+    "1.28": 1,
+    "1.38": 1,
+    "1.39": 2,
+    "1.47": 1,
+    "1.61": 1,
+    "1.86": 1,
+    "10.0": 16,
+    "100.0": 1,
+    "108.61": 1,
+    "2.03": 1,
+    "2.05": 1,
+    "2.25": 1,
+    "2.27": 1,
+    "2.38": 1,
+    "2.42": 1,
+    "2.44": 1,
+    "2.45": 1,
+    "2.46": 1,
+    "2.58": 1,
+    "2.85": 1,
+    "2.91": 1,
+    "20.05": 1,
+    "22.27": 1,
+    "25.0": 8,
+    "3.05": 1,
+    "3.13": 1,
+    "3.57": 1,
+    "3.62": 1,
+    "3.69": 1,
+    "3.86": 2,
+    "30.75": 1,
+    "31.22": 1,
+    "31.36": 1,
+    "36.31": 1,
+    "36.6": 2,
+    "4.09": 1,
+    "4.55": 1,
+    "4.61": 1,
+    "5.0": 51,
+    "5.31": 1,
+    "5.49": 1,
+    "5.51": 1,
+    "5.88": 1,
+    "50.0": 5,
+    "6.19": 1,
+    "6.53": 1,
+    "6.66": 1,
+    "6.92": 2,
+    "7.07": 1,
+    "7.15": 1,
+    "7.65": 1,
+    "7.79": 1,
+    "9.78": 1
+  },
+  "accuracy_km_quantiles": {
+    "0.25": 2.3225,
+    "0.5": 5.0,
+    "0.75": 7.72
+  },
+  "lineage_date_offset_counts": {
+    "0": 92,
+    "1": 17
+  },
+  "lineage_separation_m": {
+    "max": 0.005548342132634024,
+    "median": 0.0,
+    "n_below_1m": 109
+  },
+  "n_events_modelled": 162,
+  "n_events_retained": 163,
+  "n_lineage_links": 109,
+  "n_outside_period": 0,
+  "n_outside_study_area": 1,
+  "n_records_by_family": {
+    "GFLD": 75,
+    "NASA_COOLR": 224
+  },
+  "n_records_by_source": {
+    "NASA_GLC": 109,
+    "UGLC": 190
+  },
+  "n_records_total": 299,
+  "n_spatiotemporal_pairs": 27,
+  "near_duplicate_action": "merge",
+  "near_duplicate_scope": "cross_catalogue",
+  "source_notes": {
+    "NASA_GLC": {
+      "accuracy_unknown": 1,
+      "columns_used": {
+        "accuracy_cat": "location_accuracy",
+        "date": "event_date",
+        "fatalities": "fatality_count",
+        "injuries": "injury_count",
+        "lat": "latitude",
+        "lon": "longitude",
+        "source_id": "event_id",
+        "text": [
+          "event_title",
+          "event_description",
+          "location_description"
+        ],
+        "trigger": "landslide_trigger",
+        "type": "landslide_category"
+      },
+      "n_raw": 109
+    },
+    "UGLC": {
+      "accuracy_impute_value_km": 5.0,
+      "accuracy_imputed": 2,
+      "columns_used": {
+        "accuracy_m": "ACCURACY",
+        "date": "START DATE",
+        "date_end": "END DATE",
+        "fatalities": "FATALITIES",
+        "injuries": "INJURIES",
+        "lat": "DERIVED_LATITUDE",
+        "lon": "DERIVED_LONGITUDE",
+        "old_id": "OLD ID",
+        "reliability": "RELIABILITY",
+        "source_id": "ID",
+        "source_ref": "OLD DATASET",
+        "text": [
+          "NOTES"
+        ],
+        "trigger": "PHYSICAL FACTORS",
+        "type": "TYPE"
+      },
+      "filter": "DERIVED_PROVINCE in ['West Java']",
+      "n_before_filter": 389,
+      "n_raw": 190
+    }
+  }
+}

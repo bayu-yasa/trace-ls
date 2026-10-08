@@ -1,0 +1,35 @@
+{
+  "inputs": {
+    "criteria_matrix.csv": "bd48ed8977ea1d482926cd208736e6024c335cb2f77ca312452117acae998d98",
+    "events.csv": "103eefaa0695187d2f881c03f2897aa899957b53becbda9d675b7dbbb9ae86d6"
+  },
+  "calibrated_beta_per_sd": {
+    "slope": 0.5687730371964228,
+    "rain_map": 0.7127563266425869,
+    "rain_r3max": -0.23423319421707983,
+    "landcover": -0.32082983784758123,
+    "material": 0.19784338439605123,
+    "dist_river": 0.0017757371914532442
+  },
+  "gamma_hat": 1.2805374410573398,
+  "gamma_used": 1.2805374410573398,
+  "expert_weights": {
+    "slope": 0.356,
+    "rain_map": 0.1,
+    "rain_r3max": 0.1,
+    "landcover": 0.147,
+    "material": 0.247,
+    "dist_river": 0.05
+  },
+  "n_events": 162,
+  "n_rep": 200,
+  "n_real": 50,
+  "bg_ratio": 10,
+  "seed": 20261002,
+  "true_auc_fixed_maps": {
+    "TRUE": 0.7776910141607413,
+    "SAW-exp": 0.7251393818913573,
+    "RAIN": 0.7051448153325182
+  },
+  "radii_source": "accuracy_km of the run's harmonised events (resampled)"
+}

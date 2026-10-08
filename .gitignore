@@ -1,0 +1,8 @@
+__pycache__/
+*.egg-info/
+outputs/
+demo/
+data/*.csv
+!data/dpmd_landslide_counts.csv
+!data/dpmd_landslide_village_counts_by_year.csv
+data/*.xlsx

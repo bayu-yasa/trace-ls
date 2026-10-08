@@ -1,0 +1,170 @@
+# TRACE-LS configuration: West Java, Indonesia
+# All paths are relative to the directory from which `trace-ls run` is called
+# (normally the repository root).  Every value in this file is hashed into the
+# provenance ledger, so record the reason for any change in your lab notes.
+
+project: "TRACE-LS West Java"
+seed: 20261001
+
+paths:
+  # Earth Engine exports (gee/trace_ls_extract_westjava.js). Parts are merged on (x_m, y_m).
+  grid_parts:
+    - data/trace_ls_grid_partA_terrain_500m.csv
+    - data/trace_ls_grid_partB_rain_500m.csv
+    # Lithology from the Badan Geologi 1:100,000 geological map (GeoMap SHP per regency/city),
+    # built by scripts/prepare_lithology.py; unit scores reviewed in config/lithology_scores.csv
+    - data/trace_ls_grid_partC_litho_500m.csv
+  admin: data/trace_ls_admin_units.csv            # adm2_code, adm2_name (+ area_km2)
+  inventory:
+    # Order matters only for ties when choosing a representative record.
+    - name: NASA_GLC
+      path: data/NASA_GLC_WJ_Raw.csv               # sheet NASA_GLC_WJ_Raw saved as CSV
+      adapter: nasa_glc
+    - name: UGLC
+      path: data/UGLC_Java_Raw.csv                 # sheet UGLC_Java_Raw saved as CSV
+      adapter: uglc
+      filter: {column: DERIVED_PROVINCE, equals: ["West Java"]}   # UGLC_Java_Raw covers all of Java
+      # columns: {lon: DERIVED_LONGITUDE, lat: DERIVED_LATITUDE}  # uncomment to override detection
+  # Independent regency/city counts: DPMD Jawa Barat village landslide records 2019-2024
+  # (Open Data Jabar / Galura), summed per regency/city; see data/README.md
+  unit_counts: data/dpmd_landslide_counts.csv
+  # Code and tables that produced the inputs outside the package; hashed into the ledger
+  # so that the derivation of every input layer is part of the verifiable record.
+  sources:
+    - gee/trace_ls_extract_westjava.js         # Earth Engine extraction (parts A and B)
+    - scripts/prepare_lithology.py             # SHP -> lithology grid part C
+    - config/lithology_scores.csv              # unit -> score/group table used for part C
+  out_dir: outputs/westjava
+
+grid:
+  cell_size_m: 500
+  utm_zone: 48
+  utm_south: true
+
+inventory:
+  lineage:
+    - child: UGLC
+      parent: NASA_GLC
+      child_field: old_id
+      parent_field: source_id
+      child_source_regex: "NASA|COOLR|GLC"   # ignored if UGLC has no source column
+  near_duplicate_days: 1
+  near_duplicate_action: merge   # merge | flag
+  near_duplicate_scope: cross_catalogue   # cross_catalogue | all
+  catalogue_families: {NASA_COOLR: "NASA|COOLR|Cooperative Open Online", GFLD: "fatal"}
+  min_accuracy_km: 0.25
+  unknown_accuracy_km: 25
+  year_min: 2004
+  year_max: 2021
+  max_snap_distance_m: 750       # events farther than this from any valid cell are excluded
+
+water_fraction_column: lc_80
+max_water_fraction: 0.5
+study_area_unit_column: adm2_code   # cells outside every West Java regency/city are not analysed
+
+criteria:
+  - id: slope
+    column: slope_mean
+    direction: benefit
+    label: "Slope (deg)"
+  - id: rain_map
+    column: rain_map
+    direction: benefit
+    label: "Mean annual precipitation (mm/yr)"
+  - id: rain_r3max
+    column: rain_r3max
+    direction: benefit
+    label: "Mean annual max. 3-day precipitation (mm)"
+  - id: landcover
+    type: landcover_score
+    fractions_prefix: lc_
+    # ESA WorldCover classes -> expert (AHP panel) land-cover scores 1-5:
+    # tree cover 1 (dense forest; plantations cannot be separated in WorldCover), shrubland and
+    # grassland 3, cropland 4 (dryland farming / rice fields), built-up and bare/sparse 5;
+    # water, herbaceous wetland and mangrove (not in the expert scheme) 0
+    scores: {10: 1, 20: 3, 30: 3, 40: 4, 50: 5, 60: 5, 80: 0, 90: 0, 95: 0}
+    direction: benefit
+    label: "Land-cover score"
+  - id: material
+    column: litho_class        # 1-3 from the 1:100,000 geological map (scripts/prepare_lithology.py)
+    fallback_column: soil_clay # used if litho_score is missing for >5% of cells
+    min_valid_fraction: 0.95
+    direction: benefit
+    label: "Lithology / soil material"
+  - id: dist_river
+    column: dist_river
+    direction: cost
+    transform: log1p
+    label: "Distance to stream (m, log)"
+
+weights:
+  # Expert weights from the AHP panel (five experts, Saaty 1-9 pairwise comparisons; group matrix
+  # by geometric mean of the individual judgements; weights by normalised geometric mean of its
+  # rows; consistency ratio 0.033; manuscript Supplementary Table S1): slope 0.356,
+  # lithology 0.247, rainfall 0.200 (split equally between the two rainfall criteria),
+  # land cover 0.147, distance to river/road/structure 0.050 (only distance to streams is available).
+  expert: {slope: 0.356, rain_map: 0.100, rain_r3max: 0.100, landcover: 0.147, material: 0.247, dist_river: 0.050}
+
+proposal_scheme:            # baseline B0, exactly the four-factor overlay of the proposal
+  weights: {slope: 0.30, rain_map: 0.20, landcover: 0.20, material: 0.30}
+  slope_id: slope
+  slope_in_percent: true
+  classes:
+    slope: [[0, 8, 1], [8, 25, 2], [25, 40, 3], [40, 1.0e+9, 4]]
+    rain_map: [[0, 2000, 1], [2000, 3000, 2], [3000, 1.0e+9, 3]]
+  max_scores: {landcover: 2, material: 3}
+  class_scores:             # proposal land-cover scores (0-2), independent of the AHP scores
+    landcover:
+      fractions_prefix: lc_
+      scores: {10: 1, 20: 2, 30: 2, 40: 1, 50: 1, 60: 2, 80: 0, 90: 0, 95: 0}
+  tertile_classes: []       # 'material' is added automatically when the soil fallback is used
+
+promethee:
+  q_frac: 0.05              # indifference threshold = 5% of the P1-P99 range
+  p_frac: 0.50              # preference threshold  = 50% of the P1-P99 range
+
+validation:
+  block_size_km: 25
+  n_folds: 5
+  background_ratio: 10
+  logistic_C: 1.0
+  top_area_fraction: 0.20
+  mc_realizations: 200
+  support_radius_km: 5      # focal-mean radius for the support-matched LR-S model
+  accuracy_bins_km: [0, 1, 5, 10, 1.0e+9]
+  # Models that address catalogue biases (see docs/USER_GUIDE.md): target-group background,
+  # lithology groups, reporting-bias covariate (log population) and MCDM with its weights
+  extra_models: [LR-TG, LR-L, LR-B, PROM-lrb]
+  target_group_evaluation: true   # AUC against a population-weighted background (reporting effort)
+  target_group_gamma: 1.0         # background weight = (population + 1) ** gamma
+
+simulation:                 # known-truth experiment on the real grid (trace_ls/simulation.py)
+  enabled: true
+  n_rep: 200                # synthetic catalogues per scenario
+  n_real: 50                # relocation realisations per catalogue (P2)
+
+sensitivity:
+  families: [SAW, TOPSIS, PROM]
+  kappas: [10, 50]          # Dirichlet concentration (smaller = wider weight uncertainty)
+  unit_kappa: 50
+  n_draws: 500
+
+priority:
+  # ensemble mean percentile; the data-driven member is LR-B (reporting-bias controlled),
+  # because uniform-background LR reverses the land-cover effect under catalogue reporting bias
+  hazard_models: [SAW-exp, TOPSIS-exp, PROM-exp, LR-B]
+  criteria:
+    - {id: H_top, direction: benefit, weight: 0.4}
+    - {id: E_top, direction: benefit, weight: 0.4, transform: log1p}
+    - {id: E_share, direction: benefit, weight: 0.2}
+  promethee: {q_frac: 0.0, p_frac: 0.5}
+  counts:
+    name_column: kabupaten_kota
+    count_column: n_events
+    offset_column: n_villages   # exposure offset of the Poisson count model
+    name_map: {}            # e.g. {"Kab. Bandung Barat": "Bandung Barat"}
+  bootstrap: 2000
+
+ledger:
+  cell_merkle: true         # commit every cell record (proof size ~ log2(n) hashes)
+  write_unit_proofs: true

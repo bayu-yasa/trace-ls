@@ -1,0 +1,43 @@
+{
+  "how_to_verify": "trace-ls verify-proof <this file> --ledger ledger.jsonl",
+  "ledger_step": "priority",
+  "proof": [
+    [
+      "R",
+      "ade26b45a13c15d65348617dda15fba067f261b8c3005c715690636a8aad7cf5"
+    ],
+    [
+      "L",
+      "9f131872c834b6e702852bf559bdda3c8040e3721a8d2752fec02c75128ddf7e"
+    ],
+    [
+      "L",
+      "4c6854f74cc958fcc75e5b6aaa453f5ac713de4243aca7b7f88bec9ee732ca3d"
+    ],
+    [
+      "R",
+      "27f6381deb991a62c5fca029c372277cfa5e6507f782ec124c6a3c3b3d405c89"
+    ],
+    [
+      "R",
+      "512987cc23f0c246cfd0387cee18870cb6f423f784d3be15ab4321e3e79fbd68"
+    ]
+  ],
+  "record": {
+    "E_share": 0.132893,
+    "E_top": 163296.52,
+    "H_top": 0.226954,
+    "config_sha256": "322aad4362bc90f0ff2c6db5edc47751de5c14087943fe35946b9fcaba3add6a",
+    "consensus": 0.746914,
+    "priority_class": "High",
+    "rank": 7,
+    "score_PROM": 0.474965,
+    "score_SAW": 0.743422,
+    "score_TOPSIS": 0.720377,
+    "unit": 5,
+    "unit_name": "Ciamis"
+  },
+  "root": "42efa3e0f61a0bd81e9df310dc0443760c2ba190059dd3bb270cacd485839554",
+  "root_key": "units",
+  "unit": 5
+}

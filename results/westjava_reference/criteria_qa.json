@@ -1,0 +1,94 @@
+{
+  "criteria": [
+    "slope",
+    "rain_map",
+    "rain_r3max",
+    "landcover",
+    "material",
+    "dist_river"
+  ],
+  "criteria_notes": {
+    "dist_river": "column 'dist_river' (100.0% valid)",
+    "landcover": "area-weighted WorldCover class score",
+    "material": "column 'litho_class' (100.0% valid)",
+    "n_cells_incomplete_in_area": 0,
+    "n_cells_total": 150351,
+    "n_cells_valid": 145558,
+    "rain_map": "column 'rain_map' (100.0% valid)",
+    "rain_r3max": "column 'rain_r3max' (100.0% valid)",
+    "slope": "column 'slope_mean' (100.0% valid)",
+    "unit_mask": "2395 non-water cells outside every administrative unit (adm2_code) excluded",
+    "water_mask": "cells with lc_80 > 0.5 excluded"
+  },
+  "criteria_summary": {
+    "dist_river": {
+      "25%": 5.7320619533174595,
+      "50%": 6.527343495619647,
+      "75%": 7.101422246346447,
+      "count": 145558.0,
+      "max": 8.67575538734217,
+      "mean": 6.393436736798056,
+      "min": 3.955623363282504,
+      "std": 0.8954106796260652
+    },
+    "landcover": {
+      "25%": 1.0951298698409602,
+      "50%": 1.6275461623701561,
+      "75%": 3.1762185590739995,
+      "count": 145558.0,
+      "max": 5.000000000000001,
+      "mean": 2.121662701553232,
+      "min": 0.0,
+      "std": 1.1532127260166856
+    },
+    "material": {
+      "25%": 1.0,
+      "50%": 3.0,
+      "75%": 3.0,
+      "count": 145558.0,
+      "max": 3.0,
+      "mean": 2.224625235301392,
+      "min": 1.0,
+      "std": 0.8690738516030444
+    },
+    "rain_map": {
+      "25%": 2762.0279541015625,
+      "50%": 3139.6116943359375,
+      "75%": 3351.2850952148438,
+      "count": 145558.0,
+      "max": 4735.2060546875,
+      "mean": 3035.602454489321,
+      "min": 1321.4307861328125,
+      "std": 561.617280266901
+    },
+    "rain_r3max": {
+      "25%": 110.29801368713377,
+      "50%": 126.07571792602539,
+      "75%": 143.63233947753906,
+      "count": 145558.0,
+      "max": 228.9352264404297,
+      "mean": 127.83061407604968,
+      "min": 67.5704116821289,
+      "std": 23.824228258705556
+    },
+    "slope": {
+      "25%": 3.2869203090667725,
+      "50%": 9.535838603973389,
+      "75%": 15.726134300231934,
+      "count": 145558.0,
+      "max": 49.896446228027344,
+      "mean": 10.45884355321489,
+      "min": 0.0,
+      "std": 7.945406329369219
+    }
+  },
+  "directions": [
+    "benefit",
+    "benefit",
+    "benefit",
+    "benefit",
+    "benefit",
+    "cost"
+  ],
+  "projection_check_max_error_m": 5.5202963132727236e-05
+}

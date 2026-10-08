@@ -1,0 +1,43 @@
+{
+  "how_to_verify": "trace-ls verify-proof <this file> --ledger ledger.jsonl",
+  "ledger_step": "priority",
+  "proof": [
+    [
+      "R",
+      "b9e191c6bc032beb0c11b17ca4371bdfe9562352efa59bc5af23ceb2bc253513"
+    ],
+    [
+      "L",
+      "2c12ab129a7f236a74e4b614cd2f2a4c0569887309988cf6b8630cf869dcea87"
+    ],
+    [
+      "R",
+      "c9ab6a904fc9b64358a230d624b0b611a207f7edcd2fc2985c4c463105686fe7"
+    ],
+    [
+      "R",
+      "27f6381deb991a62c5fca029c372277cfa5e6507f782ec124c6a3c3b3d405c89"
+    ],
+    [
+      "R",
+      "512987cc23f0c246cfd0387cee18870cb6f423f784d3be15ab4321e3e79fbd68"
+    ]
+  ],
+  "record": {
+    "E_share": 0.108938,
+    "E_top": 767231.82,
+    "H_top": 0.308333,
+    "config_sha256": "322aad4362bc90f0ff2c6db5edc47751de5c14087943fe35946b9fcaba3add6a",
+    "consensus": 0.907407,
+    "priority_class": "High",
+    "rank": 3,
+    "score_PROM": 0.607607,
+    "score_SAW": 0.846839,
+    "score_TOPSIS": 0.829951,
+    "unit": 4,
+    "unit_name": "Bogor"
+  },
+  "root": "42efa3e0f61a0bd81e9df310dc0443760c2ba190059dd3bb270cacd485839554",
+  "root_key": "units",
+  "unit": 4
+}

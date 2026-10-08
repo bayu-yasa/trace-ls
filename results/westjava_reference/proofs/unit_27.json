@@ -1,0 +1,43 @@
+{
+  "how_to_verify": "trace-ls verify-proof <this file> --ledger ledger.jsonl",
+  "ledger_step": "priority",
+  "proof": [
+    [
+      "L",
+      "f7e7d17de3d45f3643ab2a5156bfd90bc0309d13bc4102f3dd0ab2dfac569776"
+    ],
+    [
+      "L",
+      "2c12ab129a7f236a74e4b614cd2f2a4c0569887309988cf6b8630cf869dcea87"
+    ],
+    [
+      "R",
+      "c9ab6a904fc9b64358a230d624b0b611a207f7edcd2fc2985c4c463105686fe7"
+    ],
+    [
+      "R",
+      "27f6381deb991a62c5fca029c372277cfa5e6507f782ec124c6a3c3b3d405c89"
+    ],
+    [
+      "R",
+      "512987cc23f0c246cfd0387cee18870cb6f423f784d3be15ab4321e3e79fbd68"
+    ]
+  ],
+  "record": {
+    "E_share": 0.161557,
+    "E_top": 286932.921,
+    "H_top": 0.278055,
+    "config_sha256": "322aad4362bc90f0ff2c6db5edc47751de5c14087943fe35946b9fcaba3add6a",
+    "consensus": 0.87037,
+    "priority_class": "High",
+    "rank": 4,
+    "score_PROM": 0.589448,
+    "score_SAW": 0.846233,
+    "score_TOPSIS": 0.816074,
+    "unit": 27,
+    "unit_name": "Tasikmalaya"
+  },
+  "root": "42efa3e0f61a0bd81e9df310dc0443760c2ba190059dd3bb270cacd485839554",
+  "root_key": "units",
+  "unit": 27
+}

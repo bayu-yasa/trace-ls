@@ -1,0 +1,9 @@
+{
+  "platform": "Linux-6.18.44-fc-v51-x86_64-with-glibc2.39",
+  "processor": "x86_64",
+  "cpu_count": 2,
+  "python": "3.11.15",
+  "numpy": "2.4.4",
+  "cpu_model": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+  "memory_gb": 7.8
+}

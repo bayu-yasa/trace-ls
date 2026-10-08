@@ -1,0 +1,12 @@
+scenario,detected,check,first_bad_block,first_bad_step,artefact
+Control (no change),False,all,,,
+Input grid value +1e-6,True,artefact,1.0,register_inputs,trace_ls_grid_partA_terrain_500m.csv
+Inventory coordinate edit,True,artefact,1.0,register_inputs,NASA_GLC_WJ_Raw.csv
+Expert weight changed in config,True,artefact,1.0,register_inputs,westjava.yaml
+Susceptibility percentile edited,True,artefact,6.0,susceptibility,susceptibility_maps.csv
+Priority score edited in output,True,artefact,10.0,priority,priority_units.csv
+Block deleted from ledger,True,chain,3.0,weights,index out of sequence; prev_hash does not match previous block
+Block content rewritten and re-hashed,True,chain,5.0,folds,prev_hash does not match previous block
+Unit proof record altered,True,Merkle inclusion proof,,,unit_8.json
+Suffix rewritten and re-chained (no anchor),False,all,,,
+Suffix rewritten and re-chained (anchored head),True,anchor,,finalise,ledger head differs from anchored head

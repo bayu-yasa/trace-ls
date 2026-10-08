@@ -1,0 +1,17 @@
+{
+  "anchor_ok": true,
+  "artefacts_checked": 100,
+  "artefacts_ok": true,
+  "chain_ok": true,
+  "failures": [],
+  "first_bad_block": null,
+  "head": "018e86f1412046851bfd6bb086c371ea71f2c88853f7a6f0bc1f4f18b11461fa",
+  "ledger": "outputs/westjava/ledger.jsonl",
+  "n_blocks": 13,
+  "ok": true,
+  "reexecution": {
+    "compared": 31,
+    "mismatched": [],
+    "ok": true
+  }
+}

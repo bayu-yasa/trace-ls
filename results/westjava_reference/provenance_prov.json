@@ -1,0 +1,1210 @@
+{
+  "prefix": {
+    "tls": "https://w3id.org/trace-ls#",
+    "prov": "http://www.w3.org/ns/prov#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "entity": {
+    "tls:artefact/config/westjava.yaml@9d4fa97f683574a6": {
+      "prov:label": "config/westjava.yaml",
+      "tls:sha256": "9d4fa97f683574a61a2ce3805ad41d3f6316efd7e16f964ac49aef090f1d652d",
+      "tls:bytes": 7559,
+      "tls:kind": "config"
+    },
+    "tls:artefact/data/trace_ls_grid_partA_terrain_500m.csv@553f83480bd0a655": {
+      "prov:label": "data/trace_ls_grid_partA_terrain_500m.csv",
+      "tls:sha256": "553f83480bd0a655ae7a6c42cb829b244baa5e47a150963cbecb1c647a282bfc",
+      "tls:bytes": 42264011,
+      "tls:kind": "data"
+    },
+    "tls:artefact/data/trace_ls_grid_partB_rain_500m.csv@0075021f5bf1054f": {
+      "prov:label": "data/trace_ls_grid_partB_rain_500m.csv",
+      "tls:sha256": "0075021f5bf1054ffbe0387a02ae94e51c35c4f9301af8a5a06366a489ff66fa",
+      "tls:bytes": 16403653,
+      "tls:kind": "data"
+    },
+    "tls:artefact/data/trace_ls_grid_partC_litho_500m.csv@76e4289ef9d6abd6": {
+      "prov:label": "data/trace_ls_grid_partC_litho_500m.csv",
+      "tls:sha256": "76e4289ef9d6abd6f429bd4e3fa19dfdb2e459414c7212888eccafe53a507295",
+      "tls:bytes": 12712714,
+      "tls:kind": "data"
+    },
+    "tls:artefact/data/trace_ls_admin_units.csv@1353ed0fd1cbcec5": {
+      "prov:label": "data/trace_ls_admin_units.csv",
+      "tls:sha256": "1353ed0fd1cbcec503d12a5063b25e8487faa8d0713de5e4b370012c489c8ad3",
+      "tls:bytes": 926,
+      "tls:kind": "data"
+    },
+    "tls:artefact/data/NASA_GLC_WJ_Raw.csv@5920845f9b82856f": {
+      "prov:label": "data/NASA_GLC_WJ_Raw.csv",
+      "tls:sha256": "5920845f9b82856f881ce8ca043fa1b6d26a8ea89f5722f0a508d2616cd25b69",
+      "tls:bytes": 103698,
+      "tls:kind": "data"
+    },
+    "tls:artefact/data/UGLC_Java_Raw.csv@ee9235afdf29633d": {
+      "prov:label": "data/UGLC_Java_Raw.csv",
+      "tls:sha256": "ee9235afdf29633d6d2201d9be6fe5974e4be56105917465d84e431163a92475",
+      "tls:bytes": 259387,
+      "tls:kind": "data"
+    },
+    "tls:artefact/data/dpmd_landslide_counts.csv@8f1a4a0bea4d4318": {
+      "prov:label": "data/dpmd_landslide_counts.csv",
+      "tls:sha256": "8f1a4a0bea4d43184c5c7735d92508fbc56e9aa74702d6f6a9b649e493aa9a04",
+      "tls:bytes": 947,
+      "tls:kind": "data"
+    },
+    "tls:artefact/gee/trace_ls_extract_westjava.js@aa4ad36d190e7735": {
+      "prov:label": "gee/trace_ls_extract_westjava.js",
+      "tls:sha256": "aa4ad36d190e77356ae1ece2b25b204c454ac8c19c54253517931b876a3399ac",
+      "tls:bytes": 11134,
+      "tls:kind": "source"
+    },
+    "tls:artefact/scripts/prepare_lithology.py@a7a11b4560fc5b2c": {
+      "prov:label": "scripts/prepare_lithology.py",
+      "tls:sha256": "a7a11b4560fc5b2c1abe627b401d06165de86efbe991c767d34a5139698336c0",
+      "tls:bytes": 12918,
+      "tls:kind": "source"
+    },
+    "tls:artefact/config/lithology_scores.csv@d6a6052d0b1d82f5": {
+      "prov:label": "config/lithology_scores.csv",
+      "tls:sha256": "d6a6052d0b1d82f53e5d44611626e751860286a4c7756dc744527723ca69a8e2",
+      "tls:bytes": 35921,
+      "tls:kind": "source"
+    },
+    "tls:artefact/outputs/westjava/criteria_matrix.csv@bd48ed8977ea1d48": {
+      "prov:label": "outputs/westjava/criteria_matrix.csv",
+      "tls:sha256": "bd48ed8977ea1d482926cd208736e6024c335cb2f77ca312452117acae998d98",
+      "tls:bytes": 17984637,
+      "tls:kind": "data"
+    },
+    "tls:artefact/outputs/westjava/criteria_qa.json@67328b531e1ed5b8": {
+      "prov:label": "outputs/westjava/criteria_qa.json",
+      "tls:sha256": "67328b531e1ed5b8f3de8898da8ac8d55b0ad8504f3da406424746b66c7ed143",
+      "tls:bytes": 2475,
+      "tls:kind": "data"
+    },
+    "tls:artefact/outputs/westjava/events.csv@103eefaa0695187d": {
+      "prov:label": "outputs/westjava/events.csv",
+      "tls:sha256": "103eefaa0695187d2f881c03f2897aa899957b53becbda9d675b7dbbb9ae86d6",
+      "tls:bytes": 24848,
+      "tls:kind": "data"
+    },
+    "tls:artefact/outputs/westjava/inventory_lineage_links.csv@f190ae8496bba141": {
+      "prov:label": "outputs/westjava/inventory_lineage_links.csv",
+      "tls:sha256": "f190ae8496bba141d80aa8cb6b012d6167c5e3f82c51344eb4048a058d1f5bf9",
+      "tls:bytes": 4040,
+      "tls:kind": "data"
+    },
+    "tls:artefact/outputs/westjava/inventory_decisions.csv@4d8d7e00825d5620": {
+      "prov:label": "outputs/westjava/inventory_decisions.csv",
+      "tls:sha256": "4d8d7e00825d5620e8829756893c74038111c08b951f38150c88fd60cf4527bd",
+      "tls:bytes": 5420,
+      "tls:kind": "data"
+    },
+    "tls:artefact/outputs/westjava/inventory_audit.json@51540eb6e183cb12": {
+      "prov:label": "outputs/westjava/inventory_audit.json",
+      "tls:sha256": "51540eb6e183cb12cd317a6159600bd47a77dcd3a0db040d821c5e129aa6c84b",
+      "tls:bytes": 2980,
+      "tls:kind": "data"
+    },
+    "tls:artefact/outputs/westjava/weights.json@bb7b31bbfb3bffad": {
+      "prov:label": "outputs/westjava/weights.json",
+      "tls:sha256": "bb7b31bbfb3bffad31be30e117d1b2d359a1bccfa39f59d10d4a8da2ec092387",
+      "tls:bytes": 1050,
+      "tls:kind": "data"
+    },
+    "tls:artefact/outputs/westjava/cell_folds.csv@6f6fb14320063e73": {
+      "prov:label": "outputs/westjava/cell_folds.csv",
+      "tls:sha256": "6f6fb14320063e73c8d967a10785282c22e00e3604f38eb256f55cb09ad01d84",
+      "tls:bytes": 2020838,
+      "tls:kind": "data"
+    },
+    "tls:artefact/outputs/westjava/background_cells.csv@089491e0247d588d": {
+      "prov:label": "outputs/westjava/background_cells.csv",
+      "tls:sha256": "089491e0247d588d6a22c9cabe7da1e93abbb3913561315413ff8facf85b766d",
+      "tls:bytes": 14588,
+      "tls:kind": "data"
+    },
+    "tls:artefact/outputs/westjava/background_cells_target_group.csv@dacc7d52ccd61ed4": {
+      "prov:label": "outputs/westjava/background_cells_target_group.csv",
+      "tls:sha256": "dacc7d52ccd61ed4cdca2cdce73d2a4b294e761c2b1dc0ebc6c9694d63b52718",
+      "tls:bytes": 14588,
+      "tls:kind": "data"
+    },
+    "tls:artefact/outputs/westjava/susceptibility_maps.csv@55e0940652d75bcd": {
+      "prov:label": "outputs/westjava/susceptibility_maps.csv",
+      "tls:sha256": "55e0940652d75bcd7a0c457417d2639416a6c60835f56471ad67281543201fac",
+      "tls:bytes": 27188947,
+      "tls:kind": "data"
+    },
+    "tls:artefact/outputs/westjava/full_fit_models.json@edf59b98f4187311": {
+      "prov:label": "outputs/westjava/full_fit_models.json",
+      "tls:sha256": "edf59b98f41873111a14c1b43d67910277fad29bbf11e86d96a78f826b4c29f6",
+      "tls:bytes": 1940,
+      "tls:kind": "data"
+    },
+    "tls:artefact/outputs/westjava/validation_summary.csv@c6962af0cef6c48e": {
+      "prov:label": "outputs/westjava/validation_summary.csv",
+      "tls:sha256": "c6962af0cef6c48ea27d3ecd833f8e38e5e292e308450b6c9d97753c7030ae58",
+      "tls:bytes": 5788,
+      "tls:kind": "data"
+    },
+    "tls:artefact/outputs/westjava/validation_accuracy_strata.csv@4de459426a2e8dc8": {
+      "prov:label": "outputs/westjava/validation_accuracy_strata.csv",
+      "tls:sha256": "4de459426a2e8dc86d3bad45a389b36fc33c8295d8b05341fdeb99a39c35810e",
+      "tls:bytes": 6268,
+      "tls:kind": "data"
+    },
+    "tls:artefact/outputs/westjava/validation_per_event.csv@1338d5eeebcda280": {
+      "prov:label": "outputs/westjava/validation_per_event.csv",
+      "tls:sha256": "1338d5eeebcda2809ee3583a4d44e639d3b04e5caf7b0601686814a5ffecc5a7",
+      "tls:bytes": 42205,
+      "tls:kind": "data"
+    },
+    "tls:artefact/outputs/westjava/validation_mc_auc.csv@b911c850f6ef1dc2": {
+      "prov:label": "outputs/westjava/validation_mc_auc.csv",
+      "tls:sha256": "b911c850f6ef1dc2d1b9e4af53b56114d9493af8463faef4a6145b6f216af20e",
+      "tls:bytes": 49833,
+      "tls:kind": "data"
+    },
+    "tls:artefact/outputs/westjava/validation_folds.json@a8dd024823da31c5": {
+      "prov:label": "outputs/westjava/validation_folds.json",
+      "tls:sha256": "a8dd024823da31c57cbc2f0ebb15e22c90aef956d7cb6d0243421b2884a317b1",
+      "tls:bytes": 5138,
+      "tls:kind": "data"
+    },
+    "tls:artefact/outputs/westjava/validation_pairs.csv@1c3cd8c65013129a": {
+      "prov:label": "outputs/westjava/validation_pairs.csv",
+      "tls:sha256": "1c3cd8c65013129aa9ff0010c2d6772454944b09291521f7b0d9196ab54d59db",
+      "tls:bytes": 7566,
+      "tls:kind": "data"
+    },
+    "tls:artefact/outputs/westjava/validation_p2_priors.csv@5ebcf993ac1be490": {
+      "prov:label": "outputs/westjava/validation_p2_priors.csv",
+      "tls:sha256": "5ebcf993ac1be4904c2d67714c3ee84d2a1c9ed8e4686249931a35eb1fd2eb58",
+      "tls:bytes": 4341,
+      "tls:kind": "data"
+    },
+    "tls:artefact/outputs/westjava/promethee_thresholds.csv@cb357b5b6c993057": {
+      "prov:label": "outputs/westjava/promethee_thresholds.csv",
+      "tls:sha256": "cb357b5b6c993057799d81c6f9fd39281e9764d2751c552cb4d0b5afa6998844",
+      "tls:bytes": 274,
+      "tls:kind": "data"
+    },
+    "tls:artefact/outputs/westjava/simulation/sim_auc_replicates.csv@fca90c269b90228f": {
+      "prov:label": "outputs/westjava/simulation/sim_auc_replicates.csv",
+      "tls:sha256": "fca90c269b90228f5fed3a5408a290598decc63780b8b558b0c9df7a248d4937",
+      "tls:bytes": 596423,
+      "tls:kind": "data"
+    },
+    "tls:artefact/outputs/westjava/simulation/sim_auc_summary.csv@a7df673789eb1ea4": {
+      "prov:label": "outputs/westjava/simulation/sim_auc_summary.csv",
+      "tls:sha256": "a7df673789eb1ea4d6fdd1a4636bf449cc33f390b6cacce7be06101402d6f3e4",
+      "tls:bytes": 2555,
+      "tls:kind": "data"
+    },
+    "tls:artefact/outputs/westjava/simulation/sim_lr_coefficients.csv@39f677fc9e119291": {
+      "prov:label": "outputs/westjava/simulation/sim_lr_coefficients.csv",
+      "tls:sha256": "39f677fc9e1192917850d923e4ed67b7b631acd64d9fd1cb51c2ce14af232c8a",
+      "tls:bytes": 229379,
+      "tls:kind": "data"
+    },
+    "tls:artefact/outputs/westjava/simulation/sim_lr_coefficients_summary.csv@cee9913e3b500b60": {
+      "prov:label": "outputs/westjava/simulation/sim_lr_coefficients_summary.csv",
+      "tls:sha256": "cee9913e3b500b608822ac06d2dc87c30cef1fcf60c2970881b602d9848b48db",
+      "tls:bytes": 5875,
+      "tls:kind": "data"
+    },
+    "tls:artefact/outputs/westjava/simulation/sim_meta.json@2b81e250d9f7e747": {
+      "prov:label": "outputs/westjava/simulation/sim_meta.json",
+      "tls:sha256": "2b81e250d9f7e747e469695ec75182c3a052c86df3bfb2160bfec20056726777",
+      "tls:bytes": 988,
+      "tls:kind": "data"
+    },
+    "tls:artefact/outputs/westjava/simulation/sim_ranking_fidelity.csv@681405c906b91ec3": {
+      "prov:label": "outputs/westjava/simulation/sim_ranking_fidelity.csv",
+      "tls:sha256": "681405c906b91ec3f7fc88de0c57b5e83ae28ef85815e61081de6c1d4392a290",
+      "tls:bytes": 4141,
+      "tls:kind": "data"
+    },
+    "tls:artefact/outputs/westjava/sensitivity_cells.csv@534354ead0edf84e": {
+      "prov:label": "outputs/westjava/sensitivity_cells.csv",
+      "tls:sha256": "534354ead0edf84e11ee07e2566ff1720695275d027c845cdc45f9fa964f38b7",
+      "tls:bytes": 20491177,
+      "tls:kind": "data"
+    },
+    "tls:artefact/outputs/westjava/sensitivity_auc.csv@6228b95a55349cc7": {
+      "prov:label": "outputs/westjava/sensitivity_auc.csv",
+      "tls:sha256": "6228b95a55349cc7c46f62837c3aad83aba067958af3bb5d8ec966987cadfe44",
+      "tls:bytes": 114028,
+      "tls:kind": "data"
+    },
+    "tls:artefact/outputs/westjava/sensitivity_unit_ranks.csv@114e8d5bf6d9c498": {
+      "prov:label": "outputs/westjava/sensitivity_unit_ranks.csv",
+      "tls:sha256": "114e8d5bf6d9c498fe0b6377f2bdf6d09d77462ea044fb4cfa8c15ee3799df1f",
+      "tls:bytes": 456,
+      "tls:kind": "data"
+    },
+    "tls:artefact/outputs/westjava/priority_units.csv@99de9cc7dc347e72": {
+      "prov:label": "outputs/westjava/priority_units.csv",
+      "tls:sha256": "99de9cc7dc347e72cb38012f61527a525948606cccc6e1c8500855929c56943d",
+      "tls:bytes": 4895,
+      "tls:kind": "data"
+    },
+    "tls:artefact/outputs/westjava/priority_external_check.json@b3b2952b501243af": {
+      "prov:label": "outputs/westjava/priority_external_check.json",
+      "tls:sha256": "b3b2952b501243af0e18295e3286c052f59cde2eb98ccf019f332877f3cc4e4c",
+      "tls:bytes": 2821,
+      "tls:kind": "data"
+    },
+    "tls:artefact/outputs/westjava/proofs/unit_8.json@a3c9685261ecc1c8": {
+      "prov:label": "outputs/westjava/proofs/unit_8.json",
+      "tls:sha256": "a3c9685261ecc1c8796f815459fe9577ee6e5d6a6523be968804dc8ade50b38a",
+      "tls:bytes": 1104,
+      "tls:kind": "proof"
+    },
+    "tls:artefact/outputs/westjava/proofs/unit_6.json@880c352a8afde5da": {
+      "prov:label": "outputs/westjava/proofs/unit_6.json",
+      "tls:sha256": "880c352a8afde5da728781c443b9fdc1f6474096e1c61ddc93bc01d24df56afc",
+      "tls:bytes": 1106,
+      "tls:kind": "proof"
+    },
+    "tls:artefact/outputs/westjava/proofs/unit_4.json@b3ab05a8df75109d": {
+      "prov:label": "outputs/westjava/proofs/unit_4.json",
+      "tls:sha256": "b3ab05a8df75109d58eeb02c3d6ff447f3ca20c026e91160a9b8cb104a3635c3",
+      "tls:bytes": 1103,
+      "tls:kind": "proof"
+    },
+    "tls:artefact/outputs/westjava/proofs/unit_27.json@d20f99d7a39749d3": {
+      "prov:label": "outputs/westjava/proofs/unit_27.json",
+      "tls:sha256": "d20f99d7a39749d3dbaaa58c78d641692f110d74e1af1b293942988650699963",
+      "tls:bytes": 1111,
+      "tls:kind": "proof"
+    },
+    "tls:artefact/outputs/westjava/proofs/unit_25.json@ccddd02a25e872ce": {
+      "prov:label": "outputs/westjava/proofs/unit_25.json",
+      "tls:sha256": "ccddd02a25e872ce7821fa1f9a39f750f4c0f3f6ded923733d96057bc576fcca",
+      "tls:bytes": 1109,
+      "tls:kind": "proof"
+    },
+    "tls:artefact/outputs/westjava/proofs/unit_2.json@7dcb132588834a41": {
+      "prov:label": "outputs/westjava/proofs/unit_2.json",
+      "tls:sha256": "7dcb132588834a41c59d95541361349ac9230f291dd451fc859c3a3b3bf70ac5",
+      "tls:bytes": 1112,
+      "tls:kind": "proof"
+    },
+    "tls:artefact/outputs/westjava/proofs/unit_5.json@c2c3e54d327c6822": {
+      "prov:label": "outputs/westjava/proofs/unit_5.json",
+      "tls:sha256": "c2c3e54d327c68229f2abd6d952156df537e04ddcf448b622c99607f30361fad",
+      "tls:bytes": 1104,
+      "tls:kind": "proof"
+    },
+    "tls:artefact/outputs/westjava/proofs/unit_20.json@39e695877f946050": {
+      "prov:label": "outputs/westjava/proofs/unit_20.json",
+      "tls:sha256": "39e695877f94605090e892a4c99e162cac66136451aac706e6ca781d430d3a24",
+      "tls:bytes": 1109,
+      "tls:kind": "proof"
+    },
+    "tls:artefact/outputs/westjava/proofs/unit_14.json@769c32554e4968d2": {
+      "prov:label": "outputs/westjava/proofs/unit_14.json",
+      "tls:sha256": "769c32554e4968d2c95d43c35703230bd2a47cbce97bd79d3b08916fd893266c",
+      "tls:bytes": 1109,
+      "tls:kind": "proof"
+    },
+    "tls:artefact/outputs/westjava/proofs/unit_1.json@3ea63fb3138f2a06": {
+      "prov:label": "outputs/westjava/proofs/unit_1.json",
+      "tls:sha256": "3ea63fb3138f2a06ad24eb5111f7abc9e0f8ce3efab9f877b21c0f461848f35d",
+      "tls:bytes": 1107,
+      "tls:kind": "proof"
+    },
+    "tls:artefact/outputs/westjava/proofs/unit_26.json@2e1c5f09618e6572": {
+      "prov:label": "outputs/westjava/proofs/unit_26.json",
+      "tls:sha256": "2e1c5f09618e6572bfa18533821ccd07e2cbb6716ae1b7bba43b07c17a8439ca",
+      "tls:bytes": 1110,
+      "tls:kind": "proof"
+    },
+    "tls:artefact/outputs/westjava/proofs/unit_22.json@4ca070ce997dc848": {
+      "prov:label": "outputs/westjava/proofs/unit_22.json",
+      "tls:sha256": "4ca070ce997dc8483b44391bb7f3f22025939d31c51a3bb8cbcdf375a3763789",
+      "tls:bytes": 1113,
+      "tls:kind": "proof"
+    },
+    "tls:artefact/outputs/westjava/proofs/unit_21.json@39eb0ce95e3d75c5": {
+      "prov:label": "outputs/westjava/proofs/unit_21.json",
+      "tls:sha256": "39eb0ce95e3d75c53db14bed138ac99f97e47ac2678e78bbe48c1ac36cfafc48",
+      "tls:bytes": 1111,
+      "tls:kind": "proof"
+    },
+    "tls:artefact/outputs/westjava/proofs/unit_24.json@bda7bbdb9ab8e022": {
+      "prov:label": "outputs/westjava/proofs/unit_24.json",
+      "tls:sha256": "bda7bbdb9ab8e0220c6f36c01bed19c655a77c39465284b576db41fa9a3f5939",
+      "tls:bytes": 1109,
+      "tls:kind": "proof"
+    },
+    "tls:artefact/outputs/westjava/proofs/unit_23.json@1e59e29b86cf5729": {
+      "prov:label": "outputs/westjava/proofs/unit_23.json",
+      "tls:sha256": "1e59e29b86cf5729a27ddde98f5f1dbc095ceb5b9cd14ea95d66474606c80e44",
+      "tls:bytes": 1113,
+      "tls:kind": "proof"
+    },
+    "tls:artefact/outputs/westjava/proofs/unit_19.json@a13b771b71716c5c": {
+      "prov:label": "outputs/westjava/proofs/unit_19.json",
+      "tls:sha256": "a13b771b71716c5c79233202aa5f938d5454efdcc6ee06988e2b83016dba7ec8",
+      "tls:bytes": 1118,
+      "tls:kind": "proof"
+    },
+    "tls:artefact/outputs/westjava/proofs/unit_10.json@0083a14ac3da054a": {
+      "prov:label": "outputs/westjava/proofs/unit_10.json",
+      "tls:sha256": "0083a14ac3da054a8d2358e8d7e3132083d81bb44cb0278e6b5cc04063a7b92a",
+      "tls:bytes": 1111,
+      "tls:kind": "proof"
+    },
+    "tls:artefact/outputs/westjava/proofs/unit_18.json@344db6548c8bfae2": {
+      "prov:label": "outputs/westjava/proofs/unit_18.json",
+      "tls:sha256": "344db6548c8bfae2e4e1a4965ea192f866afd270f24725f2e05ff309306051ab",
+      "tls:bytes": 1115,
+      "tls:kind": "proof"
+    },
+    "tls:artefact/outputs/westjava/proofs/unit_7.json@bbf634e0fe4e4fbf": {
+      "prov:label": "outputs/westjava/proofs/unit_7.json",
+      "tls:sha256": "bbf634e0fe4e4fbf6e73dc1301475ab5098056c73c9d3409ba0eb041ca476b21",
+      "tls:bytes": 1104,
+      "tls:kind": "proof"
+    },
+    "tls:artefact/outputs/westjava/proofs/unit_12.json@1a01e06f3e8f237e": {
+      "prov:label": "outputs/westjava/proofs/unit_12.json",
+      "tls:sha256": "1a01e06f3e8f237ebac02474ab2b9402bba149e4cb661802e26d6e6245d65ae3",
+      "tls:bytes": 1108,
+      "tls:kind": "proof"
+    },
+    "tls:artefact/outputs/westjava/proofs/unit_9.json@ece7e39edf2d15a7": {
+      "prov:label": "outputs/westjava/proofs/unit_9.json",
+      "tls:sha256": "ece7e39edf2d15a7cea8f92882b03f480942a8064df1ef3b9d4c55b6e18f055f",
+      "tls:bytes": 1081,
+      "tls:kind": "proof"
+    },
+    "tls:artefact/outputs/westjava/proofs/unit_3.json@29b1fc4859a65529": {
+      "prov:label": "outputs/westjava/proofs/unit_3.json",
+      "tls:sha256": "29b1fc4859a655298d2437c379b508cbe269d8845dd619ebca7145a9cc66db1c",
+      "tls:bytes": 1078,
+      "tls:kind": "proof"
+    },
+    "tls:artefact/outputs/westjava/proofs/unit_13.json@7e9693a24a88988b": {
+      "prov:label": "outputs/westjava/proofs/unit_13.json",
+      "tls:sha256": "7e9693a24a88988b7e746e740377f644b63507147c04e13ef4e9603a34759a85",
+      "tls:bytes": 1085,
+      "tls:kind": "proof"
+    },
+    "tls:artefact/outputs/westjava/proofs/unit_11.json@cc40b5926e8648aa": {
+      "prov:label": "outputs/westjava/proofs/unit_11.json",
+      "tls:sha256": "cc40b5926e8648aabaa34a68e16a85d5a527b5a307aeb0733300600b7be159fd",
+      "tls:bytes": 1086,
+      "tls:kind": "proof"
+    },
+    "tls:artefact/outputs/westjava/proofs/unit_16.json@c609ef6d99b5b587": {
+      "prov:label": "outputs/westjava/proofs/unit_16.json",
+      "tls:sha256": "c609ef6d99b5b5878e7dc8f2b551d76dadcecbea444e20c93e980864d58c1ce6",
+      "tls:bytes": 989,
+      "tls:kind": "proof"
+    },
+    "tls:artefact/outputs/westjava/proofs/unit_15.json@556cc80fc4ed1c8a": {
+      "prov:label": "outputs/westjava/proofs/unit_15.json",
+      "tls:sha256": "556cc80fc4ed1c8a94d97fc69500b042aadf4f6efd5e0afa1dad4213b0a777e1",
+      "tls:bytes": 988,
+      "tls:kind": "proof"
+    },
+    "tls:artefact/outputs/westjava/proofs/unit_17.json@9c75bb3e4825e979": {
+      "prov:label": "outputs/westjava/proofs/unit_17.json",
+      "tls:sha256": "9c75bb3e4825e979b57efe1450f0f980267a87d4c1126cd7c9afb7e488f046b8",
+      "tls:bytes": 890,
+      "tls:kind": "proof"
+    },
+    "tls:artefact/outputs/westjava/fig3_inventory_audit.png@090c4f2c2e9880ee": {
+      "prov:label": "outputs/westjava/fig3_inventory_audit.png",
+      "tls:sha256": "090c4f2c2e9880ee489a1a7e1644da24d7a7c752f31d571e815da3d53c821a21",
+      "tls:bytes": 675287,
+      "tls:kind": "figure"
+    },
+    "tls:artefact/outputs/westjava/fig3_inventory_audit.pdf@3258be2e0de6118e": {
+      "prov:label": "outputs/westjava/fig3_inventory_audit.pdf",
+      "tls:sha256": "3258be2e0de6118e94919bef68964a707e24fb98f8e80491907ab481e28c7410",
+      "tls:bytes": 279814,
+      "tls:kind": "figure"
+    },
+    "tls:artefact/outputs/westjava/fig4_susceptibility_maps.png@6aa78949e6266fa7": {
+      "prov:label": "outputs/westjava/fig4_susceptibility_maps.png",
+      "tls:sha256": "6aa78949e6266fa7355d4535a1ce137a6712a92e5acfca5fe5af922e227a53dc",
+      "tls:bytes": 1648297,
+      "tls:kind": "figure"
+    },
+    "tls:artefact/outputs/westjava/fig4_susceptibility_maps.pdf@ead2a6e6cb376c90": {
+      "prov:label": "outputs/westjava/fig4_susceptibility_maps.pdf",
+      "tls:sha256": "ead2a6e6cb376c90141878a98349f94394ce0bc1d63161f816447e6d3db42f1e",
+      "tls:bytes": 698218,
+      "tls:kind": "figure"
+    },
+    "tls:artefact/outputs/westjava/fig5_validation_positional.png@3f6499c02096d27b": {
+      "prov:label": "outputs/westjava/fig5_validation_positional.png",
+      "tls:sha256": "3f6499c02096d27b19e007c2414887801f2ef4a800a9a40028456bba5e19e440",
+      "tls:bytes": 282067,
+      "tls:kind": "figure"
+    },
+    "tls:artefact/outputs/westjava/fig5_validation_positional.pdf@a5fe06867ef276d3": {
+      "prov:label": "outputs/westjava/fig5_validation_positional.pdf",
+      "tls:sha256": "a5fe06867ef276d3acf877952c6630e84fdddcc682ca725b22e751afd1ffb92b",
+      "tls:bytes": 26857,
+      "tls:kind": "figure"
+    },
+    "tls:artefact/outputs/westjava/fig6_sensitivity_priority.png@9ddd49aa8140797d": {
+      "prov:label": "outputs/westjava/fig6_sensitivity_priority.png",
+      "tls:sha256": "9ddd49aa8140797d96d925f847cd6ad33d8f2f9dd8a102146d07e60d117276b1",
+      "tls:bytes": 459518,
+      "tls:kind": "figure"
+    },
+    "tls:artefact/outputs/westjava/fig6_sensitivity_priority.pdf@82a4ad1f04f79f4b": {
+      "prov:label": "outputs/westjava/fig6_sensitivity_priority.pdf",
+      "tls:sha256": "82a4ad1f04f79f4b9a6fb16e0c63d095f3a586948f3225d4788f742d64405c52",
+      "tls:bytes": 140258,
+      "tls:kind": "figure"
+    },
+    "tls:artefact/outputs/westjava/fig8_known_truth_experiment.png@c1a00c679dfff1cc": {
+      "prov:label": "outputs/westjava/fig8_known_truth_experiment.png",
+      "tls:sha256": "c1a00c679dfff1cccadc13c91b54f09f0f1e9a730a16c8442346af9dec63ff29",
+      "tls:bytes": 127609,
+      "tls:kind": "figure"
+    },
+    "tls:artefact/outputs/westjava/fig8_known_truth_experiment.pdf@5bdaa0c0d176aef0": {
+      "prov:label": "outputs/westjava/fig8_known_truth_experiment.pdf",
+      "tls:sha256": "5bdaa0c0d176aef0768a493474e26e6176308b1fc2b2937dc2818fc9745bef39",
+      "tls:bytes": 17847,
+      "tls:kind": "figure"
+    },
+    "tls:artefact/outputs/westjava/run_summary.json@460415da29fe2ad8": {
+      "prov:label": "outputs/westjava/run_summary.json",
+      "tls:sha256": "460415da29fe2ad85a48c73a50639203858e671871f8216f14e1ca0ba4071303",
+      "tls:bytes": 923,
+      "tls:kind": "data"
+    }
+  },
+  "activity": {
+    "tls:block/0-genesis": {
+      "prov:startTime": "2026-10-03T04:52:44.289661Z",
+      "prov:endTime": "2026-10-03T04:52:44.289661Z",
+      "prov:label": "run metadata and software environment",
+      "tls:step": "genesis",
+      "tls:index": 0,
+      "tls:block_hash": "b63dd0f0d35ed2917b97e4e8d53037c547cbac0a6e854368517d3f7b9b3135dd",
+      "tls:prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+      "tls:params_sha256": "5bcdf1fa28d81f3b1c5c1b02dc011d839873ccb9fa09842688bbab7005883e1b"
+    },
+    "tls:block/1-register_inputs": {
+      "prov:startTime": "2026-10-03T04:52:44.353361Z",
+      "prov:endTime": "2026-10-03T04:52:44.353361Z",
+      "prov:label": "raw inputs and configuration",
+      "tls:step": "register_inputs",
+      "tls:index": 1,
+      "tls:block_hash": "0a6b1e9aa56c687ceaaa8815bc4c98bdafa45854a143bb6cf8ef7f24af3c59cd",
+      "tls:prev_hash": "b63dd0f0d35ed2917b97e4e8d53037c547cbac0a6e854368517d3f7b9b3135dd",
+      "tls:params_sha256": "322aad4362bc90f0ff2c6db5edc47751de5c14087943fe35946b9fcaba3add6a"
+    },
+    "tls:block/2-criteria": {
+      "prov:startTime": "2026-10-03T04:52:46.585150Z",
+      "prov:endTime": "2026-10-03T04:52:46.585150Z",
+      "prov:label": "criterion matrix from the exported analysis grid",
+      "tls:step": "criteria",
+      "tls:index": 2,
+      "tls:block_hash": "a1b4aace25798cebd0b62dfc752f9c2ba0f9a9fed36d3495bb3259b8981ca59c",
+      "tls:prev_hash": "0a6b1e9aa56c687ceaaa8815bc4c98bdafa45854a143bb6cf8ef7f24af3c59cd",
+      "tls:params_sha256": "e4821999139bfb25394fd04de23fd8810b97cddc7836bc69ff2a4c31a957ad19"
+    },
+    "tls:block/3-inventory": {
+      "prov:startTime": "2026-10-03T04:52:46.836057Z",
+      "prov:endTime": "2026-10-03T04:52:46.836057Z",
+      "prov:label": "harmonisation, lineage audit and de-duplication",
+      "tls:step": "inventory",
+      "tls:index": 3,
+      "tls:block_hash": "4359c7bd5f373b3f2d23813b86afc25519d45e5e264b8acdf494cb778ce64f49",
+      "tls:prev_hash": "a1b4aace25798cebd0b62dfc752f9c2ba0f9a9fed36d3495bb3259b8981ca59c",
+      "tls:params_sha256": "9b12b3e1958a243a569310ab1fe373ca69a96030dc3e1452995bf1fe104da335"
+    },
+    "tls:block/4-weights": {
+      "prov:startTime": "2026-10-03T04:52:47.433587Z",
+      "prov:endTime": "2026-10-03T04:52:47.433587Z",
+      "prov:label": "expert, entropy and CRITIC weights; PROMETHEE thresholds",
+      "tls:step": "weights",
+      "tls:index": 4,
+      "tls:block_hash": "de0191b71ec1e337cfe69a9295e51b615d71844afc26b9f43042b744c94795b7",
+      "tls:prev_hash": "4359c7bd5f373b3f2d23813b86afc25519d45e5e264b8acdf494cb778ce64f49",
+      "tls:params_sha256": "cf79d310cbf134295c37022057bd097cdc35078aff055a0d6f675dd1b82dcb9f"
+    },
+    "tls:block/5-folds": {
+      "prov:startTime": "2026-10-03T04:52:47.603969Z",
+      "prov:endTime": "2026-10-03T04:52:47.603969Z",
+      "prov:label": "spatial blocks, folds and background sample",
+      "tls:step": "folds",
+      "tls:index": 5,
+      "tls:block_hash": "9dd696146346dc1ed5713ef1108631c1b9c41eefca1f702cc6cf00ee0e08d690",
+      "tls:prev_hash": "de0191b71ec1e337cfe69a9295e51b615d71844afc26b9f43042b744c94795b7",
+      "tls:params_sha256": "9c83c52a62128c26eae3b6a4aeee3efa3680e3dddc776cd56bf1dc09e218b203"
+    },
+    "tls:block/6-susceptibility": {
+      "prov:startTime": "2026-10-03T04:52:59.415775Z",
+      "prov:endTime": "2026-10-03T04:52:59.415775Z",
+      "prov:label": "full-fit susceptibility percentiles for all models",
+      "tls:step": "susceptibility",
+      "tls:index": 6,
+      "tls:block_hash": "bab07186d76fff42ee247da097bc54aa3d729aded699d898cf958b2954a610e0",
+      "tls:prev_hash": "9dd696146346dc1ed5713ef1108631c1b9c41eefca1f702cc6cf00ee0e08d690",
+      "tls:params_sha256": "c768ca0718213ab6260cf62a83d70e10eabf1c2f1ecacef7f22fafb673b905b9",
+      "tls:merkle_root_cells": "b9c532df9b675851621c4724bc881d43ee568c1c4d5aa8e7ac05193787b807f9"
+    },
+    "tls:block/7-validation": {
+      "prov:startTime": "2026-10-03T04:53:03.941718Z",
+      "prov:endTime": "2026-10-03T04:53:03.941718Z",
+      "prov:label": "spatial block CV; point (P1) and positional Monte Carlo (P2)",
+      "tls:step": "validation",
+      "tls:index": 7,
+      "tls:block_hash": "deb988e6318e880d69585774bf5338eba200e91138bb8c7980522cb2793143f4",
+      "tls:prev_hash": "bab07186d76fff42ee247da097bc54aa3d729aded699d898cf958b2954a610e0",
+      "tls:params_sha256": "60ee44c66b671cd2bbc17e004ce7ef9b372043c25e71e0896a8981b76fae7a24"
+    },
+    "tls:block/8-simulation": {
+      "prov:startTime": "2026-10-03T04:55:15.522976Z",
+      "prov:endTime": "2026-10-03T04:55:15.522976Z",
+      "prov:label": "known-truth experiment calibrated on the harmonised catalogue",
+      "tls:step": "simulation",
+      "tls:index": 8,
+      "tls:block_hash": "dadb42c716423da6ebaa86de34e45507669c9ba5c660dd9f4978be57bb7c19e5",
+      "tls:prev_hash": "deb988e6318e880d69585774bf5338eba200e91138bb8c7980522cb2793143f4",
+      "tls:params_sha256": "7306155efd6cb7f9b7c87d2e29b6027d0ee8f5ed969e6c52377794c456a8dc64"
+    },
+    "tls:block/9-sensitivity": {
+      "prov:startTime": "2026-10-03T04:56:21.013447Z",
+      "prov:endTime": "2026-10-03T04:56:21.013447Z",
+      "prov:label": "Dirichlet Monte Carlo on expert weights",
+      "tls:step": "sensitivity",
+      "tls:index": 9,
+      "tls:block_hash": "7b1700d3d282dffc769f667fe518b0f9e88f39fe83e800e150d71c46a8be634e",
+      "tls:prev_hash": "dadb42c716423da6ebaa86de34e45507669c9ba5c660dd9f4978be57bb7c19e5",
+      "tls:params_sha256": "a8b8fff2ecfe46e613bdf48bdddf1ae8f5dc9224f6570725ebf9508e1d2dea1b"
+    },
+    "tls:block/10-priority": {
+      "prov:startTime": "2026-10-03T04:56:22.408623Z",
+      "prov:endTime": "2026-10-03T04:56:22.408623Z",
+      "prov:label": "regency/city mitigation priority and external consistency check",
+      "tls:step": "priority",
+      "tls:index": 10,
+      "tls:block_hash": "0f0496a5b06dc47abd933f4fb3d0d3cdc211fe4fa62f0568aa91bd5c4b5eb58e",
+      "tls:prev_hash": "7b1700d3d282dffc769f667fe518b0f9e88f39fe83e800e150d71c46a8be634e",
+      "tls:params_sha256": "94bde0acf6745cd2e24c160805b0688280c22a99ffe0ffe5c9556550b87d544a",
+      "tls:merkle_root_units": "42efa3e0f61a0bd81e9df310dc0443760c2ba190059dd3bb270cacd485839554"
+    },
+    "tls:block/11-figures": {
+      "prov:startTime": "2026-10-03T04:56:27.381851Z",
+      "prov:endTime": "2026-10-03T04:56:27.381851Z",
+      "prov:label": "figures generated from ledger-registered outputs",
+      "tls:step": "figures",
+      "tls:index": 11,
+      "tls:block_hash": "97783c19854585bcbf1ef030e7b46ce0df62b3fa081243fe875f8eccfb3212ae",
+      "tls:prev_hash": "0f0496a5b06dc47abd933f4fb3d0d3cdc211fe4fa62f0568aa91bd5c4b5eb58e",
+      "tls:params_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+    },
+    "tls:block/12-finalise": {
+      "prov:startTime": "2026-10-03T04:56:27.383026Z",
+      "prov:endTime": "2026-10-03T04:56:27.383026Z",
+      "prov:label": "run summary and provenance overhead",
+      "tls:step": "finalise",
+      "tls:index": 12,
+      "tls:block_hash": "018e86f1412046851bfd6bb086c371ea71f2c88853f7a6f0bc1f4f18b11461fa",
+      "tls:prev_hash": "97783c19854585bcbf1ef030e7b46ce0df62b3fa081243fe875f8eccfb3212ae",
+      "tls:params_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+    }
+  },
+  "agent": {
+    "tls:software/trace_ls-1.0.1-0a7d1cddef8497aa": {
+      "prov:type": {
+        "$": "prov:SoftwareAgent",
+        "type": "xsd:QName"
+      },
+      "tls:version": "1.0.1",
+      "tls:source_sha256": "0a7d1cddef8497aa4bf533efa122b1b26e1b04358a282eee227bcabc06d228ae"
+    }
+  },
+  "used": {
+    "_:u1_0": {
+      "prov:activity": "tls:block/1-register_inputs",
+      "prov:entity": "tls:artefact/config/westjava.yaml@9d4fa97f683574a6"
+    },
+    "_:u1_1": {
+      "prov:activity": "tls:block/1-register_inputs",
+      "prov:entity": "tls:artefact/data/trace_ls_grid_partA_terrain_500m.csv@553f83480bd0a655"
+    },
+    "_:u1_2": {
+      "prov:activity": "tls:block/1-register_inputs",
+      "prov:entity": "tls:artefact/data/trace_ls_grid_partB_rain_500m.csv@0075021f5bf1054f"
+    },
+    "_:u1_3": {
+      "prov:activity": "tls:block/1-register_inputs",
+      "prov:entity": "tls:artefact/data/trace_ls_grid_partC_litho_500m.csv@76e4289ef9d6abd6"
+    },
+    "_:u1_4": {
+      "prov:activity": "tls:block/1-register_inputs",
+      "prov:entity": "tls:artefact/data/trace_ls_admin_units.csv@1353ed0fd1cbcec5"
+    },
+    "_:u1_5": {
+      "prov:activity": "tls:block/1-register_inputs",
+      "prov:entity": "tls:artefact/data/NASA_GLC_WJ_Raw.csv@5920845f9b82856f"
+    },
+    "_:u1_6": {
+      "prov:activity": "tls:block/1-register_inputs",
+      "prov:entity": "tls:artefact/data/UGLC_Java_Raw.csv@ee9235afdf29633d"
+    },
+    "_:u1_7": {
+      "prov:activity": "tls:block/1-register_inputs",
+      "prov:entity": "tls:artefact/data/dpmd_landslide_counts.csv@8f1a4a0bea4d4318"
+    },
+    "_:u1_8": {
+      "prov:activity": "tls:block/1-register_inputs",
+      "prov:entity": "tls:artefact/gee/trace_ls_extract_westjava.js@aa4ad36d190e7735"
+    },
+    "_:u1_9": {
+      "prov:activity": "tls:block/1-register_inputs",
+      "prov:entity": "tls:artefact/scripts/prepare_lithology.py@a7a11b4560fc5b2c"
+    },
+    "_:u1_10": {
+      "prov:activity": "tls:block/1-register_inputs",
+      "prov:entity": "tls:artefact/config/lithology_scores.csv@d6a6052d0b1d82f5"
+    },
+    "_:u2_0": {
+      "prov:activity": "tls:block/2-criteria",
+      "prov:entity": "tls:artefact/data/trace_ls_grid_partA_terrain_500m.csv@553f83480bd0a655"
+    },
+    "_:u2_1": {
+      "prov:activity": "tls:block/2-criteria",
+      "prov:entity": "tls:artefact/data/trace_ls_grid_partB_rain_500m.csv@0075021f5bf1054f"
+    },
+    "_:u2_2": {
+      "prov:activity": "tls:block/2-criteria",
+      "prov:entity": "tls:artefact/data/trace_ls_grid_partC_litho_500m.csv@76e4289ef9d6abd6"
+    },
+    "_:u3_0": {
+      "prov:activity": "tls:block/3-inventory",
+      "prov:entity": "tls:artefact/data/NASA_GLC_WJ_Raw.csv@5920845f9b82856f"
+    },
+    "_:u3_1": {
+      "prov:activity": "tls:block/3-inventory",
+      "prov:entity": "tls:artefact/data/UGLC_Java_Raw.csv@ee9235afdf29633d"
+    },
+    "_:u4_0": {
+      "prov:activity": "tls:block/4-weights",
+      "prov:entity": "tls:artefact/outputs/westjava/criteria_matrix.csv@bd48ed8977ea1d48"
+    },
+    "_:u6_0": {
+      "prov:activity": "tls:block/6-susceptibility",
+      "prov:entity": "tls:artefact/outputs/westjava/criteria_matrix.csv@bd48ed8977ea1d48"
+    },
+    "_:u6_1": {
+      "prov:activity": "tls:block/6-susceptibility",
+      "prov:entity": "tls:artefact/outputs/westjava/weights.json@bb7b31bbfb3bffad"
+    },
+    "_:u6_2": {
+      "prov:activity": "tls:block/6-susceptibility",
+      "prov:entity": "tls:artefact/outputs/westjava/events.csv@103eefaa0695187d"
+    },
+    "_:u6_3": {
+      "prov:activity": "tls:block/6-susceptibility",
+      "prov:entity": "tls:artefact/outputs/westjava/background_cells.csv@089491e0247d588d"
+    },
+    "_:u6_4": {
+      "prov:activity": "tls:block/6-susceptibility",
+      "prov:entity": "tls:artefact/outputs/westjava/background_cells_target_group.csv@dacc7d52ccd61ed4"
+    },
+    "_:u7_0": {
+      "prov:activity": "tls:block/7-validation",
+      "prov:entity": "tls:artefact/outputs/westjava/cell_folds.csv@6f6fb14320063e73"
+    },
+    "_:u7_1": {
+      "prov:activity": "tls:block/7-validation",
+      "prov:entity": "tls:artefact/outputs/westjava/events.csv@103eefaa0695187d"
+    },
+    "_:u7_2": {
+      "prov:activity": "tls:block/7-validation",
+      "prov:entity": "tls:artefact/outputs/westjava/background_cells.csv@089491e0247d588d"
+    },
+    "_:u8_0": {
+      "prov:activity": "tls:block/8-simulation",
+      "prov:entity": "tls:artefact/outputs/westjava/criteria_matrix.csv@bd48ed8977ea1d48"
+    },
+    "_:u8_1": {
+      "prov:activity": "tls:block/8-simulation",
+      "prov:entity": "tls:artefact/outputs/westjava/events.csv@103eefaa0695187d"
+    },
+    "_:u9_0": {
+      "prov:activity": "tls:block/9-sensitivity",
+      "prov:entity": "tls:artefact/outputs/westjava/criteria_matrix.csv@bd48ed8977ea1d48"
+    },
+    "_:u9_1": {
+      "prov:activity": "tls:block/9-sensitivity",
+      "prov:entity": "tls:artefact/outputs/westjava/weights.json@bb7b31bbfb3bffad"
+    },
+    "_:u10_0": {
+      "prov:activity": "tls:block/10-priority",
+      "prov:entity": "tls:artefact/outputs/westjava/susceptibility_maps.csv@55e0940652d75bcd"
+    },
+    "_:u10_1": {
+      "prov:activity": "tls:block/10-priority",
+      "prov:entity": "tls:artefact/outputs/westjava/criteria_matrix.csv@bd48ed8977ea1d48"
+    }
+  },
+  "wasGeneratedBy": {
+    "_:g2_0": {
+      "prov:entity": "tls:artefact/outputs/westjava/criteria_matrix.csv@bd48ed8977ea1d48",
+      "prov:activity": "tls:block/2-criteria",
+      "prov:time": "2026-10-03T04:52:46.585150Z"
+    },
+    "_:g2_1": {
+      "prov:entity": "tls:artefact/outputs/westjava/criteria_qa.json@67328b531e1ed5b8",
+      "prov:activity": "tls:block/2-criteria",
+      "prov:time": "2026-10-03T04:52:46.585150Z"
+    },
+    "_:g3_0": {
+      "prov:entity": "tls:artefact/outputs/westjava/events.csv@103eefaa0695187d",
+      "prov:activity": "tls:block/3-inventory",
+      "prov:time": "2026-10-03T04:52:46.836057Z"
+    },
+    "_:g3_1": {
+      "prov:entity": "tls:artefact/outputs/westjava/inventory_lineage_links.csv@f190ae8496bba141",
+      "prov:activity": "tls:block/3-inventory",
+      "prov:time": "2026-10-03T04:52:46.836057Z"
+    },
+    "_:g3_2": {
+      "prov:entity": "tls:artefact/outputs/westjava/inventory_decisions.csv@4d8d7e00825d5620",
+      "prov:activity": "tls:block/3-inventory",
+      "prov:time": "2026-10-03T04:52:46.836057Z"
+    },
+    "_:g3_3": {
+      "prov:entity": "tls:artefact/outputs/westjava/inventory_audit.json@51540eb6e183cb12",
+      "prov:activity": "tls:block/3-inventory",
+      "prov:time": "2026-10-03T04:52:46.836057Z"
+    },
+    "_:g4_0": {
+      "prov:entity": "tls:artefact/outputs/westjava/weights.json@bb7b31bbfb3bffad",
+      "prov:activity": "tls:block/4-weights",
+      "prov:time": "2026-10-03T04:52:47.433587Z"
+    },
+    "_:g5_0": {
+      "prov:entity": "tls:artefact/outputs/westjava/cell_folds.csv@6f6fb14320063e73",
+      "prov:activity": "tls:block/5-folds",
+      "prov:time": "2026-10-03T04:52:47.603969Z"
+    },
+    "_:g5_1": {
+      "prov:entity": "tls:artefact/outputs/westjava/background_cells.csv@089491e0247d588d",
+      "prov:activity": "tls:block/5-folds",
+      "prov:time": "2026-10-03T04:52:47.603969Z"
+    },
+    "_:g5_2": {
+      "prov:entity": "tls:artefact/outputs/westjava/background_cells_target_group.csv@dacc7d52ccd61ed4",
+      "prov:activity": "tls:block/5-folds",
+      "prov:time": "2026-10-03T04:52:47.603969Z"
+    },
+    "_:g6_0": {
+      "prov:entity": "tls:artefact/outputs/westjava/susceptibility_maps.csv@55e0940652d75bcd",
+      "prov:activity": "tls:block/6-susceptibility",
+      "prov:time": "2026-10-03T04:52:59.415775Z"
+    },
+    "_:g6_1": {
+      "prov:entity": "tls:artefact/outputs/westjava/full_fit_models.json@edf59b98f4187311",
+      "prov:activity": "tls:block/6-susceptibility",
+      "prov:time": "2026-10-03T04:52:59.415775Z"
+    },
+    "_:g7_0": {
+      "prov:entity": "tls:artefact/outputs/westjava/validation_summary.csv@c6962af0cef6c48e",
+      "prov:activity": "tls:block/7-validation",
+      "prov:time": "2026-10-03T04:53:03.941718Z"
+    },
+    "_:g7_1": {
+      "prov:entity": "tls:artefact/outputs/westjava/validation_accuracy_strata.csv@4de459426a2e8dc8",
+      "prov:activity": "tls:block/7-validation",
+      "prov:time": "2026-10-03T04:53:03.941718Z"
+    },
+    "_:g7_2": {
+      "prov:entity": "tls:artefact/outputs/westjava/validation_per_event.csv@1338d5eeebcda280",
+      "prov:activity": "tls:block/7-validation",
+      "prov:time": "2026-10-03T04:53:03.941718Z"
+    },
+    "_:g7_3": {
+      "prov:entity": "tls:artefact/outputs/westjava/validation_mc_auc.csv@b911c850f6ef1dc2",
+      "prov:activity": "tls:block/7-validation",
+      "prov:time": "2026-10-03T04:53:03.941718Z"
+    },
+    "_:g7_4": {
+      "prov:entity": "tls:artefact/outputs/westjava/validation_folds.json@a8dd024823da31c5",
+      "prov:activity": "tls:block/7-validation",
+      "prov:time": "2026-10-03T04:53:03.941718Z"
+    },
+    "_:g7_5": {
+      "prov:entity": "tls:artefact/outputs/westjava/validation_pairs.csv@1c3cd8c65013129a",
+      "prov:activity": "tls:block/7-validation",
+      "prov:time": "2026-10-03T04:53:03.941718Z"
+    },
+    "_:g7_6": {
+      "prov:entity": "tls:artefact/outputs/westjava/validation_p2_priors.csv@5ebcf993ac1be490",
+      "prov:activity": "tls:block/7-validation",
+      "prov:time": "2026-10-03T04:53:03.941718Z"
+    },
+    "_:g7_7": {
+      "prov:entity": "tls:artefact/outputs/westjava/promethee_thresholds.csv@cb357b5b6c993057",
+      "prov:activity": "tls:block/7-validation",
+      "prov:time": "2026-10-03T04:53:03.941718Z"
+    },
+    "_:g8_0": {
+      "prov:entity": "tls:artefact/outputs/westjava/simulation/sim_auc_replicates.csv@fca90c269b90228f",
+      "prov:activity": "tls:block/8-simulation",
+      "prov:time": "2026-10-03T04:55:15.522976Z"
+    },
+    "_:g8_1": {
+      "prov:entity": "tls:artefact/outputs/westjava/simulation/sim_auc_summary.csv@a7df673789eb1ea4",
+      "prov:activity": "tls:block/8-simulation",
+      "prov:time": "2026-10-03T04:55:15.522976Z"
+    },
+    "_:g8_2": {
+      "prov:entity": "tls:artefact/outputs/westjava/simulation/sim_lr_coefficients.csv@39f677fc9e119291",
+      "prov:activity": "tls:block/8-simulation",
+      "prov:time": "2026-10-03T04:55:15.522976Z"
+    },
+    "_:g8_3": {
+      "prov:entity": "tls:artefact/outputs/westjava/simulation/sim_lr_coefficients_summary.csv@cee9913e3b500b60",
+      "prov:activity": "tls:block/8-simulation",
+      "prov:time": "2026-10-03T04:55:15.522976Z"
+    },
+    "_:g8_4": {
+      "prov:entity": "tls:artefact/outputs/westjava/simulation/sim_meta.json@2b81e250d9f7e747",
+      "prov:activity": "tls:block/8-simulation",
+      "prov:time": "2026-10-03T04:55:15.522976Z"
+    },
+    "_:g8_5": {
+      "prov:entity": "tls:artefact/outputs/westjava/simulation/sim_ranking_fidelity.csv@681405c906b91ec3",
+      "prov:activity": "tls:block/8-simulation",
+      "prov:time": "2026-10-03T04:55:15.522976Z"
+    },
+    "_:g9_0": {
+      "prov:entity": "tls:artefact/outputs/westjava/sensitivity_cells.csv@534354ead0edf84e",
+      "prov:activity": "tls:block/9-sensitivity",
+      "prov:time": "2026-10-03T04:56:21.013447Z"
+    },
+    "_:g9_1": {
+      "prov:entity": "tls:artefact/outputs/westjava/sensitivity_auc.csv@6228b95a55349cc7",
+      "prov:activity": "tls:block/9-sensitivity",
+      "prov:time": "2026-10-03T04:56:21.013447Z"
+    },
+    "_:g9_2": {
+      "prov:entity": "tls:artefact/outputs/westjava/sensitivity_unit_ranks.csv@114e8d5bf6d9c498",
+      "prov:activity": "tls:block/9-sensitivity",
+      "prov:time": "2026-10-03T04:56:21.013447Z"
+    },
+    "_:g10_0": {
+      "prov:entity": "tls:artefact/outputs/westjava/priority_units.csv@99de9cc7dc347e72",
+      "prov:activity": "tls:block/10-priority",
+      "prov:time": "2026-10-03T04:56:22.408623Z"
+    },
+    "_:g10_1": {
+      "prov:entity": "tls:artefact/outputs/westjava/priority_external_check.json@b3b2952b501243af",
+      "prov:activity": "tls:block/10-priority",
+      "prov:time": "2026-10-03T04:56:22.408623Z"
+    },
+    "_:g10_2": {
+      "prov:entity": "tls:artefact/outputs/westjava/proofs/unit_8.json@a3c9685261ecc1c8",
+      "prov:activity": "tls:block/10-priority",
+      "prov:time": "2026-10-03T04:56:22.408623Z"
+    },
+    "_:g10_3": {
+      "prov:entity": "tls:artefact/outputs/westjava/proofs/unit_6.json@880c352a8afde5da",
+      "prov:activity": "tls:block/10-priority",
+      "prov:time": "2026-10-03T04:56:22.408623Z"
+    },
+    "_:g10_4": {
+      "prov:entity": "tls:artefact/outputs/westjava/proofs/unit_4.json@b3ab05a8df75109d",
+      "prov:activity": "tls:block/10-priority",
+      "prov:time": "2026-10-03T04:56:22.408623Z"
+    },
+    "_:g10_5": {
+      "prov:entity": "tls:artefact/outputs/westjava/proofs/unit_27.json@d20f99d7a39749d3",
+      "prov:activity": "tls:block/10-priority",
+      "prov:time": "2026-10-03T04:56:22.408623Z"
+    },
+    "_:g10_6": {
+      "prov:entity": "tls:artefact/outputs/westjava/proofs/unit_25.json@ccddd02a25e872ce",
+      "prov:activity": "tls:block/10-priority",
+      "prov:time": "2026-10-03T04:56:22.408623Z"
+    },
+    "_:g10_7": {
+      "prov:entity": "tls:artefact/outputs/westjava/proofs/unit_2.json@7dcb132588834a41",
+      "prov:activity": "tls:block/10-priority",
+      "prov:time": "2026-10-03T04:56:22.408623Z"
+    },
+    "_:g10_8": {
+      "prov:entity": "tls:artefact/outputs/westjava/proofs/unit_5.json@c2c3e54d327c6822",
+      "prov:activity": "tls:block/10-priority",
+      "prov:time": "2026-10-03T04:56:22.408623Z"
+    },
+    "_:g10_9": {
+      "prov:entity": "tls:artefact/outputs/westjava/proofs/unit_20.json@39e695877f946050",
+      "prov:activity": "tls:block/10-priority",
+      "prov:time": "2026-10-03T04:56:22.408623Z"
+    },
+    "_:g10_10": {
+      "prov:entity": "tls:artefact/outputs/westjava/proofs/unit_14.json@769c32554e4968d2",
+      "prov:activity": "tls:block/10-priority",
+      "prov:time": "2026-10-03T04:56:22.408623Z"
+    },
+    "_:g10_11": {
+      "prov:entity": "tls:artefact/outputs/westjava/proofs/unit_1.json@3ea63fb3138f2a06",
+      "prov:activity": "tls:block/10-priority",
+      "prov:time": "2026-10-03T04:56:22.408623Z"
+    },
+    "_:g10_12": {
+      "prov:entity": "tls:artefact/outputs/westjava/proofs/unit_26.json@2e1c5f09618e6572",
+      "prov:activity": "tls:block/10-priority",
+      "prov:time": "2026-10-03T04:56:22.408623Z"
+    },
+    "_:g10_13": {
+      "prov:entity": "tls:artefact/outputs/westjava/proofs/unit_22.json@4ca070ce997dc848",
+      "prov:activity": "tls:block/10-priority",
+      "prov:time": "2026-10-03T04:56:22.408623Z"
+    },
+    "_:g10_14": {
+      "prov:entity": "tls:artefact/outputs/westjava/proofs/unit_21.json@39eb0ce95e3d75c5",
+      "prov:activity": "tls:block/10-priority",
+      "prov:time": "2026-10-03T04:56:22.408623Z"
+    },
+    "_:g10_15": {
+      "prov:entity": "tls:artefact/outputs/westjava/proofs/unit_24.json@bda7bbdb9ab8e022",
+      "prov:activity": "tls:block/10-priority",
+      "prov:time": "2026-10-03T04:56:22.408623Z"
+    },
+    "_:g10_16": {
+      "prov:entity": "tls:artefact/outputs/westjava/proofs/unit_23.json@1e59e29b86cf5729",
+      "prov:activity": "tls:block/10-priority",
+      "prov:time": "2026-10-03T04:56:22.408623Z"
+    },
+    "_:g10_17": {
+      "prov:entity": "tls:artefact/outputs/westjava/proofs/unit_19.json@a13b771b71716c5c",
+      "prov:activity": "tls:block/10-priority",
+      "prov:time": "2026-10-03T04:56:22.408623Z"
+    },
+    "_:g10_18": {
+      "prov:entity": "tls:artefact/outputs/westjava/proofs/unit_10.json@0083a14ac3da054a",
+      "prov:activity": "tls:block/10-priority",
+      "prov:time": "2026-10-03T04:56:22.408623Z"
+    },
+    "_:g10_19": {
+      "prov:entity": "tls:artefact/outputs/westjava/proofs/unit_18.json@344db6548c8bfae2",
+      "prov:activity": "tls:block/10-priority",
+      "prov:time": "2026-10-03T04:56:22.408623Z"
+    },
+    "_:g10_20": {
+      "prov:entity": "tls:artefact/outputs/westjava/proofs/unit_7.json@bbf634e0fe4e4fbf",
+      "prov:activity": "tls:block/10-priority",
+      "prov:time": "2026-10-03T04:56:22.408623Z"
+    },
+    "_:g10_21": {
+      "prov:entity": "tls:artefact/outputs/westjava/proofs/unit_12.json@1a01e06f3e8f237e",
+      "prov:activity": "tls:block/10-priority",
+      "prov:time": "2026-10-03T04:56:22.408623Z"
+    },
+    "_:g10_22": {
+      "prov:entity": "tls:artefact/outputs/westjava/proofs/unit_9.json@ece7e39edf2d15a7",
+      "prov:activity": "tls:block/10-priority",
+      "prov:time": "2026-10-03T04:56:22.408623Z"
+    },
+    "_:g10_23": {
+      "prov:entity": "tls:artefact/outputs/westjava/proofs/unit_3.json@29b1fc4859a65529",
+      "prov:activity": "tls:block/10-priority",
+      "prov:time": "2026-10-03T04:56:22.408623Z"
+    },
+    "_:g10_24": {
+      "prov:entity": "tls:artefact/outputs/westjava/proofs/unit_13.json@7e9693a24a88988b",
+      "prov:activity": "tls:block/10-priority",
+      "prov:time": "2026-10-03T04:56:22.408623Z"
+    },
+    "_:g10_25": {
+      "prov:entity": "tls:artefact/outputs/westjava/proofs/unit_11.json@cc40b5926e8648aa",
+      "prov:activity": "tls:block/10-priority",
+      "prov:time": "2026-10-03T04:56:22.408623Z"
+    },
+    "_:g10_26": {
+      "prov:entity": "tls:artefact/outputs/westjava/proofs/unit_16.json@c609ef6d99b5b587",
+      "prov:activity": "tls:block/10-priority",
+      "prov:time": "2026-10-03T04:56:22.408623Z"
+    },
+    "_:g10_27": {
+      "prov:entity": "tls:artefact/outputs/westjava/proofs/unit_15.json@556cc80fc4ed1c8a",
+      "prov:activity": "tls:block/10-priority",
+      "prov:time": "2026-10-03T04:56:22.408623Z"
+    },
+    "_:g10_28": {
+      "prov:entity": "tls:artefact/outputs/westjava/proofs/unit_17.json@9c75bb3e4825e979",
+      "prov:activity": "tls:block/10-priority",
+      "prov:time": "2026-10-03T04:56:22.408623Z"
+    },
+    "_:g11_0": {
+      "prov:entity": "tls:artefact/outputs/westjava/fig3_inventory_audit.png@090c4f2c2e9880ee",
+      "prov:activity": "tls:block/11-figures",
+      "prov:time": "2026-10-03T04:56:27.381851Z"
+    },
+    "_:g11_1": {
+      "prov:entity": "tls:artefact/outputs/westjava/fig3_inventory_audit.pdf@3258be2e0de6118e",
+      "prov:activity": "tls:block/11-figures",
+      "prov:time": "2026-10-03T04:56:27.381851Z"
+    },
+    "_:g11_2": {
+      "prov:entity": "tls:artefact/outputs/westjava/fig4_susceptibility_maps.png@6aa78949e6266fa7",
+      "prov:activity": "tls:block/11-figures",
+      "prov:time": "2026-10-03T04:56:27.381851Z"
+    },
+    "_:g11_3": {
+      "prov:entity": "tls:artefact/outputs/westjava/fig4_susceptibility_maps.pdf@ead2a6e6cb376c90",
+      "prov:activity": "tls:block/11-figures",
+      "prov:time": "2026-10-03T04:56:27.381851Z"
+    },
+    "_:g11_4": {
+      "prov:entity": "tls:artefact/outputs/westjava/fig5_validation_positional.png@3f6499c02096d27b",
+      "prov:activity": "tls:block/11-figures",
+      "prov:time": "2026-10-03T04:56:27.381851Z"
+    },
+    "_:g11_5": {
+      "prov:entity": "tls:artefact/outputs/westjava/fig5_validation_positional.pdf@a5fe06867ef276d3",
+      "prov:activity": "tls:block/11-figures",
+      "prov:time": "2026-10-03T04:56:27.381851Z"
+    },
+    "_:g11_6": {
+      "prov:entity": "tls:artefact/outputs/westjava/fig6_sensitivity_priority.png@9ddd49aa8140797d",
+      "prov:activity": "tls:block/11-figures",
+      "prov:time": "2026-10-03T04:56:27.381851Z"
+    },
+    "_:g11_7": {
+      "prov:entity": "tls:artefact/outputs/westjava/fig6_sensitivity_priority.pdf@82a4ad1f04f79f4b",
+      "prov:activity": "tls:block/11-figures",
+      "prov:time": "2026-10-03T04:56:27.381851Z"
+    },
+    "_:g11_8": {
+      "prov:entity": "tls:artefact/outputs/westjava/fig8_known_truth_experiment.png@c1a00c679dfff1cc",
+      "prov:activity": "tls:block/11-figures",
+      "prov:time": "2026-10-03T04:56:27.381851Z"
+    },
+    "_:g11_9": {
+      "prov:entity": "tls:artefact/outputs/westjava/fig8_known_truth_experiment.pdf@5bdaa0c0d176aef0",
+      "prov:activity": "tls:block/11-figures",
+      "prov:time": "2026-10-03T04:56:27.381851Z"
+    },
+    "_:g12_0": {
+      "prov:entity": "tls:artefact/outputs/westjava/run_summary.json@460415da29fe2ad8",
+      "prov:activity": "tls:block/12-finalise",
+      "prov:time": "2026-10-03T04:56:27.383026Z"
+    }
+  },
+  "wasAssociatedWith": {
+    "_:assoc0": {
+      "prov:activity": "tls:block/0-genesis",
+      "prov:agent": "tls:software/trace_ls-1.0.1-0a7d1cddef8497aa"
+    },
+    "_:assoc1": {
+      "prov:activity": "tls:block/1-register_inputs",
+      "prov:agent": "tls:software/trace_ls-1.0.1-0a7d1cddef8497aa"
+    },
+    "_:assoc2": {
+      "prov:activity": "tls:block/2-criteria",
+      "prov:agent": "tls:software/trace_ls-1.0.1-0a7d1cddef8497aa"
+    },
+    "_:assoc3": {
+      "prov:activity": "tls:block/3-inventory",
+      "prov:agent": "tls:software/trace_ls-1.0.1-0a7d1cddef8497aa"
+    },
+    "_:assoc4": {
+      "prov:activity": "tls:block/4-weights",
+      "prov:agent": "tls:software/trace_ls-1.0.1-0a7d1cddef8497aa"
+    },
+    "_:assoc5": {
+      "prov:activity": "tls:block/5-folds",
+      "prov:agent": "tls:software/trace_ls-1.0.1-0a7d1cddef8497aa"
+    },
+    "_:assoc6": {
+      "prov:activity": "tls:block/6-susceptibility",
+      "prov:agent": "tls:software/trace_ls-1.0.1-0a7d1cddef8497aa"
+    },
+    "_:assoc7": {
+      "prov:activity": "tls:block/7-validation",
+      "prov:agent": "tls:software/trace_ls-1.0.1-0a7d1cddef8497aa"
+    },
+    "_:assoc8": {
+      "prov:activity": "tls:block/8-simulation",
+      "prov:agent": "tls:software/trace_ls-1.0.1-0a7d1cddef8497aa"
+    },
+    "_:assoc9": {
+      "prov:activity": "tls:block/9-sensitivity",
+      "prov:agent": "tls:software/trace_ls-1.0.1-0a7d1cddef8497aa"
+    },
+    "_:assoc10": {
+      "prov:activity": "tls:block/10-priority",
+      "prov:agent": "tls:software/trace_ls-1.0.1-0a7d1cddef8497aa"
+    },
+    "_:assoc11": {
+      "prov:activity": "tls:block/11-figures",
+      "prov:agent": "tls:software/trace_ls-1.0.1-0a7d1cddef8497aa"
+    },
+    "_:assoc12": {
+      "prov:activity": "tls:block/12-finalise",
+      "prov:agent": "tls:software/trace_ls-1.0.1-0a7d1cddef8497aa"
+    }
+  },
+  "wasInformedBy": {
+    "_:i1": {
+      "prov:informed": "tls:block/1-register_inputs",
+      "prov:informant": "tls:block/0-genesis"
+    },
+    "_:i2": {
+      "prov:informed": "tls:block/2-criteria",
+      "prov:informant": "tls:block/1-register_inputs"
+    },
+    "_:i3": {
+      "prov:informed": "tls:block/3-inventory",
+      "prov:informant": "tls:block/2-criteria"
+    },
+    "_:i4": {
+      "prov:informed": "tls:block/4-weights",
+      "prov:informant": "tls:block/3-inventory"
+    },
+    "_:i5": {
+      "prov:informed": "tls:block/5-folds",
+      "prov:informant": "tls:block/4-weights"
+    },
+    "_:i6": {
+      "prov:informed": "tls:block/6-susceptibility",
+      "prov:informant": "tls:block/5-folds"
+    },
+    "_:i7": {
+      "prov:informed": "tls:block/7-validation",
+      "prov:informant": "tls:block/6-susceptibility"
+    },
+    "_:i8": {
+      "prov:informed": "tls:block/8-simulation",
+      "prov:informant": "tls:block/7-validation"
+    },
+    "_:i9": {
+      "prov:informed": "tls:block/9-sensitivity",
+      "prov:informant": "tls:block/8-simulation"
+    },
+    "_:i10": {
+      "prov:informed": "tls:block/10-priority",
+      "prov:informant": "tls:block/9-sensitivity"
+    },
+    "_:i11": {
+      "prov:informed": "tls:block/11-figures",
+      "prov:informant": "tls:block/10-priority"
+    },
+    "_:i12": {
+      "prov:informed": "tls:block/12-finalise",
+      "prov:informant": "tls:block/11-figures"
+    }
+  }
+}

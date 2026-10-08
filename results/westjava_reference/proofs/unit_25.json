@@ -1,0 +1,43 @@
+{
+  "how_to_verify": "trace-ls verify-proof <this file> --ledger ledger.jsonl",
+  "ledger_step": "priority",
+  "proof": [
+    [
+      "R",
+      "58082899c54a23ebc3869fd122411f6ce5d2cb24e3c825ad6b22a70c3505acfb"
+    ],
+    [
+      "R",
+      "26ecd4fdddb4f171540292641f43afd67662353d22d14996a708c9a78283708e"
+    ],
+    [
+      "L",
+      "4c6854f74cc958fcc75e5b6aaa453f5ac713de4243aca7b7f88bec9ee732ca3d"
+    ],
+    [
+      "R",
+      "27f6381deb991a62c5fca029c372277cfa5e6507f782ec124c6a3c3b3d405c89"
+    ],
+    [
+      "R",
+      "512987cc23f0c246cfd0387cee18870cb6f423f784d3be15ab4321e3e79fbd68"
+    ]
+  ],
+  "record": {
+    "E_share": 0.141362,
+    "E_top": 373309.255,
+    "H_top": 0.232992,
+    "config_sha256": "322aad4362bc90f0ff2c6db5edc47751de5c14087943fe35946b9fcaba3add6a",
+    "consensus": 0.808642,
+    "priority_class": "High",
+    "rank": 5,
+    "score_PROM": 0.527309,
+    "score_SAW": 0.783816,
+    "score_TOPSIS": 0.746525,
+    "unit": 25,
+    "unit_name": "Sukabumi"
+  },
+  "root": "42efa3e0f61a0bd81e9df310dc0443760c2ba190059dd3bb270cacd485839554",
+  "root_key": "units",
+  "unit": 25
+}

@@ -1,0 +1,43 @@
+{
+  "how_to_verify": "trace-ls verify-proof <this file> --ledger ledger.jsonl",
+  "ledger_step": "priority",
+  "proof": [
+    [
+      "L",
+      "35fba6c12efbccf8b18c084b511a97c43343505e81f463ed97042c382bbdd2ae"
+    ],
+    [
+      "L",
+      "c8e7ce6a67180bbb02c7aa049a5247b2c74a91d0ce4ea7ac66f09b89cffd0369"
+    ],
+    [
+      "R",
+      "5f466ee92046a931781de817065c8e5179e3ea1b7c1a899875796cc4a4ee1789"
+    ],
+    [
+      "R",
+      "7c0cb0fc27db9a95e00c1dc76aa2cdae4f3ad78af28b72581fc07e3b7a6fba47"
+    ],
+    [
+      "L",
+      "c86bff1cacf58442c7739c0bc118163c66b8e38827eb9d528eee91df16e37850"
+    ]
+  ],
+  "record": {
+    "E_share": 0.001649,
+    "E_top": 269.2,
+    "H_top": 0.002532,
+    "config_sha256": "322aad4362bc90f0ff2c6db5edc47751de5c14087943fe35946b9fcaba3add6a",
+    "consensus": 0.277778,
+    "priority_class": "Low",
+    "rank": 20,
+    "score_PROM": -0.444599,
+    "score_SAW": 0.169813,
+    "score_TOPSIS": 0.247647,
+    "unit": 12,
+    "unit_name": "Kota Banjar"
+  },
+  "root": "42efa3e0f61a0bd81e9df310dc0443760c2ba190059dd3bb270cacd485839554",
+  "root_key": "units",
+  "unit": 12
+}

@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TRACE-LS proof verifier</title>
+<style>
+  :root { --fg:#1d1d1f; --muted:#5f6368; --ok:#137333; --bad:#b3261e; --bg:#fafafa; --card:#fff; --line:#dadce0; }
+  body { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; color: var(--fg); background: var(--bg);
+         margin: 0; padding: 24px 16px; }
+  main { max-width: 760px; margin: 0 auto; }
+  h1 { font-size: 1.4rem; margin: 0 0 4px; }
+  p.lead { color: var(--muted); margin: 0 0 20px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 16px; margin-bottom: 14px; }
+  label { display: block; font-weight: 600; margin: 10px 0 4px; }
+  input[type=text] { width: 100%; box-sizing: border-box; padding: 8px; font-family: ui-monospace, monospace; }
+  button { margin-top: 14px; padding: 9px 18px; font-size: 1rem; border-radius: 8px; border: 0; background: #1a73e8; color: #fff; cursor: pointer; }
+  .ok { color: var(--ok); font-weight: 700; } .bad { color: var(--bad); font-weight: 700; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  td { border-top: 1px solid var(--line); padding: 5px 6px; vertical-align: top; word-break: break-all; }
+  td:first-child { color: var(--muted); width: 38%; word-break: normal; }
+  small { color: var(--muted); }
+</style>
+</head>
+<body>
+<main>
+  <h1>TRACE-LS proof verifier</h1>
+  <p class="lead">Checks a regency or grid-cell record against the published provenance ledger, entirely in this browser
+    (nothing is uploaded). Hashing follows SHA-256 over RFC 8785 canonical JSON.</p>
+  <div class="card">
+    <label for="proof">1. Proof file (<code>proofs/unit_*.json</code> or <code>cell_*.json</code>)</label>
+    <input id="proof" type="file" accept=".json,application/json">
+    <label for="ledger">2. Ledger (<code>ledger.jsonl</code>), optional but recommended</label>
+    <input id="ledger" type="file" accept=".jsonl,.json,.txt">
+    <label for="head">3. Published ledger head (from the paper, the Zenodo record or the RFC 3161 time-stamp), optional</label>
+    <input id="head" type="text" placeholder="64 hexadecimal characters">
+    <button id="go">Verify</button>
+  </div>
+  <div class="card" id="out" hidden></div>
+  <p><small>Command-line equivalent: <code>trace-ls verify-proof FILE --ledger ledger.jsonl --expected-head HEAD</code></small></p>
+</main>
+<script src="verify-core.js"></script>
+<script>
+const $ = (id) => document.getElementById(id);
+const read = (f) => new Promise((ok, err) => { const r = new FileReader(); r.onload = () => ok(r.result); r.onerror = err; r.readAsText(f); });
+const mark = (v) => v === undefined ? "–" : (v ? '<span class="ok">yes</span>' : '<span class="bad">no</span>');
+const esc = (s) => String(s).replace(/[&<>]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;" }[c]));
+$("go").onclick = async () => {
+  const out = $("out"); out.hidden = false;
+  try {
+    if (!$("proof").files[0]) throw new Error("choose a proof file first");
+    const proof = JSON.parse(await read($("proof").files[0]));
+    const ledger = $("ledger").files[0] ? await read($("ledger").files[0]) : null;
+    const r = await verifyAll(proof, ledger, $("head").value.trim() || null);
+    const rows = [
+      ["Record", esc(JSON.stringify(proof.record))],
+      ["Record reproduces Merkle root", mark(r.proof_ok) + ` <small>(${r.proof_hashes} sibling hashes)</small>`],
+      ["Ledger hash chain intact", ledger ? mark(r.chain_ok) : "not checked"],
+      ["Root recorded by ledger step '" + esc(proof.ledger_step || "?") + "'", ledger ? mark(r.root_in_ledger_block) : "not checked"],
+      ["Ledger head", r.ledger_head ? "<code>" + r.ledger_head + "</code>" : "–"],
+      ["Head equals published head", r.anchor_ok === undefined ? "not checked" : mark(r.anchor_ok)],
+    ];
+    out.innerHTML = `<p class="${r.ok ? "ok" : "bad"}">${r.ok ? "VERIFIED" : "NOT VERIFIED"}</p>` +
+      "<table>" + rows.map(([a, b]) => `<tr><td>${a}</td><td>${b}</td></tr>`).join("") + "</table>" +
+      (r.chain_problems && r.chain_problems.length ? "<p class='bad'>" + r.chain_problems.map(esc).join("<br>") + "</p>" : "");
+  } catch (e) { out.innerHTML = `<p class="bad">${esc(e.message)}</p>`; }
+};
+</script>
+</body>
+</html>

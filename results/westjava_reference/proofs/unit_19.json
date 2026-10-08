@@ -1,0 +1,43 @@
+{
+  "how_to_verify": "trace-ls verify-proof <this file> --ledger ledger.jsonl",
+  "ledger_step": "priority",
+  "proof": [
+    [
+      "L",
+      "3cea28697f37f0542f7335d577fd76de65afc8067732bb7953b56a9fdae002ad"
+    ],
+    [
+      "L",
+      "96c3aea6335c78705be8f41fad7666cccafd9feaccba2aa189e5673b49a044fa"
+    ],
+    [
+      "L",
+      "f4346088f29d5a3c307d6b79042d11f93315a5c029c561c1c80b89796cb23666"
+    ],
+    [
+      "L",
+      "504385c3912df2abe18419869e4f10a332b72f7c9e99ec7dacc317b0a8931de5"
+    ],
+    [
+      "R",
+      "512987cc23f0c246cfd0387cee18870cb6f423f784d3be15ab4321e3e79fbd68"
+    ]
+  ],
+  "record": {
+    "E_share": 0.007217,
+    "E_top": 5240.635,
+    "H_top": 0.016518,
+    "config_sha256": "322aad4362bc90f0ff2c6db5edc47751de5c14087943fe35946b9fcaba3add6a",
+    "consensus": 0.41358,
+    "priority_class": "Medium",
+    "rank": 16,
+    "score_PROM": -0.271134,
+    "score_SAW": 0.278328,
+    "score_TOPSIS": 0.359009,
+    "unit": 19,
+    "unit_name": "Kota Tasikmalaya"
+  },
+  "root": "42efa3e0f61a0bd81e9df310dc0443760c2ba190059dd3bb270cacd485839554",
+  "root_key": "units",
+  "unit": 19
+}

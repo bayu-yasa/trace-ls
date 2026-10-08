@@ -1,0 +1,33 @@
+{
+  "analysis_seconds": 203.12332656700005,
+  "hash_overhead_fraction": 0.046825470022334226,
+  "hashed_bytes": 336035366,
+  "hashed_files": 99,
+  "ledger_bytes": 30891,
+  "n_artefact_records": 99,
+  "n_blocks": 12,
+  "promethee_threshold_seconds": [
+    0.2254,
+    0.4233,
+    0.3996,
+    0.3476,
+    0.2721
+  ],
+  "provenance_fraction_of_total": 0.04370974340359922,
+  "provenance_seconds": 9.511345238999866,
+  "timing_seconds": {
+    "context": 0.5802444630000991,
+    "criteria": 0.7893262869999944,
+    "figures": 4.967732105999858,
+    "file_hashing": 0.28598240599990277,
+    "folds": 0.081026472999838,
+    "inventory": 0.24484654200000477,
+    "merkle_cells": 9.225362832999963,
+    "priority": 1.351827166000021,
+    "sensitivity": 63.57171646300003,
+    "simulation": 131.56399874,
+    "susceptibility": 0.4355976350000219,
+    "validation": 4.504742798000052
+  },
+  "wall_seconds_total": 217.60240391199977
+}

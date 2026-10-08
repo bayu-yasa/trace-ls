@@ -1,0 +1,43 @@
+{
+  "how_to_verify": "trace-ls verify-proof <this file> --ledger ledger.jsonl",
+  "ledger_step": "priority",
+  "proof": [
+    [
+      "R",
+      "81297130175000ce77903c19795535e073fcbf9b288b01c123a0114fb0ca55fa"
+    ],
+    [
+      "L",
+      "c438691f9e226073ee105934c150a03656763031d9905341de39675f193158d3"
+    ],
+    [
+      "R",
+      "e67ea1d3712c1599e21fa8c76c019e89a54631be31a5563cc66d47271c5b22ce"
+    ],
+    [
+      "L",
+      "504385c3912df2abe18419869e4f10a332b72f7c9e99ec7dacc317b0a8931de5"
+    ],
+    [
+      "R",
+      "512987cc23f0c246cfd0387cee18870cb6f423f784d3be15ab4321e3e79fbd68"
+    ]
+  ],
+  "record": {
+    "E_share": 0.101524,
+    "E_top": 120365.04,
+    "H_top": 0.20947,
+    "config_sha256": "322aad4362bc90f0ff2c6db5edc47751de5c14087943fe35946b9fcaba3add6a",
+    "consensus": 0.635802,
+    "priority_class": "Medium",
+    "rank": 11,
+    "score_PROM": 0.401597,
+    "score_SAW": 0.680311,
+    "score_TOPSIS": 0.672626,
+    "unit": 26,
+    "unit_name": "Sumedang"
+  },
+  "root": "42efa3e0f61a0bd81e9df310dc0443760c2ba190059dd3bb270cacd485839554",
+  "root_key": "units",
+  "unit": 26
+}

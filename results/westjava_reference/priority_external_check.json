@@ -1,0 +1,118 @@
+{
+  "cells_without_unit": 0,
+  "external_check": {
+    "baselines_spearman": {
+      "E_top": {
+        "density": 0.7301448706405246,
+        "recorded_events": 0.9477842070814503
+      },
+      "H_mean": {
+        "density": 0.8333333333333334,
+        "recorded_events": 0.8807017543859648
+      },
+      "H_top": {
+        "density": 0.8003511082021135,
+        "recorded_events": 0.9197017120568146
+      },
+      "area_km2": {
+        "density": 0.2368421052631579,
+        "recorded_events": 0.6649122807017543
+      },
+      "consensus": {
+        "density": 0.7559265424388752,
+        "recorded_events": 0.9376649794712181
+      },
+      "mean_slope": {
+        "density": 0.7701754385964912,
+        "recorded_events": 0.8228070175438595
+      },
+      "pop_total": {
+        "density": -0.06842105263157894,
+        "recorded_events": 0.30877192982456136
+      }
+    },
+    "n_units": 19,
+    "ols_log_density": {
+      "beta": [
+        3.6588946408463636,
+        1.8947606056917277,
+        0.18588871773227605
+      ],
+      "r2": 0.7234405103675406,
+      "se_hc3": [
+        1.0988242182311716,
+        2.7197732802304477,
+        0.130976368058676
+      ],
+      "terms": [
+        "intercept",
+        "H_top",
+        "log1p_E_top"
+      ]
+    },
+    "poisson_counts": {
+      "consensus_only": {
+        "beta": [
+          0.884886705311191,
+          0.7424497504949343
+        ],
+        "deviance_explained": 0.7585954426951654,
+        "dispersion": 124.90870821239159,
+        "se_quasi": [
+          0.11704354873511102,
+          0.11121549559754502
+        ],
+        "terms": [
+          "intercept",
+          "z_consensus"
+        ]
+      },
+      "hazard_exposure": {
+        "beta": [
+          0.7009795572813992,
+          0.20492064918315844,
+          1.0181401264899084
+        ],
+        "deviance_explained": 0.8144507701416297,
+        "dispersion": 117.07378709144345,
+        "se_quasi": [
+          0.16947752545999836,
+          0.18335582319899224,
+          0.40536380393697075
+        ],
+        "terms": [
+          "intercept",
+          "z_H_top",
+          "z_log1p_E_top"
+        ]
+      },
+      "offset": "log(number of villages)"
+    },
+    "spearman_density": 0.7559265424388752,
+    "spearman_density_ci": [
+      0.3999820527363889,
+      0.9059241965365324
+    ],
+    "spearman_recorded_events": 0.9376649794712181,
+    "spearman_recorded_events_ci": [
+      0.7818954910274856,
+      0.979272363047286
+    ]
+  },
+  "name_matching": {
+    "ambiguous_unit_names_left_unmatched": [],
+    "matched": 19,
+    "units": 27,
+    "unmatched_units": [
+      "Kota Bandung",
+      "Kota Bekasi",
+      "Kota Bogor",
+      "Kota Cimahi",
+      "Kota Cirebon",
+      "Kota Depok",
+      "Kota Sukabumi",
+      "Kota Tasikmalaya"
+    ],
+    "unused_count_keys": []
+  }
+}

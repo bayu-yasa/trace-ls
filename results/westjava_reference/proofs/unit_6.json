@@ -1,0 +1,43 @@
+{
+  "how_to_verify": "trace-ls verify-proof <this file> --ledger ledger.jsonl",
+  "ledger_step": "priority",
+  "proof": [
+    [
+      "L",
+      "5a5afadeb03632789bf5865baeb415414d4594613dd8d0f29dfeb2a6237e0948"
+    ],
+    [
+      "R",
+      "9473a49e86b925dc7ad65ddd22dede942bb767b5cf30796a3d8d6ff9eee8e583"
+    ],
+    [
+      "R",
+      "c9ab6a904fc9b64358a230d624b0b611a207f7edcd2fc2985c4c463105686fe7"
+    ],
+    [
+      "R",
+      "27f6381deb991a62c5fca029c372277cfa5e6507f782ec124c6a3c3b3d405c89"
+    ],
+    [
+      "R",
+      "512987cc23f0c246cfd0387cee18870cb6f423f784d3be15ab4321e3e79fbd68"
+    ]
+  ],
+  "record": {
+    "E_share": 0.166221,
+    "E_top": 409087.699,
+    "H_top": 0.301804,
+    "config_sha256": "322aad4362bc90f0ff2c6db5edc47751de5c14087943fe35946b9fcaba3add6a",
+    "consensus": 0.944444,
+    "priority_class": "High",
+    "rank": 2,
+    "score_PROM": 0.634379,
+    "score_SAW": 0.886864,
+    "score_TOPSIS": 0.859036,
+    "unit": 6,
+    "unit_name": "Cianjur"
+  },
+  "root": "42efa3e0f61a0bd81e9df310dc0443760c2ba190059dd3bb270cacd485839554",
+  "root_key": "units",
+  "unit": 6
+}

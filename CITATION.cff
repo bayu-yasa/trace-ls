@@ -1,0 +1,13 @@
+   cff-version: 1.2.0
+   message: "If you use TRACE-LS, please cite the software and the associated article."
+   title: "TRACE-LS: verifiable and bias-aware multi-criteria landslide susceptibility mapping"
+   version: 1.0.1
+   date-released: 2026-10-05
+   license: MIT
+   repository-code: "https://github.com/NAMA-AKUN/trace-ls"
+   authors:
+     - family-names: "Wedha"
+       given-names: "Bayu Yasa"
+       orcid: "https://orcid.org/0000-0003-3619-7290"
+       affiliation: "Institut Teknologi Sepuluh Nopember"
+     

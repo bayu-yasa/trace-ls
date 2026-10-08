@@ -1,0 +1,245 @@
+key,unit,remark,name,age,rule,score,group,n_polygons,n_cells,status
+Mdl | Anggota Batugamping,Mdl,Anggota Batugamping,Jatiluhur Formation,Neogen,limestone / reef,1,limestone,9,10,expert
+Mgg | Batuan Ultrabasa Gunung Beas,Mgg,Batuan Ultrabasa Gunung Beas,Gunung Beas Ultrabasic Rock,Paleogen,igneous and metamorphic basement,1,igneous,5,6,expert
+Mgp | Batuan Ultrabasa Gunung Beas,Mgp,Batuan Ultrabasa Gunung Beas,Gunung Beas Ultrabasic Rock,Paleogen,igneous and metamorphic basement,1,igneous,12,7,expert
+Mps | Sekis Pasir Luhur,Mps,Sekis Pasir Luhur,Pasir Luhur Schist,Paleogen,igneous and metamorphic basement,1,igneous,1,5,expert
+Oml | Anggota Batugamping,Oml,Anggota Batugamping,Jatiluhur Formation,Paleogen,limestone / reef,1,limestone,23,34,expert
+Pl | Lava Andesit,Pl,Lava Andesit,Andesite Lava,Neogen,lava,1,igneous,1,32,expert
+Q | Batuan Terobosan,Q,Batuan Terobosan,Intrusive Rocks,Kuarter,intrusive rocks,1,igneous,3,176,expert
+Qa | Aluvial,Qa,Aluvial,Alluvium,Kuarter,"alluvial, coastal and lake deposits",1,alluvial,208,14545,expert
+Qac | Endapan Pantai,Qac,Endapan Pantai,Coastal Deposits,Kuarter,"alluvial, coastal and lake deposits",1,alluvial,28,1558,expert
+Qad | Endapan Delta,Qad,Endapan Delta,Deltaic Deposits,Kuarter,"alluvial, coastal and lake deposits",1,alluvial,3,395,expert
+Qaf | Endapan Dataran Banjir,Qaf,Endapan Dataran Banjir,Flood Plain Deposits,Kuarter,flood-plain and shallow-marine deposits,1,alluvial,21,8833,expert
+Qal | Aluvium dan Endapan Koastal,Qal,Aluvium dan Endapan Koastal,Alluvium and Coastal Deposits,Kuarter,"alluvial, coastal and lake deposits",1,alluvial,4,153,expert
+Qav3 | Kipas Aluvium,Qav3,Kipas Aluvium,Alluvium Fans,Kuarter,"alluvial, coastal and lake deposits",1,alluvial,14,3827,expert
+Qb | Basal,Qb,Basal,Basalt,Kuarter,intrusive rocks,1,igneous,2,3,expert
+Qbr | Endapan Punggungan Pantai,Qbr,Endapan Punggungan Pantai,Beach Ridge Deposit,Kuarter,"alluvial, coastal and lake deposits",1,alluvial,7,18,expert
+Qbr | Endapan punggungan pantai,Qbr,Endapan punggungan pantai,Beach Ridge Deposit,Kuarter,"alluvial, coastal and lake deposits",1,alluvial,45,214,expert
+Qha | Aluvium dan Endapan Pantai,Qha,Aluvium dan Endapan Pantai,Alluvium and Coastal Deposits,Kuarter,"alluvial, coastal and lake deposits",1,alluvial,35,524,expert
+Qhg | Lava Guntur,Qhg,Lava Guntur,Guntur Lava,Kuarter,lava,1,igneous,1,145,expert
+Ql | Batugamping Terumbu,Ql,Batugamping Terumbu,Reef Limestone,Kuarter,limestone / reef,1,limestone,27,4315,expert
+Qnd | Endapan Laut Dangkal,Qnd,Endapan Laut Dangkal,Shallow Marine Deposite,Neogen,flood-plain and shallow-marine deposits,1,alluvial,7,1,expert
+Qnd | Endapan laut dangkal,Qnd,Endapan laut dangkal,Shallow Marine Deposits,Neogen,flood-plain and shallow-marine deposits,1,alluvial,22,327,expert
+Qoa | Aluvium Tua,Qoa,Aluvium Tua,Older Alluvium,Kuarter,"alluvial, coastal and lake deposits",1,alluvial,27,483,expert
+Qoa1 | Aluvium Tua,Qoa1,Aluvium Tua,Older Alluvium,Kuarter,"alluvial, coastal and lake deposits",1,alluvial,8,31,expert
+Qpa | Andesit,Qpa,Andesit,Andesite,Neogen,intrusive rocks,1,igneous,3,5,expert
+Qpc | Batugamping Terumbu Koral,Qpc,Batugamping Terumbu Koral,Coral Reef Limestone,Kuarter,limestone / reef,1,limestone,3,1,expert
+Qpcb | Sedimen Pantai Citanglar,Qpcb,Sedimen Pantai Citanglar,Cianglar Beach Sediment,Kuarter,"alluvial, coastal and lake deposits",1,alluvial,70,256,expert
+Qpot | Endapan Undak Tua,Qpot,Endapan Undak Tua,Old Terrase Deposits,Kuarter,"alluvial, coastal and lake deposits",1,alluvial,8,138,expert
+Qpyt | Endapan teras muda,Qpyt,Endapan teras muda,Young terrace deposits,Neogen,"alluvial, coastal and lake deposits",1,alluvial,24,20,expert
+Qsd | Swamp Deposits,Qsd,Swamp Deposits,Swamp Deposits,Neogen,"alluvial, coastal and lake deposits",1,alluvial,2,3,expert
+Qsd | Swamp deposits,Qsd,Swamp deposits,Swamp Deposits,Neogen,"alluvial, coastal and lake deposits",1,alluvial,14,235,expert
+Qt | Teras Sungai,Qt,Teras Sungai,River Terrace,Kuarter,"alluvial, coastal and lake deposits",1,alluvial,17,50,expert
+Qt1 | Endapan Undak dan Danau,Qt1,Endapan Undak dan Danau,Terrace and Lake Deposits,Kuarter,"alluvial, coastal and lake deposits",1,alluvial,4,30,expert
+Qt4 | Endapan Undak,Qt4,Endapan Undak,Terrace Deposits,Kuarter,"alluvial, coastal and lake deposits",1,alluvial,2,42,expert
+Qv2 | Lava dan Lahar G. Patuha,Qv2,Lava dan Lahar G. Patuha,Lava and Lahar of Mount Patuha,Kuarter,lava,1,igneous,2,797,expert
+Qvas | Andesit Gunungapi Sudamanik,Qvas,Andesit Gunungapi Sudamanik,Andesite of Sudamanik Volcano,Kuarter,intrusive rocks,1,igneous,10,89,expert
+Qvba | Aliran Lava Basal G. Gegerbentang,Qvba,Aliran Lava Basal G. Gegerbentang,G. Gegerbentang Basalt Lava Flow,Kuarter,lava,1,igneous,2,74,expert
+Qvep | Lava Gunung  Endut-Prabakti,Qvep,Lava Gunung  Endut-Prabakti,Gunung  Endut-Prabakti Lava,Kuarter,lava,1,igneous,2,258,expert
+Qvgl | Aliran Lava Basaltik-Andesit,Qvgl,Aliran Lava Basaltik-Andesit,"Lava Flow, Basaltic Andesitic in Composite",Kuarter,lava,1,igneous,2,15,expert
+Qvgy | Aliran Lava Termuda,Qvgy,Aliran Lava Termuda,Youngest Lava Termuda,Kuarter,lava,1,igneous,2,3,expert
+Qvk3 | Breksi dan Lava  G.Kencana dan G. Limo,Qvk3,Breksi dan Lava  G.Kencana dan G. Limo,Breccia and Lava of G.Kencana and G. Limo,Kuarter,lava,1,igneous,9,710,expert
+Qvl1 | Lava Gunungapi,Qvl1,Lava Gunungapi,Volcanic Lava,Kuarter,lava,1,igneous,22,825,expert
+Qvl2 | Lava Hasil Batuan Gunungapi Tua,Qvl2,Lava Hasil Batuan Gunungapi Tua,Old Volcanic Lava,Kuarter,lava,1,igneous,48,332,expert
+Qvsl1 | Aliran Lava,Qvsl1,Aliran Lava,Lava Flow,Kuarter,lava,1,igneous,3,264,expert
+Qwb | Waringin-Bedil Andesit,Qwb,Waringin-Bedil Andesit,Waringin-Bedil Andesite,Kuarter,intrusive rocks,1,igneous,7,432,expert
+Qyl | Lava,Qyl,Lava,Lava,Kuarter,lava,1,igneous,65,830,expert
+Tba | Andesit Gunungapi Cabe dan Angsana,Tba,Andesit Gunungapi Cabe dan Angsana,Andesite of Cabe Volcanic and Basalt of Angsana,Neogen,intrusive rocks,1,igneous,1,1,expert
+Tda | Dasit,Tda,Dasit,Dacite,Neogen,intrusive rocks,1,igneous,2,1,expert
+Tgd | Granodiorit,Tgd,Granodiorit,Granodiorite,Neogen,intrusive rocks,1,igneous,7,16,expert
+Tm | Batuan Beku tak Teruraikan,Tm,Batuan Beku tak Teruraikan,Undifferentiated Igneous Rock,Neogen,igneous and metamorphic basement,1,igneous,13,142,expert
+Tma | Andesit,Tma,Andesit,Andesite,Neogen,intrusive rocks,1,igneous,8,16,expert
+Tmb | Formasi Bulu,Tmb,Formasi Bulu,Bulu Formation,Neogen,limestone formation (confirm on sheet legend),1,limestone,1,53,expert
+Tmbl | Anggota Batugamping,Tmbl,Anggota Batugamping,Bojongmanik Formation,Neogen,limestone / reef,1,limestone,9,19,expert
+Tmbo | Formasi Bojonglopang,Tmbo,Formasi Bojonglopang,Bojonglopang Formation,Neogen,limestone formation (confirm on sheet legend),1,limestone,2,28,expert
+Tmcb | Anggota Bojonglopang,Tmcb,Anggota Bojonglopang,Cimandiri Formation,Paleogen,limestone formation (confirm on sheet legend),1,limestone,6,41,expert
+Tmcd | Dasit Ciomas,Tmcd,Dasit Ciomas,Ciomas Dacite,Neogen,intrusive rocks,1,igneous,4,26,expert
+Tmcl1 | Anggota Batugamping,Tmcl1,Anggota Batugamping,Cimapag Formation,Neogen,limestone / reef,1,limestone,3,10,expert
+Tmcs1 | Porfir Cilegok,Tmcs1,Porfir Cilegok,Cilegok Porphiry,Neogen,intrusive rocks,1,igneous,8,9,expert
+Tmda | Dasit,Tmda,Dasit,Dacite,Neogen,intrusive rocks,1,igneous,9,54,expert
+Tmda1 | Dasit,Tmda1,Dasit,Dacite,Neogen,intrusive rocks,1,igneous,1,6,expert
+Tmdi1 | Diorit,Tmdi1,Diorit,Diorite,Neogen,intrusive rocks,1,igneous,2,2,expert
+Tmi2 | Diorit kuarsa,Tmi2,Diorit kuarsa,Quartz Diorite,Neogen,intrusive rocks,1,igneous,4,5,expert
+Tmk1 | Formasi Klapanunggal,Tmk1,Formasi Klapanunggal,Klapanunggal Formation,Neogen,limestone formation (confirm on sheet legend),1,limestone,1,267,expert
+Tmkl | Formasi Kalipucang,Tmkl,Formasi Kalipucang,Kalipucang Formation,Neogen,limestone formation (confirm on sheet legend),1,limestone,40,639,expert
+Tmkl1 | Batugamping Komplek Kromong,Tmkl1,Batugamping Komplek Kromong,Limestone of Kromong Complex,Neogen,limestone / reef,1,limestone,1,7,expert
+Tmnl | Anggota Batugamping,Tmnl,Anggota Batugamping,Nyalindung Formation,Neogen,limestone / reef,1,limestone,4,4,expert
+Tmp | Formasi Parigi,Tmp,Formasi Parigi,Parigi Formation,Neogen,limestone formation (confirm on sheet legend),1,limestone,10,114,expert
+Tmpb1 | Basal Gunungapi Dago,Tmpb1,Basal Gunungapi Dago,Basalt of Dago Volcano,Neogen,intrusive rocks,1,igneous,2,13,expert
+Tmqd | Diorit Kuarsa,Tmqd,Diorit Kuarsa,Quartz Diorite,Neogen,intrusive rocks,1,igneous,7,20,expert
+Tmtl | Anggota Batugamping,Tmtl,Anggota Batugamping,Citarete Formation,Neogen,limestone / reef,1,limestone,3,2,expert
+Toml | Anggota Batugamping,Toml,Anggota Batugamping,Rajamandala Formation,Neogen,limestone / reef,1,limestone,2,41,expert
+Tomr | Formasi Rajamandala,Tomr,Formasi Rajamandala,Rajamandala Formation,Neogen,limestone formation (confirm on sheet legend),1,limestone,2,180,expert
+Torm | Formasi Rajamandala,Torm,Formasi Rajamandala,Rajamandala Formation,Paleogen,limestone formation (confirm on sheet legend),1,limestone,1,55,expert
+Tpa | Andesit Piroksen,Tpa,Andesit Piroksen,Pyroxene Andesitic,Neogen,intrusive rocks,1,igneous,3,68,expert
+Tpa1 | Andesit,Tpa1,Andesit,Andesite,Neogen,intrusive rocks,1,igneous,1,3,expert
+Tpcl1 | Lensa Batugamping,Tpcl1,Lensa Batugamping,Citalang Formation,Neogen,limestone / reef,1,limestone,1,0,expert
+Tpi | Andesit,Tpi,Andesit,Andesite,Neogen,intrusive rocks,1,igneous,2,8,expert
+Tptl | Anggota Batugamping,Tptl,Anggota Batugamping,Tapak Formation,Neogen,limestone / reef,1,limestone,1,2,expert
+a | Andesit,a,Andesit,Andesite,Neogen,intrusive rocks,1,igneous,49,271,expert
+ab | Andesit dan Basal,ab,Andesit dan Basal,Andesite and Basalt,Neogen,intrusive rocks,1,igneous,2,2,expert
+b | Basal,b,Basal,Basalt,Neogen,intrusive rocks,1,igneous,4,1,expert
+b1 | Unit Basal,b1,Unit Basal,Basalt Unit,Kuarter,intrusive rocks,1,igneous,4,12,expert
+d | Kubah dan Aliran Lava,d,Kubah dan Aliran Lava,Lava Dome and Flow,Kuarter,lava,1,igneous,4,11,expert
+es | Gabro Essexite dan Essexite,es,Gabro Essexite dan Essexite,Essexite and Essexite Gabbro,Neogen,intrusive rocks,1,igneous,2,1,expert
+ha | Andesit Horenblenda,ha,Andesit Horenblenda,Hornblende Andesite,Neogen,intrusive rocks,1,igneous,61,580,expert
+hya | Andesit Hipersten,hya,Andesit Hipersten,Hyperstene Andesite,Paleogen,intrusive rocks,1,igneous,6,48,expert
+ma | Mangerite,ma,Mangerite,Mangerite,Neogen,igneous and metamorphic basement,1,igneous,6,5,expert
+qd1 | Diorit Kuarsa,qd1,Diorit Kuarsa,Diorit Kuarsa,Neogen,intrusive rocks,1,igneous,1,8,expert
+sh | Sosonite,sh,Sosonite,Shosonite,Neogen,igneous and metamorphic basement,1,igneous,4,3,expert
+vi | Vitrophyres,vi,Vitrophyres,Vitrophyres,Neogen,igneous and metamorphic basement,1,igneous,2,84,expert
+Mcv | Formasi Citerem,Mcv,Formasi Citerem,Citerem Formation,Paleogen,named sedimentary formation (check dominant lithology on the sheet legend),2,other_sedimentary,9,64,expert
+Mdq | Anggota Batupasir Kuarsa,Mdq,Anggota Batupasir Kuarsa,Jatiluhur Formation,Neogen,named sedimentary formation (check dominant lithology on the sheet legend),2,other_sedimentary,9,22,expert
+Mn | Formasi Nyalindung,Mn,Formasi Nyalindung,Nyalindung Formation,Neogen,named sedimentary formation (check dominant lithology on the sheet legend),2,other_sedimentary,1,0,expert
+Mss | Anggota Batupasir,Mss,Anggota Batupasir,Subang Formation,Neogen,named sedimentary formation (check dominant lithology on the sheet legend),2,other_sedimentary,9,96,expert
+Mtjl | Formasi Cilanang,Mtjl,Formasi Cilanang,Cilanang Formation,Neogen,named sedimentary formation (check dominant lithology on the sheet legend),2,other_sedimentary,6,9,expert
+Mtjs | Anggota Batupasir,Mtjs,Anggota Batupasir,Cilanang Formation,Neogen,named sedimentary formation (check dominant lithology on the sheet legend),2,other_sedimentary,6,25,expert
+Pt | Formasi Cilanang,Pt,Formasi Cilanang,Cilanang Formation,Neogen,named sedimentary formation (check dominant lithology on the sheet legend),2,other_sedimentary,55,231,expert
+Qav1 | Unit Batupasir,Qav1,Unit Batupasir,Unit Sandstone,Kuarter,other rocks (default),2,other_sedimentary,9,3881,expert
+Qpg1 | Formasi Gintung,Qpg1,Formasi Gintung,Gintung Formation,Kuarter,named sedimentary formation (check dominant lithology on the sheet legend),2,other_sedimentary,9,570,expert
+Tecl | Formasi Ciletuh,Tecl,Formasi Ciletuh,Ciletuh Formation,Paleogen,named sedimentary formation (check dominant lithology on the sheet legend),2,other_sedimentary,5,335,expert
+Temv | Formasi Cikotok,Temv,Formasi Cikotok,Cikotok Formation,Paleogen,named sedimentary formation (check dominant lithology on the sheet legend),2,other_sedimentary,2,27,expert
+Tmb1 | Formasi Bojongmanik,Tmb1,Formasi Bojongmanik,Bojongmanik Formation,Neogen,named sedimentary formation (check dominant lithology on the sheet legend),2,other_sedimentary,16,1219,expert
+Tmb2 | Formasi Bentang,Tmb2,Formasi Bentang,Bentang Formation,Neogen,named sedimentary formation (check dominant lithology on the sheet legend),2,other_sedimentary,12,1267,expert
+Tmbe | Formasi Bentang,Tmbe,Formasi Bentang,Bentang Formation,Neogen,named sedimentary formation (check dominant lithology on the sheet legend),2,other_sedimentary,9,137,expert
+Tmbk | Anggota Kadupandak,Tmbk,Anggota Kadupandak,Bentang Formation,Neogen,named sedimentary formation (check dominant lithology on the sheet legend),2,other_sedimentary,5,117,expert
+Tmbl1 | Bagian Bawah Formasi Bentang,Tmbl1,Bagian Bawah Formasi Bentang,Lower Part of Bentang Formation,Neogen,named sedimentary formation (check dominant lithology on the sheet legend),2,other_sedimentary,24,980,expert
+Tmbs | Anggota Sukaraja,Tmbs,Anggota Sukaraja,Bentang  Formation,Neogen,named sedimentary formation (check dominant lithology on the sheet legend),2,other_sedimentary,10,75,expert
+Tmbu | Bagian Atas Formasi Bentang,Tmbu,Bagian Atas Formasi Bentang,Bentang Formation,Paleogen,named sedimentary formation (check dominant lithology on the sheet legend),2,other_sedimentary,34,1730,expert
+Tmc2 | Formasi Cimandiri,Tmc2,Formasi Cimandiri,Cimandiri Formation,Neogen,named sedimentary formation (check dominant lithology on the sheet legend),2,other_sedimentary,3,4,expert
+Tmc3 | Formasi Cimandiri,Tmc3,Formasi Cimandiri,Cimandiri Formation,Neogen,named sedimentary formation (check dominant lithology on the sheet legend),2,other_sedimentary,4,414,expert
+Tmci | Formasi Cibodas,Tmci,Formasi Cibodas,Cibodas Formation,Paleogen,named sedimentary formation (check dominant lithology on the sheet legend),2,other_sedimentary,9,1011,expert
+Tmcm | Formasi Cimandiri,Tmcm,Formasi Cimandiri,Cimandiri Formation,Paleogen,named sedimentary formation (check dominant lithology on the sheet legend),2,other_sedimentary,4,86,expert
+Tmcs | Anggota Sindangkerta,Tmcs,Anggota Sindangkerta,Cimandiri Formation,Neogen,named sedimentary formation (check dominant lithology on the sheet legend),2,other_sedimentary,11,88,expert
+Tmd1 | Formasi Badui,Tmd1,Formasi Badui,Badui Formation,Neogen,named sedimentary formation (check dominant lithology on the sheet legend),2,other_sedimentary,2,0,expert
+Tmhg | Anggota Gununghurip,Tmhg,Anggota Gununghurip,Halang Formation,Neogen,named sedimentary formation (check dominant lithology on the sheet legend),2,other_sedimentary,11,14,expert
+Tmhl | Anggota Bawah dari Formasi Halang,Tmhl,Anggota Bawah dari Formasi Halang,Halang Formation,Neogen,named sedimentary formation (check dominant lithology on the sheet legend),2,other_sedimentary,9,235,expert
+Tmhu | Anggota Atas Halang,Tmhu,Anggota Atas Halang,Upper Member of Halang,Neogen,other rocks (default),2,other_sedimentary,3,154,expert
+Tmja | Anggota Ciseureuh,Tmja,Anggota Ciseureuh,Jampang Formation,Paleogen,named sedimentary formation (check dominant lithology on the sheet legend),2,other_sedimentary,44,339,expert
+Tmjp | Anggota Pasirgambang,Tmjp,Anggota Pasirgambang,Jatiluhur Formation,Paleogen,named sedimentary formation (check dominant lithology on the sheet legend),2,other_sedimentary,3,31,expert
+Tmk2 | Formasi Koleberes,Tmk2,Formasi Koleberes,Koleberes Formation,Neogen,named sedimentary formation (check dominant lithology on the sheet legend),2,other_sedimentary,13,1693,expert
+Tml | Formasi Lengkong,Tml,Formasi Lengkong,Lengkong Formation,Neogen,named sedimentary formation (check dominant lithology on the sheet legend),2,other_sedimentary,2,175,expert
+Tml2 | Formasi Lawak,Tml2,Formasi Lawak,Lawak Formation,Neogen,named sedimentary formation (check dominant lithology on the sheet legend),2,other_sedimentary,2,8,expert
+Tmle | Formasi Lengkong,Tmle,Formasi Lengkong,Lengkong Formation,Neogen,named sedimentary formation (check dominant lithology on the sheet legend),2,other_sedimentary,2,11,expert
+Tmn | Formasi Nyalindung,Tmn,Formasi Nyalindung,Nyalindung Formation,Neogen,named sedimentary formation (check dominant lithology on the sheet legend),2,other_sedimentary,7,236,expert
+Tmnt | Formasi Nusakambangan,Tmnt,Formasi Nusakambangan,Nusakambangan Formation,Neogen,named sedimentary formation (check dominant lithology on the sheet legend),2,other_sedimentary,3,15,expert
+Tmp3 | Formasi Penosogan,Tmp3,Formasi Penosogan,Penosogan Formation,Neogen,named sedimentary formation (check dominant lithology on the sheet legend),2,other_sedimentary,19,1768,expert
+Tmpa | Formasi Pamutuan,Tmpa,Formasi Pamutuan,Pamutuan Formation,Neogen,named sedimentary formation (check dominant lithology on the sheet legend),2,other_sedimentary,2,280,expert
+Tmpb | Formasi Bentang,Tmpb,Formasi Bentang,Bentang Formation,Neogen,named sedimentary formation (check dominant lithology on the sheet legend),2,other_sedimentary,7,7608,expert
+Tmpb2 | Formasi Bentang,Tmpb2,Formasi Bentang,Bentang Formation,Neogen,named sedimentary formation (check dominant lithology on the sheet legend),2,other_sedimentary,6,564,expert
+Tmph | Formasi Halang,Tmph,Formasi Halang,Halang Formation,Neogen,named sedimentary formation (check dominant lithology on the sheet legend),2,other_sedimentary,22,880,expert
+Tmphl | Anggota Lebakwangi,Tmphl,Anggota Lebakwangi,Halang Formation,Neogen,named sedimentary formation (check dominant lithology on the sheet legend),2,other_sedimentary,4,3,expert
+Tmr | Formasi Rambatan,Tmr,Formasi Rambatan,Rambatan Formation,Neogen,named sedimentary formation (check dominant lithology on the sheet legend),2,other_sedimentary,2,4,expert
+Tmrs1 | Formasi Rengganis,Tmrs1,Formasi Rengganis,Rengganis Formation,Neogen,named sedimentary formation (check dominant lithology on the sheet legend),2,other_sedimentary,2,21,expert
+Tmst | Anggota Tanjakan Pacol,Tmst,Anggota Tanjakan Pacol,Subang Formation,Paleogen,named sedimentary formation (check dominant lithology on the sheet legend),2,other_sedimentary,3,76,expert
+Tomcl | Anggota Batupasir,Tomcl,Anggota Batupasir,Cinambo Formation,Paleogen,named sedimentary formation (check dominant lithology on the sheet legend),2,other_sedimentary,2,362,expert
+Tow | Formasi Walat,Tow,Formasi Walat,Walet Formation,Paleogen,named sedimentary formation (check dominant lithology on the sheet legend),2,other_sedimentary,1,92,expert
+Tpc1 | Formasi Citalang,Tpc1,Formasi Citalang,Citalang Formation,Neogen,named sedimentary formation (check dominant lithology on the sheet legend),2,other_sedimentary,2,230,expert
+Tpc3 | Formasi Cihoe,Tpc3,Formasi Cihoe,Cihoe Formation,Neogen,named sedimentary formation (check dominant lithology on the sheet legend),2,other_sedimentary,3,232,expert
+Tpc4 | Formasi Cijulang,Tpc4,Formasi Cijulang,Cijulang Formation,Neogen,named sedimentary formation (check dominant lithology on the sheet legend),2,other_sedimentary,2,70,expert
+Tpch | Formasi Ciherang,Tpch,Formasi Ciherang,Ciherang Formation,Neogen,named sedimentary formation (check dominant lithology on the sheet legend),2,other_sedimentary,2,60,expert
+Tpcl | Formasi Cijulang,Tpcl,Formasi Cijulang,Cijulang Formation,Neogen,named sedimentary formation (check dominant lithology on the sheet legend),2,other_sedimentary,2,20,expert
+Tpg | Formasi Serpong,Tpg,Formasi Serpong,Serpong Formation,Neogen,named sedimentary formation (check dominant lithology on the sheet legend),2,other_sedimentary,1,322,expert
+Tpss | Formasi Serpong,Tpss,Formasi Serpong,Serpong Formation,Neogen,named sedimentary formation (check dominant lithology on the sheet legend),2,other_sedimentary,2,30,expert
+Tpt | Formasi Tapak,Tpt,Formasi Tapak,Tapak Formation,Neogen,named sedimentary formation (check dominant lithology on the sheet legend),2,other_sedimentary,5,438,expert
+Md | Formasi Jampang,Md,Formasi Jampang,Jampang Formation,Paleogen,volcanic breccia/tuff formation (confirm on sheet legend),3,volcaniclastic,6,7,expert
+Mdm | Anggota Napal dan Batupasir Kuarsa,Mdm,Anggota Napal dan Batupasir Kuarsa,Jatiluhur Formation,Neogen,clay-rich sedimentary rocks,3,clay_rich,49,847,expert
+Msb | Anggota Breksi,Msb,Anggota Breksi,Subang Formation,Neogen,"tuff, breccia, pyroclastics, lahar, colluvium",3,volcaniclastic,2,4,expert
+Msc | Anggota Batulempung,Msc,Anggota Batulempung,Subang Formation,Neogen,clay-rich sedimentary rocks,3,clay_rich,50,1537,expert
+"Mt | Tufa batuapung, batupasir tufan",Mt,"Tufa batuapung, batupasir tufan","Pumice Tuff, Tuffaceous Sandstone",Neogen,"tuff, breccia, pyroclastics, lahar, colluvium",3,volcaniclastic,6,65,expert
+Mtb | Anggota Breksi dan Batupasir,Mtb,Anggota Breksi dan Batupasir,Citarum Formation,Neogen,"tuff, breccia, pyroclastics, lahar, colluvium",3,volcaniclastic,9,108,expert
+Mts | Anggota Batupasir-Batulanau,Mts,Anggota Batupasir-Batulanau,Citarum Formation,Paleogen,clay-rich sedimentary rocks,3,clay_rich,13,410,expert
+Mttb | Anggota Breksi,Mttb,Anggota Breksi,Cantayan Formation,Neogen,"tuff, breccia, pyroclastics, lahar, colluvium",3,volcaniclastic,9,95,expert
+Mttc | Anggota Batulempung,Mttc,Anggota Batulempung,Cantayan Formation,Neogen,clay-rich sedimentary rocks,3,clay_rich,10,205,expert
+Mtts | Cantayan,Mtts,Cantayan,Cantayan,Neogen,claystone/marl formation (confirm on sheet legend),3,clay_rich,9,112,expert
+"Omc | Angg. Lempung, Napal, Batupasir Kuarsa",Omc,"Angg. Lempung, Napal, Batupasir Kuarsa",Jatiluhur Formation,Paleogen,clay-rich sedimentary rocks,3,clay_rich,17,136,expert
+Pb | Breksi Tufaan,Pb,Breksi Tufaan,Tuffaceous Breccia,Neogen,"tuff, breccia, pyroclastics, lahar, colluvium",3,volcaniclastic,30,1204,expert
+Pk | Formasi Kaliwangu,Pk,Formasi Kaliwangu,Kaliwangu Formation,Neogen,claystone/marl formation (confirm on sheet legend),3,clay_rich,19,322,expert
+QTl | Formasi Lidah,QTl,Formasi Lidah,Lidah Formation,Neogen,claystone/marl formation (confirm on sheet legend),3,clay_rich,1,1350,expert
+QTug | Hasil Gunungapi Tua,QTug,Hasil Gunungapi Tua,Old Volcanic Product,Kuarter,other volcanic products,3,volcaniclastic,6,99,expert
+QTv | Endapan Piroklastika,QTv,Endapan Piroklastika,Pyroclastic Deposits,Neogen,"tuff, breccia, pyroclastics, lahar, colluvium",3,volcaniclastic,10,3123,expert
+QTv2 | Endapan Gunungapi Muda,QTv2,Endapan Gunungapi Muda,Young Volcanic Deposits,Kuarter,other volcanic products,3,volcaniclastic,4,155,expert
+QTvb | Breksi Hasil Batuan Gunungapi Tua,QTvb,Breksi Hasil Batuan Gunungapi Tua,Old Volcanic Products Breccia,Neogen,"tuff, breccia, pyroclastics, lahar, colluvium",3,volcaniclastic,6,2001,expert
+QTvc | Hasil Gunungapi Tua,QTvc,Hasil Gunungapi Tua,Older Volcanics,Kuarter,other volcanic products,3,volcaniclastic,2,954,expert
+QTvk | Hasil Gunungapi Tua,QTvk,Hasil Gunungapi Tua,Older Volcanics,Kuarter,other volcanic products,3,volcaniclastic,4,785,expert
+QTvs | Hasil Gunungapi Tua,QTvs,Hasil Gunungapi Tua,Older Volcanics,Kuarter,other volcanic products,3,volcaniclastic,9,4293,expert
+Qav2 | Batupasit Tuffaan dan Konglomerat,Qav2,Batupasit Tuffaan dan Konglomerat,Tuffaceous sandstone & conglomerate,Kuarter,"tuff, breccia, pyroclastics, lahar, colluvium",3,volcaniclastic,9,91,expert
+Qc | Koluvial,Qc,Koluvial,Colluvium,Kuarter,"tuff, breccia, pyroclastics, lahar, colluvium",3,volcaniclastic,15,937,expert
+Qgpk | Batuan Gapi Guntur-Pangkalan dan Kendang,Qgpk,Batuan Gapi Guntur-Pangkalan dan Kendang,Guntur-Pangkalan and Kendang Volcanics,Kuarter,other volcanic products,3,volcaniclastic,3,1245,expert
+Qhp | Eflata Gunungapi Papandayan,Qhp,Eflata Gunungapi Papandayan,Efflata Papandayan Volcanic,Kuarter,"tuff, breccia, pyroclastics, lahar, colluvium",3,volcaniclastic,1,152,expert
+Qht | Talus and Endapan Longsoran,Qht,Talus and Endapan Longsoran,Talus and Landslide Deposits,Kuarter,talus and landslide deposits,3,clay_rich,1,92,expert
+Qk | Kolovial,Qk,Kolovial,Collovium,Kuarter,"tuff, breccia, pyroclastics, lahar, colluvium",3,volcaniclastic,7,5,expert
+Qlc | Endapan lahar Cipedak,Qlc,Endapan lahar Cipedak,Cipedak Lahar Deposits,Kuarter,"tuff, breccia, pyroclastics, lahar, colluvium",3,volcaniclastic,2,10,expert
+Qmm | Gunungapi Mandalawangi-Mandalagiri,Qmm,Gunungapi Mandalawangi-Mandalagiri,Mandalawangi-Mandalagiri Volcanics,Kuarter,other volcanic products,3,volcaniclastic,2,269,expert
+Qmt | Gunungapi Malabar-Tilu,Qmt,Gunungapi Malabar-Tilu,Malabar-Tilu Volcanics,Kuarter,other volcanic products,3,volcaniclastic,2,5,expert
+Qob | Produk Gunungapi Tua,Qob,Produk Gunungapi Tua,Older Volcanic Products,Kuarter,other volcanic products,3,volcaniclastic,21,1954,expert
+Qob1 | Breksi Terlipat,Qob1,Breksi Terlipat,Folded Breccia,Kuarter,"tuff, breccia, pyroclastics, lahar, colluvium",3,volcaniclastic,5,130,expert
+Qol | Unit Lempung Tufaan,Qol,Unit Lempung Tufaan,Tuffaceous Clay Unit,Kuarter,"tuff, breccia, pyroclastics, lahar, colluvium",3,volcaniclastic,5,32,expert
+Qopu | Endapan Efflata Gunungapi Tua,Qopu,Endapan Efflata Gunungapi Tua,Efflata Deposits of Old Volcanic,Kuarter,"tuff, breccia, pyroclastics, lahar, colluvium",3,volcaniclastic,5,713,expert
+Qos | Batuan Gunungapi Tua Sundoro,Qos,Batuan Gunungapi Tua Sundoro,Old Sundoro Volanics,Kuarter,other volcanic products,3,volcaniclastic,4,3767,expert
+Qos1 | Batupasir Tufaan,Qos1,Batupasir Tufaan,Tuffaceous Sandstone,Kuarter,"tuff, breccia, pyroclastics, lahar, colluvium",3,volcaniclastic,12,677,expert
+Qot | Produk Gunungapi Tua,Qot,Produk Gunungapi Tua,Old Volcanic Product,Kuarter,other volcanic products,3,volcaniclastic,17,1163,expert
+Qpb2 | Tuff Batuapung dan Breksi,Qpb2,Tuff Batuapung dan Breksi,Pumiceous Tuff and Breccia,Kuarter,"tuff, breccia, pyroclastics, lahar, colluvium",3,volcaniclastic,2,95,expert
+Qpv | Gunungapi Endut,Qpv,Gunungapi Endut,Endut Volcanics,Kuarter,other volcanic products,3,volcaniclastic,3,1247,expert
+Qpv1 | Breksi Gunungapi,Qpv1,Breksi Gunungapi,Volcanic Breccia,Kuarter,"tuff, breccia, pyroclastics, lahar, colluvium",3,volcaniclastic,5,11,expert
+Qsu | Batuan Gunungapi Sangianganjung,Qsu,Batuan Gunungapi Sangianganjung,Sangianganjung Volcanic,Kuarter,other volcanic products,3,volcaniclastic,4,1129,expert
+Qv1 | Batuan Gunungapi Muda,Qv1,Batuan Gunungapi Muda,Young Volcanic,Kuarter,other volcanic products,3,volcaniclastic,9,444,expert
+Qv3 | Batuan gunungapi kuarter,Qv3,Batuan gunungapi kuarter,Quarternary volcanics,Kuarter,other volcanic products,3,volcaniclastic,1,119,expert
+Qvb1 | Breksi Gunungapi,Qvb1,Breksi Gunungapi,Volcanic Breksi,Kuarter,"tuff, breccia, pyroclastics, lahar, colluvium",3,volcaniclastic,11,386,expert
+Qvb2 | Breksi Produk Batuan GunungapiTua,Qvb2,Breksi Produk Batuan GunungapiTua,Old Volcanic Breccia,Kuarter,"tuff, breccia, pyroclastics, lahar, colluvium",3,volcaniclastic,8,196,expert
+Qvb3 | Breksi Tapos,Qvb3,Breksi Tapos,Tapos Breccia,Kuarter,"tuff, breccia, pyroclastics, lahar, colluvium",3,volcaniclastic,2,1543,expert
+Qvb4 | Breksi Gunungapi Galunggung,Qvb4,Breksi Gunungapi Galunggung,Galunggung Volcanic Breccia,Kuarter,"tuff, breccia, pyroclastics, lahar, colluvium",3,volcaniclastic,7,767,expert
+Qvg1 | Hasil  gunungapi Muda,Qvg1,Hasil  gunungapi Muda,Younger volcanic,Kuarter,other volcanic products,3,volcaniclastic,3,683,expert
+Qvk1 | Kompleks Breksi Kromong,Qvk1,Kompleks Breksi Kromong,Kromong Complex Breccia,Kuarter,"tuff, breccia, pyroclastics, lahar, colluvium",3,volcaniclastic,5,45,expert
+Qvpo | Endapan Batuan Gunungapi Tua,Qvpo,Endapan Batuan Gunungapi Tua,Older Volcanic Deposits,Kuarter,other volcanic products,3,volcaniclastic,4,1693,expert
+Qvpy | Endapan Muda Lahar Andesit,Qvpy,Endapan Muda Lahar Andesit,Younger Deposits Andesitic Lahar,Kuarter,"tuff, breccia, pyroclastics, lahar, colluvium",3,volcaniclastic,2,430,expert
+Qvr | Produk gunungapi muda Careme,Qvr,Produk gunungapi muda Careme,Younger volcanic products of careme,Kuarter,other volcanic products,3,volcaniclastic,2,5,expert
+Qvs1 | Bat.Gunungapi Slamet tak Terdiferensiasi,Qvs1,Bat.Gunungapi Slamet tak Terdiferensiasi,G. Slamet Undifferentiated Volcanics Rock,Kuarter,other volcanic products,3,volcaniclastic,2,0,expert
+Qvsb | Lahar,Qvsb,Lahar,Lahar,Kuarter,"tuff, breccia, pyroclastics, lahar, colluvium",3,volcaniclastic,5,1090,expert
+Qvst | Tufa Batuapung Pasiran,Qvst,Tufa Batuapung Pasiran,Sandy Pumiceous Tuff,Kuarter,"tuff, breccia, pyroclastics, lahar, colluvium",3,volcaniclastic,14,532,expert
+Qvt | Batuan Gunungapi Tua,Qvt,Batuan Gunungapi Tua,Older Volcanic Rocks,Kuarter,other volcanic products,3,volcaniclastic,10,171,expert
+Qvt1 | Batuan Gunungapi Muda,Qvt1,Batuan Gunungapi Muda,Younger Volcanics,Kuarter,other volcanic products,3,volcaniclastic,4,1592,expert
+Qvu | Produk Gunungapi Tua tak Teruraikan,Qvu,Produk Gunungapi Tua tak Teruraikan,Old Volcanic Product,Kuarter,other volcanic products,3,volcaniclastic,40,2016,expert
+Qvu2 | Batuan Gunungapi tak Terpisahkan,Qvu2,Batuan Gunungapi tak Terpisahkan,Undifferentiated Volcanic Rocks,Kuarter,other volcanic products,3,volcaniclastic,4,88,expert
+Qvu2 | Batuan Gunungapi tak terpisahkan,Qvu2,Batuan Gunungapi tak terpisahkan,Undifferentiated Volcanic Rocks,Kuarter,other volcanic products,3,volcaniclastic,1,18,expert
+Qvyu | Produk Erupsi Muda Ciremai,Qvyu,Produk Erupsi Muda Ciremai,Young Eruption Product of Ciremai,Kuarter,young eruption products,3,volcaniclastic,6,4334,expert
+Qy | Batuan Gunungapi Muda,Qy,Batuan Gunungapi Muda,Young Volcanics,Kuarter,other volcanic products,3,volcaniclastic,8,1654,expert
+Qyb | Breksi dan Aglomerat,Qyb,Breksi dan Aglomerat,Breccia and Agglomerate,Kuarter,"tuff, breccia, pyroclastics, lahar, colluvium",3,volcaniclastic,1,8,expert
+Qyc | Batuan Gunungapi Muda,Qyc,Batuan Gunungapi Muda,Volcanic Rocks,Kuarter,other volcanic products,3,volcaniclastic,346,100,expert
+Qyd | Tufa Pasiran,Qyd,Tufa Pasiran,Sandy Tuff,Kuarter,"tuff, breccia, pyroclastics, lahar, colluvium",3,volcaniclastic,17,596,expert
+Qyg | Endapan Breksi dan Lahar Gunung Gede,Qyg,Endapan Breksi dan Lahar Gunung Gede,G.Gede Breccia and Lahar Deposits,Kuarter,"tuff, breccia, pyroclastics, lahar, colluvium",3,volcaniclastic,13,2910,expert
+Qypu | Endapan Rempah Lepas G Muda Tak Terurai,Qypu,Endapan Rempah Lepas G Muda Tak Terurai,Undifferent. Efflata Dep. of Young Volc.,Kuarter,"tuff, breccia, pyroclastics, lahar, colluvium",3,volcaniclastic,2,676,expert
+Qyt | Tuff Berbatuapung,Qyt,Tuff Berbatuapung,Pumiceous Tuff,Kuarter,"tuff, breccia, pyroclastics, lahar, colluvium",3,volcaniclastic,37,843,expert
+Qyu | Produk Gunungapi Muda,Qyu,Produk Gunungapi Muda,Young Volcanic Product,Kuarter,other volcanic products,3,volcaniclastic,35,3434,expert
+Qyw | Batuan Gunungapi Muda,Qyw,Batuan Gunungapi Muda,Young Volcanics,Kuarter,other volcanic products,3,volcaniclastic,1,25,expert
+Tmb3 | Formasi Beser,Tmb3,Formasi Beser,Besser Formation,Neogen,volcanic breccia/tuff formation (confirm on sheet legend),3,volcaniclastic,1,37,expert
+Tmbc | Anggota Batulempung,Tmbc,Anggota Batulempung,Bojongmanik Formation,Neogen,clay-rich sedimentary rocks,3,clay_rich,1,112,expert
+Tmbel | Anggota Batulempung,Tmbel,Anggota Batulempung,Beser Formation,Neogen,clay-rich sedimentary rocks,3,clay_rich,1,0,expert
+Tmbv | Formasi Beser,Tmbv,Formasi Beser,Beser Formation,Kuarter,volcanic breccia/tuff formation (confirm on sheet legend),3,volcaniclastic,11,2921,expert
+Tmc | Formasi Cimapag,Tmc,Formasi Cimapag,Cimapag Formation,Neogen,volcanic breccia/tuff formation (confirm on sheet legend),3,volcaniclastic,5,29,expert
+Tmcb1 | Anggota Breksi,Tmcb1,Anggota Breksi,Cantayan Formation,Neogen,"tuff, breccia, pyroclastics, lahar, colluvium",3,volcaniclastic,2,116,expert
+Tmj1 | Formasi Jatiluhur,Tmj1,Formasi Jatiluhur,Jatiluhur Formation,Neogen,claystone/marl formation (confirm on sheet legend),3,clay_rich,11,1113,expert
+Tmjc | Anggota Cikarang,Tmjc,Anggota Cikarang,Jampang Formation,Neogen,volcanic breccia/tuff formation (confirm on sheet legend),3,volcaniclastic,49,1437,expert
+Tmjg | Anggota Genteng,Tmjg,Anggota Genteng,Jampang Formation,Neogen,volcanic breccia/tuff formation (confirm on sheet legend),3,volcaniclastic,9,1092,expert
+Tmjt | Anggota Tuf dan Breksi,Tmjt,Anggota Tuf dan Breksi,Jampang Formation,Neogen,"tuff, breccia, pyroclastics, lahar, colluvium",3,volcaniclastic,15,416,expert
+Tmjv | Formasi Jampang,Tmjv,Formasi Jampang,Jampang Formation,Paleogen,volcanic breccia/tuff formation (confirm on sheet legend),3,volcaniclastic,63,1867,expert
+Tmkt | Tufa Cikasungka,Tmkt,Tufa Cikasungka,Cikasungka Tuff,Neogen,"tuff, breccia, pyroclastics, lahar, colluvium",3,volcaniclastic,3,38,expert
+Tmp1 | Formasi Pemali,Tmp1,Formasi Pemali,Pemali Formation,Neogen,claystone/marl formation (confirm on sheet legend),3,clay_rich,3,203,expert
+Tmpk | Formasi Kumbang,Tmpk,Formasi Kumbang,Kumbang Formation,Neogen,volcanic breccia/tuff formation (confirm on sheet legend),3,volcaniclastic,5,137,expert
+Tmpt | Anggota tufa napalan,Tmpt,Anggota tufa napalan,Pamutuan Formation,Neogen,"tuff, breccia, pyroclastics, lahar, colluvium",3,volcaniclastic,4,157,expert
+Tms2 | Anggota Batulempung,Tms2,Anggota Batulempung,Subang Formation,Neogen,clay-rich sedimentary rocks,3,clay_rich,8,169,expert
+Tms5 | Formasi Subang,Tms5,Formasi Subang,Subang Formation,Neogen,claystone/marl formation (confirm on sheet legend),3,clay_rich,15,919,expert
+Tmt | Anggota Tuf,Tmt,Anggota Tuf,Citarete Formation,Neogen,"tuff, breccia, pyroclastics, lahar, colluvium",3,volcaniclastic,6,27,expert
+Tmtb | Tufa dan Breksi,Tmtb,Tufa dan Breksi,Tuff and breccia,Neogen,"tuff, breccia, pyroclastics, lahar, colluvium",3,volcaniclastic,4,110,expert
+Toba | Formasi Batuasih,Toba,Formasi Batuasih,Batuasih Formation,Paleogen,claystone/marl formation (confirm on sheet legend),3,clay_rich,1,8,expert
+Tomcu | Anggota Serpih,Tomcu,Anggota Serpih,Cinombo Formation,Paleogen,clay-rich sedimentary rocks,3,clay_rich,2,260,expert
+Tomj | Formasi Jampang,Tomj,Formasi Jampang,Jampang Formation,Paleogen,volcanic breccia/tuff formation (confirm on sheet legend),3,volcaniclastic,5,3416,expert
+Tomj1 | Formasi Jampang,Tomj1,Formasi Jampang,Jampang Formation,Neogen,volcanic breccia/tuff formation (confirm on sheet legend),3,volcaniclastic,2,72,expert
+Tomj2 | Formasi Jampang,Tomj2,Formasi Jampang,Jampang Formation,Paleogen,volcanic breccia/tuff formation (confirm on sheet legend),3,volcaniclastic,2,247,expert
+Tpb1 | Formasi Kalibiuk,Tpb1,Formasi Kalibiuk,Kalibiuk Formation,Neogen,claystone/marl formation (confirm on sheet legend),3,clay_rich,3,85,expert
+Tpg1 | Formasi Genteng,Tpg1,Formasi Genteng,Genteng Formation,Neogen,volcanic breccia/tuff formation (confirm on sheet legend),3,volcaniclastic,1,98,expert
+Tpk | Formasi Kaliwangu,Tpk,Formasi Kaliwangu,Kaliwangu Formation,Neogen,claystone/marl formation (confirm on sheet legend),3,clay_rich,4,372,expert
+Tpkw | Formasi Kaliwangu,Tpkw,Formasi Kaliwangu,Kaliwangu Formation,Neogen,claystone/marl formation (confirm on sheet legend),3,clay_rich,2,201,expert
+Tpv | Tufa Citorek,Tpv,Tufa Citorek,Citorek Tuff,Neogen,"tuff, breccia, pyroclastics, lahar, colluvium",3,volcaniclastic,1,85,expert
+Tpv1 | Anggota Tufa dan Breksi,Tpv1,Anggota Tufa dan Breksi,Jampang Formation,Paleogen,"tuff, breccia, pyroclastics, lahar, colluvium",3,volcaniclastic,2,1429,expert
+Tpv2 | Breksi Tufaan,Tpv2,Breksi Tufaan,Tuffaceous Breccia,Neogen,"tuff, breccia, pyroclastics, lahar, colluvium",3,volcaniclastic,1,88,expert
