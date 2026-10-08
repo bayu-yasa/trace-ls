@@ -33,7 +33,7 @@ The reference application is West Java, Indonesia (500 m grid, NASA GLC + UGLC i
 ## Installation
 
 ```bash
-git clone [REPOSITORY URL]
+git clone [https://github.com/bayu-yasa/trace-ls]
 cd trace-ls
 python -m venv .venv && source .venv/bin/activate      # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
