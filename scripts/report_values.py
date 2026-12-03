@@ -226,7 +226,7 @@ def main() -> int:
     out_md += [f"| {k} | {v} |" for k, v in V.items()]
     out_md += ["", "## Table 3", ""] + t3 + ["", "## Table 4", ""] + t4
     if tamper_rows:
-        out_md += ["", "## Table 5", "", "| Scenario | Detected | Check | First inconsistent block |", "|---|---|---|---|"] + tamper_rows
+        out_md += ["", "## Table 7 (controlled manipulation)", "", "| Scenario | Detected | Check | First inconsistent block |", "|---|---|---|---|"] + tamper_rows
     (run / "manuscript_values.md").write_text("\n".join(out_md) + "\n")
     (run / "manuscript_values.json").write_text(json.dumps({k: str(v) for k, v in V.items()}, indent=2))
     print("\n".join(out_md))
