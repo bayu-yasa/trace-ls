@@ -43,8 +43,11 @@ class TestPipeline(unittest.TestCase):
 
     def test_outputs_and_verify(self):
         vs = pd.read_csv("outputs/validation_summary.csv")
-        # 15 core models + LR-TG, LR-B and PROM-lrb; LR-L needs lithology groups (none in the demo)
-        self.assertEqual(len(vs), 18)
+        # 15 core models + LR-TG, LR-B and PROM-lrb (LR-L needs lithology groups, none in the demo)
+        # + the cross-validated ensembles ENS-2 and ENS-4
+        self.assertEqual(len(vs), 20)
+        self.assertTrue({"ENS-2", "ENS-4"}.issubset(set(vs.model)))
+        self.assertTrue({"cbi_P2", "cbi_TG_P2", "auc_P2_mean_unconstrained"}.issubset(vs.columns))
         self.assertTrue({"LR-TG", "LR-B", "PROM-lrb"}.issubset(set(vs.model)))
         self.assertTrue({"auc_TG_P1", "auc_TG_P2_mean", "auc_TG_2s_lo", "p_best_TG_2s"}.issubset(vs.columns))
         self.assertTrue(((vs.auc_TG_P1 > 0) & (vs.auc_TG_P1 < 1)).all())
@@ -59,6 +62,45 @@ class TestPipeline(unittest.TestCase):
         rep = verify_ledger("outputs/ledger.jsonl", ".", expected_head=self.res["ledger_head"])
         self.assertTrue(rep["ok"], rep["failures"][:3])
 
+    def test_positional_experiment(self):
+        ps = pd.read_csv("outputs/positional/pos_validation_summary.csv").set_index("model")
+        vs = pd.read_csv("outputs/validation_summary.csv").set_index("model")
+        self.assertEqual(list(ps.index), ["LR", "LR-S", "LR-MC", "LR-EM", "LR-B", "LR-B-MC", "LR-B-EM"])
+        # the evaluation replays the main validation's streams: identical values for shared models
+        for m in ("LR", "LR-S", "LR-B"):
+            for c in ("auc_P1", "auc_P2_mean", "auc_TG_P2_mean", "auc_2s_lo", "auc_TG_2s_hi"):
+                self.assertAlmostEqual(ps.loc[m, c], vs.loc[m, c], places=9, msg=f"{m} {c}")
+        for f in ("pos_validation_pairs.csv", "pos_coefficients.json", "pos_sim_summary.csv",
+                  "pos_sim_coefficients_summary.csv", "pos_sim_meta.json"):
+            self.assertTrue(Path("outputs/positional", f).exists(), f)
+        info = json.loads(Path("outputs/positional/pos_coefficients.json").read_text())
+        self.assertEqual(len(info["folds"]), 5)
+        steps = [json.loads(l)["step"] for l in Path("outputs/ledger.jsonl").read_text().splitlines()]
+        self.assertIn("positional", steps)
+
+    def test_effort_misspecified_and_cv_design(self):
+        a = json.loads(Path("outputs/effort/attribution_share.json").read_text())
+        for k in ("s_hat_raw", "s_calibrated", "ci_profile_raw", "calibration_curve", "external_agreement",
+                  "breakeven_s", "severity_contrast"):
+            self.assertIn(k, a)
+        sw = pd.read_csv("outputs/effort/share_sweep_auc.csv")
+        self.assertIn("LR-B(s)", set(sw.model))
+        self.assertAlmostEqual(sw.s.min(), 0.0)
+        self.assertAlmostEqual(sw.s.max(), 1.0)
+        f = pd.read_csv("outputs/misspecified/misspec_fidelity.csv")
+        self.assertEqual(list(f.dgp), ["G0", "G1", "G2", "G3", "G4", "G5", "G6"])
+        for c in ("rho_CONV", "rho_TG1", "rho_TGs", "regret_CONV", "s_hat_mean"):
+            self.assertIn(c, f.columns)
+        S = pd.read_csv("outputs/cv_design/cv_design_summary.csv")
+        vs = pd.read_csv("outputs/validation_summary.csv").set_index("model")
+        main = S[S.scheme == "main"].set_index("model")
+        # the reference design re-uses the folds of the main validation
+        for m in ("LR", "LR-B", "PROM-exp"):
+            self.assertAlmostEqual(main.loc[m, "auc_P2_mean"], vs.loc[m, "auc_P2_mean"], places=9)
+        steps = [json.loads(l)["step"] for l in Path("outputs/ledger.jsonl").read_text().splitlines()]
+        for st in ("effort", "misspecified", "cv_design"):
+            self.assertIn(st, steps)
+
     def test_tamper(self):
         df = run_tamper_tests("outputs", ".")
         ctrl = df[df.scenario == "Control (no change)"]
@@ -70,10 +112,12 @@ class TestPipeline(unittest.TestCase):
     def test_reexecution_bitwise(self):
         res2 = run("cfg.yaml", out_dir="outputs_rerun", force=True, make_figures=False)
         # every data output except the timing summary must be bit-identical
-        for f in sorted(Path("outputs").glob("*.csv")) + sorted(Path("outputs").glob("*.json")):
+        for f in (sorted(Path("outputs").glob("*.csv")) + sorted(Path("outputs").glob("*.json")) +
+                  sorted(Path("outputs/positional").glob("*")) + sorted(Path("outputs/effort").glob("*")) +
+                  sorted(Path("outputs/misspecified").glob("*")) + sorted(Path("outputs/cv_design").glob("*"))):
             if f.name in ("run_summary.json", "ledger_head.json", "tamper_tests.csv", "verify_report.json"):
                 continue
-            g = Path("outputs_rerun") / f.name
+            g = Path("outputs_rerun") / f.relative_to("outputs")
             if g.exists():
                 self.assertEqual(f.read_bytes(), g.read_bytes(), f.name)
         a = pd.read_csv("outputs/validation_summary.csv")

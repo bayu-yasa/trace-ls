@@ -8,6 +8,7 @@ import unittest
 from pathlib import Path
 
 import numpy as np
+import pandas as pd
 
 from trace_ls.hashing import canonical_json, sha256_json
 from trace_ls.ledger import Ledger, verify_unit_proof
@@ -128,7 +129,8 @@ class TestStatistics(unittest.TestCase):
         d["recorded_events"] = rng.poisson(d.exposure_units * np.exp(0.5 * d.consensus) / 10)
         res = external_check(d, rng, 200)
         self.assertEqual(res["n_units"], n)
-        self.assertIn("consensus_only", res["poisson_counts"])
+        self.assertIn("priority_only", res["poisson_counts"])
+        self.assertIn("H_top", res["hazard_partial_log_density_given_log_pop_density"])
         self.assertEqual(len(res["poisson_counts"]["hazard_exposure"]["beta"]), 3)
         self.assertIn("mean_slope", res["baselines_spearman"])
 
@@ -236,3 +238,105 @@ class TestProofsAndProv(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TestPositionalTraining(unittest.TestCase):
+    def setUp(self):
+        import numpy as np
+        rng = np.random.default_rng(3)
+        self.X = rng.normal(size=(600, 4))
+        self.pos = np.arange(60)
+        self.X[self.pos] += 0.8
+        self.bg = np.arange(60, 600)
+
+    def test_weighted_logit_reproduces_logit_model(self):
+        import numpy as np
+        from trace_ls.models import LogitModel
+        from trace_ls.positional import WeightedLogit, _balanced
+        X = np.vstack([self.X[self.pos], self.X[self.bg]])
+        y = np.r_[np.ones(60), np.zeros(540)]
+        ap, ab = _balanced(60, 540)
+        a = LogitModel(C=1.0).fit(X, y)
+        b = WeightedLogit(1.0).fit(X, y, np.r_[np.full(60, ap), np.full(540, ab)], scale_w=np.ones(600))
+        self.assertLess(np.max(np.abs(a.std_coef - b.std_coef)), 1e-3)
+
+    def test_em_with_single_candidates_equals_lr(self):
+        import numpy as np
+        from trace_ls.positional import WeightedLogit, _balanced, fit_em
+        ptr = np.arange(61)
+        m_em, info = fit_em(self.X, ptr, self.pos.copy(), self.bg, 1.0)
+        X = np.vstack([self.X[self.pos], self.X[self.bg]])
+        ap, ab = _balanced(60, 540)
+        m = WeightedLogit(1.0).fit(X, np.r_[np.ones(60), np.zeros(540)],
+                                   np.r_[np.full(60, ap), np.full(540, ab)], scale_w=np.ones(600))
+        self.assertLess(np.max(np.abs(m_em.std_coef - m.std_coef)), 1e-8)
+        self.assertTrue(info["converged"])
+
+    def test_em_weights_favour_likely_cells_and_relocations_stay_in_disks(self):
+        import numpy as np
+        from trace_ls.positional import fit_em, relocate
+        rng = np.random.default_rng(0)
+        # each event: its true cell plus three decoys drawn from the background
+        idx, ptr = [], [0]
+        for i in self.pos:
+            c = np.r_[i, rng.choice(self.bg, 3, replace=False)]
+            idx.append(np.sort(c)); ptr.append(ptr[-1] + 4)
+        idx, ptr = np.concatenate(idx), np.asarray(ptr)
+        m, info = fit_em(self.X, ptr, idx, self.bg, 1.0)
+        eta = m.decision(self.X[idx])
+        hit = 0
+        for e, i in enumerate(self.pos):
+            seg = idx[ptr[e]:ptr[e + 1]]
+            hit += int(seg[np.argmax(eta[ptr[e]:ptr[e + 1]])] == i)
+        self.assertGreater(hit, 30)          # well above the 15 expected by chance
+        r = relocate(ptr, idx, rng, 10)
+        for e in range(60):
+            self.assertTrue(set(r[:, e]).issubset(set(idx[ptr[e]:ptr[e + 1]])))
+
+
+
+class TestFoldConsistencyAndEffort(unittest.TestCase):
+    def test_fold_ranker_matches_within_fold_percentiles(self):
+        from trace_ls.validation import FoldRanker, within_fold_percentiles
+        rng = np.random.default_rng(3)
+        n, k = 400, 4
+        cell_fold = rng.integers(0, k, n)
+        base = rng.normal(size=n)
+        fold_scores = [base + 0.1 * f for f in range(k)]
+        ref = within_fold_percentiles(fold_scores[0], cell_fold)   # fold 0 cells under model 0
+        rk = FoldRanker(fold_scores, cell_fold)
+        cells0 = np.flatnonzero(cell_fold == 0)
+        ev_fold = np.zeros(cells0.size, int)
+        got = rk.pct(ev_fold, *rk.index(ev_fold, cells0[None, :]))[0]
+        np.testing.assert_allclose(got, ref[cells0], atol=1e-12)
+        # a cell of another fold is ranked against fold 0 with model 0
+        other = np.flatnonzero(cell_fold == 1)[:3]
+        val = rk.pct(np.zeros(3, int), *rk.index(np.zeros(3, int), other[None, :]))[0]
+        s0 = np.sort(fold_scores[0][cells0])
+        exp = (np.searchsorted(s0, fold_scores[0][other], "left") +
+               0.5 * (np.searchsorted(s0, fold_scores[0][other], "right") -
+                      np.searchsorted(s0, fold_scores[0][other], "left"))) / cells0.size
+        np.testing.assert_allclose(val, exp)
+
+    def test_boyce_index(self):
+        from trace_ls.validation import boyce_index
+        rng = np.random.default_rng(1)
+        self.assertGreater(boyce_index(np.sqrt(rng.random(5000))), 0.9)     # presences favour high values
+        self.assertLess(abs(boyce_index(rng.random(5000))), 0.5)
+
+    def test_profile_share_recovers_known_share(self):
+        from trace_ls.effort import UnitAggregator, calibrate_share, profile_share
+        rng = np.random.default_rng(7)
+        n = 3000
+        z = rng.normal(size=(n, 2))
+        lp = np.log1p(rng.lognormal(5, 1, n))
+        beta, gamma, s_true = np.array([0.8, -0.4]), 1.2, 0.6
+        codes = rng.integers(0, 25, n)
+        agg = UnitAggregator(codes, np.arange(25))
+        lam = np.exp(z @ beta + (1 - s_true) * gamma * lp)
+        D = agg.sum(lam) * 1000
+        r = profile_share(z @ beta, lp, gamma, agg, D, np.round(np.arange(-1, 2.001, 0.01), 3))
+        self.assertAlmostEqual(r["s_hat"], s_true, places=2)
+        curve = pd.DataFrame({"s_true": [0.0, 0.5, 1.0], "s_hat_mean": [0.1, 0.8, 1.6]})
+        self.assertAlmostEqual(calibrate_share(0.8, curve), 0.5)
+        self.assertAlmostEqual(calibrate_share(0.45, curve), 0.25)
