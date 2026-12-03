@@ -55,7 +55,7 @@ class TestCanonicalJSON(unittest.TestCase):
         js = subprocess.run(["node", "-e", "const c=require(process.argv[1]).canonical;"
                              "let s='';process.stdin.on('data',d=>s+=d).on('end',()=>process.stdout.write(c(JSON.parse(s))));",
                              str(ROOT / "verifier" / "verify-core.js")],
-                            input=json.dumps(obj), capture_output=True, text=True, check=True).stdout
+                            input=json.dumps(obj), capture_output=True, text=True, encoding="utf-8", check=True).stdout
         self.assertEqual(py, js)
 
 
