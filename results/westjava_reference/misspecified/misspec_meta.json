@@ -1,0 +1,73 @@
+{
+  "dgps": {
+    "G0": {
+      "label": "reporting effort = population (earlier design)",
+      "s_true": 1.0,
+      "corr_log_effort_log_pop": 1.0
+    },
+    "G1": {
+      "label": "nonlinear hazard",
+      "s_true": 1.0,
+      "corr_log_effort_log_pop": 1.0
+    },
+    "G2": {
+      "label": "reporting effort not population",
+      "s_true": null,
+      "corr_log_effort_log_pop": 0.6206572632302542
+    },
+    "G3": {
+      "label": "anthropogenic hazard, no reporting bias",
+      "s_true": 0.0,
+      "corr_log_effort_log_pop": 0.0
+    },
+    "G4": {
+      "label": "mixed: share s of the gradient is reporting",
+      "s_true": 0.499060856498873,
+      "corr_log_effort_log_pop": 0.9999999999999998
+    },
+    "G5": {
+      "label": "unmodelled latent field",
+      "s_true": 1.0,
+      "corr_log_effort_log_pop": 1.0
+    },
+    "G6": {
+      "label": "village records also exposure-dependent",
+      "s_true": 1.0,
+      "corr_log_effort_log_pop": 1.0
+    }
+  },
+  "n_rep": 200,
+  "n_real": 20,
+  "bg_ratio": 10,
+  "calibration_bg_ratio": 30,
+  "seed": 20261006,
+  "s_obs": 0.499060856498873,
+  "sigma_log": 0.44126355109942933,
+  "gamma": 1.2429896975179782,
+  "beta_per_sd": [
+    0.6392667408602097,
+    0.7248825299050263,
+    -0.1743777804694707,
+    -0.1916618636854248,
+    0.1949334756215528,
+    -0.015248462107903343
+  ],
+  "field_sd": 0.75,
+  "field_length_m": 10000.0,
+  "hubs_lonlat": [
+    [
+      106.8272,
+      -6.1754
+    ],
+    [
+      107.6191,
+      -6.9175
+    ]
+  ],
+  "protocols": {
+    "CONV": "uniform background",
+    "TG1": "background (1 + pop)^1",
+    "TGs": "background (1 + pop)^(s_hat gamma_hat), s_hat from synthetic village records",
+    "TGtrue": "background proportional to the true reporting effort (reference only)"
+  }
+}
