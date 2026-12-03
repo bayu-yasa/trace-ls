@@ -94,14 +94,62 @@ support-matched `LR-S`. Optional models (`validation.extra_models`) address cata
 | `LR-B` | log population as a reporting-bias covariate, held at its mean when mapping |
 | `PROM-lrb` (`SAW-lrb`, `TOPSIS-lrb`) | MCDM with weights from the `LR-B` criterion coefficients |
 
-### 2.2 Validation protocols
+### 2.2 Training under positional uncertainty (`positional`)
+Step 7c fits logistic regression in four ways that differ only in how the accuracy radius
+of each training event is used, on the folds, backgrounds and evaluation replicates of the
+main validation (so `LR`, `LR-S` and `LR-B` reproduce `validation_summary.csv` exactly):
+
+| Model | Training |
+|---|---|
+| `LR` | presence at the reported cell |
+| `LR-S` | presence at the reported cell, criteria replaced by focal means over `support_radius_km` |
+| `LR-MC` | Monte Carlo multiple relocation: `mc_relocations` catalogues with every event drawn uniformly among the cells of its accuracy disk; mean of the linear predictors |
+| `LR-EM` | location-error EM: every disk cell is a weighted presence, weights proportional to the fitted intensity, iterated to convergence (`em_tol`, `em_max_iter`) |
+| `LR-B-MC`, `LR-B-EM` | the same with the reporting-bias covariate of `LR-B` (E step uses intensity × reporting effort) |
+
+Candidate cells are restricted to the training region of each fold. `positional.simulation`
+repeats the comparison on synthetic catalogues with known positions (true AUC, coefficient
+recovery; `LR*`, `LR-B*` = fitted to the true positions).
+
+### 2.3 Validation protocols
 * **P1** – area-based AUC (mean within-fold percentile) at reported event cells.
 * **P2** – the same, averaged over relocations of each event inside its accuracy disk
-  (uniform prior; sensitivity to radii > 10 km and to a population-weighted prior).
+  (uniform prior; sensitivity to radii > 10 km and to a population-weighted prior). A relocated
+  position outside the event's test fold is scored *fold-consistently*: by the model of the
+  event's fold and against the cells of that fold (release ≥ 1.2; the older, unconstrained values
+  are kept in the `*_unconstrained` columns).
+* **Ensembles** – `validation.ensembles` defines named ensembles (mean percentile of members);
+  they are cross-validated like any configuration. `priority.hazard_ensemble` names the
+  operational hazard map.
+* **Continuous Boyce index** (`cbi_*`) and the share of events in the top 20 % of the
+  (weighted) area (`capture_*`) complement the AUC.
 * **Target-group AUC (TG)** – percentiles weighted by `(pop + 1) ** target_group_gamma`, i.e.
   events are compared with a background drawn where events are likely to be *reported*.
 * **Two-stage intervals** – spatial-block bootstrap of events × relocation draw, for every
   model and for paired differences (`validation_pairs.csv`).
+
+### 2.4 Reporting share tested against independent records (`effort`)
+Requires `paths.unit_counts` (records per administrative unit that do not pass through the
+catalogue's reporting process). The catalogue intensity `log mu = z.beta + gamma log(1 + pop)`
+is split into occurrence `lambda(s) = exp(z.beta + (1 - s) gamma log(1 + pop))` and reporting
+effort `d(s) = (1 + pop)^(s gamma)`; the share `s` is estimated by the profile likelihood of the
+unit counts, calibrated by parametric bootstrap (`calibration_shares`, `calibration_reps`) for the
+attenuation caused by positional error, and checked with location-error-EM coefficients
+(`em_check`). The step also sweeps the effort-adjusted AUC (background `(1 + pop)^(s gamma)`, and the
+map `LR-B(s)`) over `s` with two-stage intervals of key pairs and break-even shares, and scores
+every configuration by its agreement with the independent records beyond exposure.
+
+### 2.5 Known truths the models do not share (`misspecified`)
+Seven data-generating processes (G0 reporting effort = population; G1 nonlinear hazard; G2 effort
+from media proximity and built-up land; G3 anthropogenic hazard without reporting bias; G4 mixed at
+the estimated share; G5 latent Gaussian field; G6 independent records that also depend on
+population) with synthetic village records; conventional, target-group and effort-adjusted AUC are
+judged by their rank correlation with the true AUCs, pair ordering and regret.
+
+### 2.6 Cross-validation design (`cv_design`)
+The complete validation is repeated for the designs in `cv_design.schemes` (`main` re-uses the
+main folds; `block` with `block_km`, optional `buffer_km`; `random`), each with `repeats` fold
+assignments. Criterion variogram ranges are reported for orientation.
 
 ## 3. Commands
 
@@ -133,16 +181,21 @@ and the published head in any web browser, without installing anything.
 | `events.csv`, `inventory_*` | retained events, lineage links, merge decisions, audit |
 | `weights.json` | expert, entropy, CRITIC weights; PROMETHEE thresholds; B0 scheme |
 | `cell_folds.csv`, `background_cells*.csv` | spatial blocks, folds, uniform and target-group backgrounds |
-| `susceptibility_maps.csv`, `full_fit_models.json` | percentile maps of all models + ensemble; standardised coefficients |
+| `susceptibility_maps.csv`, `full_fit_models.json` | percentile maps of all models and ensembles; standardised coefficients |
 | `validation_summary.csv` | P1, P2, TG and two-stage AUCs, P(best) per model |
 | `validation_pairs.csv` | paired differences with two-stage intervals (all events, strata, TG) |
 | `validation_accuracy_strata.csv`, `validation_p2_priors.csv` | strata by accuracy radius; P2 prior sensitivity |
 | `promethee_thresholds.csv` | PROMETHEE threshold sensitivity |
 | `simulation/sim_*.csv`, `sim_meta.json` | known-truth experiment |
-| `sensitivity_*.csv` | weight Monte Carlo cell statistics, AUC distributions, regency rank intervals |
+| `positional/pos_validation_*.csv`, `pos_coefficients.json` | training under positional uncertainty: AUCs, paired differences, coefficients, EM convergence |
+| `positional/pos_sim_*.csv`, `pos_sim_meta.json` | its known-truth test (true AUC, coefficient recovery) |
+| `effort/attribution_*`, `effort/share_sweep_*`, `effort/external_agreement.csv` | reporting share (profile, calibration, bootstrap, leave-one-out, EM check), effort-adjusted sweep and break-even shares, agreement with independent records |
+| `misspecified/misspec_*` | known truths with seven data-generating processes: protocol fidelity, pair ordering, regret, estimated shares |
+| `cv_design/*` | validation under other cross-validation designs; variogram ranges |
+| `sensitivity_*.csv` | weight Monte Carlo cell statistics, validated AUC distributions (P1, P2, TG), regency rank intervals |
 | `priority_units.csv`, `priority_external_check.json` | regency/city priorities; external check with baselines and Poisson count model |
 | `proofs/unit_<code>.json` | Merkle inclusion proof for each regency/city record |
-| `fig3`–`fig6`, `fig8` (.png/.pdf) | figures generated from the registered outputs |
+| `fig3`–`fig6`, `fig8`–`fig10`, `figS_cv_design` (.png/.pdf) | figures generated from the registered outputs |
 | `run_summary.json` | timings and provenance overhead |
 
 ## 5. Hashing and determinism

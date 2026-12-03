@@ -62,6 +62,14 @@ truth does, and in `sim_lr_coefficients_summary.csv` whether LR coefficients kee
 true sign. In the West Java reference run, uniform-background LR reversed the land-cover effect
 and conventional AUC reversed the ranking of maps; LR-B and the target-group AUC did not.
 
+## F2. Should positional uncertainty enter training?
+With `positional.enabled: true` the run compares LR trained at reported cells, on spatially
+averaged criteria (`LR-S`), by Monte Carlo multiple relocation (`LR-MC`) and by
+location-error EM (`LR-EM`), with and without the reporting-bias covariate. Read
+`outputs/positional/pos_validation_summary.csv` (cross-validated AUCs) next to
+`pos_sim_summary.csv` (true AUC in the known-truth test): a training strategy that scores
+higher under conventional AUC but not under the true AUC is rewarded for smoothness, not skill.
+
 ## G. Time-stamp the result (RFC 3161)
 ```bash
 trace-ls timestamp-query --ledger outputs/westjava/ledger.jsonl --out head.tsq
