@@ -4,40 +4,40 @@
   "proof": [
     [
       "L",
-      "5a5afadeb03632789bf5865baeb415414d4594613dd8d0f29dfeb2a6237e0948"
+      "33e2b537a2826123e347621db233fff26953f0329ddeb32e0309e5a42fb98f2f"
     ],
     [
       "R",
-      "9473a49e86b925dc7ad65ddd22dede942bb767b5cf30796a3d8d6ff9eee8e583"
+      "0934d3d53569243d49c9234c814d7580bdc51a9c6be01d9dbe49f0f2e46506d3"
     ],
     [
       "R",
-      "c9ab6a904fc9b64358a230d624b0b611a207f7edcd2fc2985c4c463105686fe7"
+      "5a719369b5c20b70b7b146c0d781fe27cb2b29882aee5d3b32104777162e9a15"
     ],
     [
       "R",
-      "27f6381deb991a62c5fca029c372277cfa5e6507f782ec124c6a3c3b3d405c89"
+      "786e1cf31226eaacdbf99fc4428f80e35d7f55e11cb5db355a502cfd2710774c"
     ],
     [
       "R",
-      "512987cc23f0c246cfd0387cee18870cb6f423f784d3be15ab4321e3e79fbd68"
+      "35b328f3c8c30bbbcc55f05c79ab6b95ba65154c44baea8c0f8015c5b06c9ee6"
     ]
   ],
   "record": {
-    "E_share": 0.166221,
-    "E_top": 409087.699,
-    "H_top": 0.301804,
-    "config_sha256": "322aad4362bc90f0ff2c6db5edc47751de5c14087943fe35946b9fcaba3add6a",
-    "consensus": 0.944444,
+    "E_share": 0.174259,
+    "E_top": 428868.398,
+    "H_top": 0.332269,
+    "config_sha256": "3f5918a4d06751cbedc4d84a0532aca866b78c9cef0ba2f8ab6944ab20877e17",
     "priority_class": "High",
+    "priority_score": 0.944444,
     "rank": 2,
-    "score_PROM": 0.634379,
-    "score_SAW": 0.886864,
-    "score_TOPSIS": 0.859036,
+    "score_PROM": 0.686481,
+    "score_SAW": 0.947215,
+    "score_TOPSIS": 0.937623,
     "unit": 6,
     "unit_name": "Cianjur"
   },
-  "root": "42efa3e0f61a0bd81e9df310dc0443760c2ba190059dd3bb270cacd485839554",
+  "root": "87d75c38cb7eda473c7a0fe9a388e76942934eb83ed5c616e5ac9d6894dac9b8",
   "root_key": "units",
   "unit": 6
 }

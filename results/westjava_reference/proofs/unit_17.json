@@ -4,32 +4,32 @@
   "proof": [
     [
       "L",
-      "955468a60ece6cf85ff7f235b4a75d11af1f1309155bf5a4ea8e52fb5358916a"
+      "cfb9e169310650c7e25fe5b662cb1e41616dbb1ad7f858b627d2500d6007f93b"
     ],
     [
       "L",
-      "00d4afa463e017e745cb9979e769ab4b55f447b3efaa48770762ef9ad57aefb8"
+      "2a3e075be4125d824b5059b8738871d65484cdde0eec63b620edbe12d7853cc8"
     ],
     [
       "L",
-      "c86bff1cacf58442c7739c0bc118163c66b8e38827eb9d528eee91df16e37850"
+      "a5693d7e6e060485c88ce6240cd94b661fb85d6533467e8224a8a6e7fef6de8e"
     ]
   ],
   "record": {
     "E_share": 0.0,
     "E_top": 0.0,
     "H_top": 0.0,
-    "config_sha256": "322aad4362bc90f0ff2c6db5edc47751de5c14087943fe35946b9fcaba3add6a",
-    "consensus": 0.12963,
+    "config_sha256": "3f5918a4d06751cbedc4d84a0532aca866b78c9cef0ba2f8ab6944ab20877e17",
     "priority_class": "Low",
-    "rank": 21,
-    "score_PROM": -0.610614,
+    "priority_score": 0.148148,
+    "rank": 20,
+    "score_PROM": -0.594537,
     "score_SAW": 0.0,
     "score_TOPSIS": 0.0,
     "unit": 17,
     "unit_name": "Kota Depok"
   },
-  "root": "42efa3e0f61a0bd81e9df310dc0443760c2ba190059dd3bb270cacd485839554",
+  "root": "87d75c38cb7eda473c7a0fe9a388e76942934eb83ed5c616e5ac9d6894dac9b8",
   "root_key": "units",
   "unit": 17
 }

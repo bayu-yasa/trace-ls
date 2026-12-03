@@ -4,40 +4,40 @@
   "proof": [
     [
       "R",
-      "b3eea46332bd45745385f92fa5b661f5e990f068699e978691dbc786a71e2252"
+      "9efa33ffad26e2442dbaddc0d148b26d8974fff85ef0de9cc0a0690985a3a82f"
     ],
     [
       "R",
-      "1cf77dafc311020b77580775e6d8da275e698d6f92d3230d910bf941dbdef2e2"
+      "958d43b35af381b1e74b645959f4e902e0df83a8b926ce08df199b63df152cdf"
     ],
     [
       "L",
-      "441adcd0bc59a0b36ad41cfc01c9ade3f719cb45b031287c7b619d8224ca9e53"
+      "04fee57d16104ae3903e9b4d644c2ca8c6df82ee0525a3d8c0517f1c358ba7c5"
     ],
     [
       "R",
-      "7c0cb0fc27db9a95e00c1dc76aa2cdae4f3ad78af28b72581fc07e3b7a6fba47"
+      "42f9bbbaf547958c56b1715e18dc94f0715f1ea9140b3c46a8ac28a4fd42568f"
     ],
     [
       "L",
-      "c86bff1cacf58442c7739c0bc118163c66b8e38827eb9d528eee91df16e37850"
+      "a5693d7e6e060485c88ce6240cd94b661fb85d6533467e8224a8a6e7fef6de8e"
     ]
   ],
   "record": {
     "E_share": 0.0,
     "E_top": 0.0,
     "H_top": 0.0,
-    "config_sha256": "322aad4362bc90f0ff2c6db5edc47751de5c14087943fe35946b9fcaba3add6a",
-    "consensus": 0.12963,
+    "config_sha256": "3f5918a4d06751cbedc4d84a0532aca866b78c9cef0ba2f8ab6944ab20877e17",
     "priority_class": "Low",
-    "rank": 21,
-    "score_PROM": -0.610614,
+    "priority_score": 0.148148,
+    "rank": 20,
+    "score_PROM": -0.594537,
     "score_SAW": 0.0,
     "score_TOPSIS": 0.0,
     "unit": 9,
     "unit_name": "Indramayu"
   },
-  "root": "42efa3e0f61a0bd81e9df310dc0443760c2ba190059dd3bb270cacd485839554",
+  "root": "87d75c38cb7eda473c7a0fe9a388e76942934eb83ed5c616e5ac9d6894dac9b8",
   "root_key": "units",
   "unit": 9
 }

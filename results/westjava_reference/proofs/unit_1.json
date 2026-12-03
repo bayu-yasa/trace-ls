@@ -4,40 +4,40 @@
   "proof": [
     [
       "L",
-      "59b2e4e3bf0da8c67f8d91062749d4a8dfb099ab2fe5b521298650d0e77b3d4c"
+      "31f270c9e058ac63b24ade4757f7a2805fc48b9624095d87659d09cf1fcce97e"
     ],
     [
       "R",
-      "7228361cf89b275a38d559571451161484d70dd844cd9c4e133ef232688ce90e"
+      "285a7507daf406687fbfc5e56a72877dc91f9ad1add282d225d936023e2ed11b"
     ],
     [
       "R",
-      "e67ea1d3712c1599e21fa8c76c019e89a54631be31a5563cc66d47271c5b22ce"
+      "d7f80f6c83fcfa304b8c9957fb8a3f6a6206b6c735ba0ac6e82e1973b760961d"
     ],
     [
       "L",
-      "504385c3912df2abe18419869e4f10a332b72f7c9e99ec7dacc317b0a8931de5"
+      "9239153a27918bed57a6eeb324172abbe227c6820e949bedb5312762235839f7"
     ],
     [
       "R",
-      "512987cc23f0c246cfd0387cee18870cb6f423f784d3be15ab4321e3e79fbd68"
+      "35b328f3c8c30bbbcc55f05c79ab6b95ba65154c44baea8c0f8015c5b06c9ee6"
     ]
   ],
   "record": {
-    "E_share": 0.069499,
-    "E_top": 276633.49,
-    "H_top": 0.225885,
-    "config_sha256": "322aad4362bc90f0ff2c6db5edc47751de5c14087943fe35946b9fcaba3add6a",
-    "consensus": 0.648148,
+    "E_share": 0.056756,
+    "E_top": 225909.243,
+    "H_top": 0.215347,
+    "config_sha256": "3f5918a4d06751cbedc4d84a0532aca866b78c9cef0ba2f8ab6944ab20877e17",
     "priority_class": "Medium",
+    "priority_score": 0.648148,
     "rank": 10,
-    "score_PROM": 0.399728,
-    "score_SAW": 0.68547,
-    "score_TOPSIS": 0.684435,
+    "score_PROM": 0.364631,
+    "score_SAW": 0.663365,
+    "score_TOPSIS": 0.671498,
     "unit": 1,
     "unit_name": "Bandung"
   },
-  "root": "42efa3e0f61a0bd81e9df310dc0443760c2ba190059dd3bb270cacd485839554",
+  "root": "87d75c38cb7eda473c7a0fe9a388e76942934eb83ed5c616e5ac9d6894dac9b8",
   "root_key": "units",
   "unit": 1
 }

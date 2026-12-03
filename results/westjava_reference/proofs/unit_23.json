@@ -3,41 +3,41 @@
   "ledger_step": "priority",
   "proof": [
     [
-      "R",
-      "4109c740adc09ef1ca32d5702858ed0009bd15e107abeb922ef567e9de4c2dba"
+      "L",
+      "2b0baf9ea30acd0f4a806b15b174b8bbbae1ca9b84c5d8053c65b0a5c4b6b356"
     ],
     [
       "L",
-      "96c3aea6335c78705be8f41fad7666cccafd9feaccba2aa189e5673b49a044fa"
-    ],
-    [
-      "L",
-      "f4346088f29d5a3c307d6b79042d11f93315a5c029c561c1c80b89796cb23666"
-    ],
-    [
-      "L",
-      "504385c3912df2abe18419869e4f10a332b72f7c9e99ec7dacc317b0a8931de5"
+      "f5fa95139b38a98e0af9cd3ed3646b92ac068005208781297fafef6ed94bfa76"
     ],
     [
       "R",
-      "512987cc23f0c246cfd0387cee18870cb6f423f784d3be15ab4321e3e79fbd68"
+      "d7f80f6c83fcfa304b8c9957fb8a3f6a6206b6c735ba0ac6e82e1973b760961d"
+    ],
+    [
+      "L",
+      "9239153a27918bed57a6eeb324172abbe227c6820e949bedb5312762235839f7"
+    ],
+    [
+      "R",
+      "35b328f3c8c30bbbcc55f05c79ab6b95ba65154c44baea8c0f8015c5b06c9ee6"
     ]
   ],
   "record": {
-    "E_share": 0.035273,
-    "E_top": 35169.281,
-    "H_top": 0.099243,
-    "config_sha256": "322aad4362bc90f0ff2c6db5edc47751de5c14087943fe35946b9fcaba3add6a",
-    "consensus": 0.475309,
+    "E_share": 0.037519,
+    "E_top": 37409.256,
+    "H_top": 0.105462,
+    "config_sha256": "3f5918a4d06751cbedc4d84a0532aca866b78c9cef0ba2f8ab6944ab20877e17",
     "priority_class": "Medium",
-    "rank": 15,
-    "score_PROM": 0.003362,
-    "score_SAW": 0.453067,
-    "score_TOPSIS": 0.485103,
+    "priority_score": 0.574074,
+    "rank": 12,
+    "score_PROM": 0.044472,
+    "score_SAW": 0.466529,
+    "score_TOPSIS": 0.495503,
     "unit": 23,
     "unit_name": "Purwakarta"
   },
-  "root": "42efa3e0f61a0bd81e9df310dc0443760c2ba190059dd3bb270cacd485839554",
+  "root": "87d75c38cb7eda473c7a0fe9a388e76942934eb83ed5c616e5ac9d6894dac9b8",
   "root_key": "units",
   "unit": 23
 }

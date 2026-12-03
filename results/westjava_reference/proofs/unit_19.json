@@ -4,40 +4,40 @@
   "proof": [
     [
       "L",
-      "3cea28697f37f0542f7335d577fd76de65afc8067732bb7953b56a9fdae002ad"
-    ],
-    [
-      "L",
-      "96c3aea6335c78705be8f41fad7666cccafd9feaccba2aa189e5673b49a044fa"
-    ],
-    [
-      "L",
-      "f4346088f29d5a3c307d6b79042d11f93315a5c029c561c1c80b89796cb23666"
-    ],
-    [
-      "L",
-      "504385c3912df2abe18419869e4f10a332b72f7c9e99ec7dacc317b0a8931de5"
+      "288eb1585298f6acdc299211727dd84e7cc056db0a7762b49975f5383d0905df"
     ],
     [
       "R",
-      "512987cc23f0c246cfd0387cee18870cb6f423f784d3be15ab4321e3e79fbd68"
+      "a0c8059be7711cdad4160975850cd2949d0f46530f345309dce0b04d93a58707"
+    ],
+    [
+      "R",
+      "40407257948c2103c374162390db11765ba46b101614084be3aaac74566192ef"
+    ],
+    [
+      "R",
+      "42f9bbbaf547958c56b1715e18dc94f0715f1ea9140b3c46a8ac28a4fd42568f"
+    ],
+    [
+      "L",
+      "a5693d7e6e060485c88ce6240cd94b661fb85d6533467e8224a8a6e7fef6de8e"
     ]
   ],
   "record": {
-    "E_share": 0.007217,
-    "E_top": 5240.635,
-    "H_top": 0.016518,
-    "config_sha256": "322aad4362bc90f0ff2c6db5edc47751de5c14087943fe35946b9fcaba3add6a",
-    "consensus": 0.41358,
+    "E_share": 0.005687,
+    "E_top": 4130.023,
+    "H_top": 0.011436,
+    "config_sha256": "3f5918a4d06751cbedc4d84a0532aca866b78c9cef0ba2f8ab6944ab20877e17",
     "priority_class": "Medium",
-    "rank": 16,
-    "score_PROM": -0.271134,
-    "score_SAW": 0.278328,
-    "score_TOPSIS": 0.359009,
+    "priority_score": 0.351852,
+    "rank": 18,
+    "score_PROM": -0.271154,
+    "score_SAW": 0.261148,
+    "score_TOPSIS": 0.344577,
     "unit": 19,
     "unit_name": "Kota Tasikmalaya"
   },
-  "root": "42efa3e0f61a0bd81e9df310dc0443760c2ba190059dd3bb270cacd485839554",
+  "root": "87d75c38cb7eda473c7a0fe9a388e76942934eb83ed5c616e5ac9d6894dac9b8",
   "root_key": "units",
   "unit": 19
 }

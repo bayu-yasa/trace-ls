@@ -4,40 +4,40 @@
   "proof": [
     [
       "R",
-      "7a7f731c51691431bed2eb1e40b4738f8be4c295a0a4fa8b420f75faf54cf003"
+      "250f9ef04db76fedac8546c8f44d870dd2bef93cbd414b41fb60307fea25d59d"
+    ],
+    [
+      "L",
+      "038f26ba35351291fae091617f6c3439d229d68f4c0ad79498097dfbb77a82ea"
     ],
     [
       "R",
-      "9473a49e86b925dc7ad65ddd22dede942bb767b5cf30796a3d8d6ff9eee8e583"
+      "5a719369b5c20b70b7b146c0d781fe27cb2b29882aee5d3b32104777162e9a15"
     ],
     [
       "R",
-      "c9ab6a904fc9b64358a230d624b0b611a207f7edcd2fc2985c4c463105686fe7"
+      "786e1cf31226eaacdbf99fc4428f80e35d7f55e11cb5db355a502cfd2710774c"
     ],
     [
       "R",
-      "27f6381deb991a62c5fca029c372277cfa5e6507f782ec124c6a3c3b3d405c89"
-    ],
-    [
-      "R",
-      "512987cc23f0c246cfd0387cee18870cb6f423f784d3be15ab4321e3e79fbd68"
+      "35b328f3c8c30bbbcc55f05c79ab6b95ba65154c44baea8c0f8015c5b06c9ee6"
     ]
   ],
   "record": {
-    "E_share": 0.168989,
-    "E_top": 477594.716,
-    "H_top": 0.382505,
-    "config_sha256": "322aad4362bc90f0ff2c6db5edc47751de5c14087943fe35946b9fcaba3add6a",
-    "consensus": 0.981481,
+    "E_share": 0.140246,
+    "E_top": 396363.254,
+    "H_top": 0.335248,
+    "config_sha256": "3f5918a4d06751cbedc4d84a0532aca866b78c9cef0ba2f8ab6944ab20877e17",
     "priority_class": "High",
-    "rank": 1,
-    "score_PROM": 0.716181,
-    "score_SAW": 0.978988,
-    "score_TOPSIS": 0.974085,
+    "priority_score": 0.907407,
+    "rank": 3,
+    "score_PROM": 0.656611,
+    "score_SAW": 0.909211,
+    "score_TOPSIS": 0.91178,
     "unit": 8,
     "unit_name": "Garut"
   },
-  "root": "42efa3e0f61a0bd81e9df310dc0443760c2ba190059dd3bb270cacd485839554",
+  "root": "87d75c38cb7eda473c7a0fe9a388e76942934eb83ed5c616e5ac9d6894dac9b8",
   "root_key": "units",
   "unit": 8
 }

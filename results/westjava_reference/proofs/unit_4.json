@@ -4,40 +4,40 @@
   "proof": [
     [
       "R",
-      "b9e191c6bc032beb0c11b17ca4371bdfe9562352efa59bc5af23ceb2bc253513"
-    ],
-    [
-      "L",
-      "2c12ab129a7f236a74e4b614cd2f2a4c0569887309988cf6b8630cf869dcea87"
+      "b560c3105b8eb5f8191e1fc666d439b7fbb8d47f0d55239986a3d78d77c6b7f1"
     ],
     [
       "R",
-      "c9ab6a904fc9b64358a230d624b0b611a207f7edcd2fc2985c4c463105686fe7"
+      "0934d3d53569243d49c9234c814d7580bdc51a9c6be01d9dbe49f0f2e46506d3"
     ],
     [
       "R",
-      "27f6381deb991a62c5fca029c372277cfa5e6507f782ec124c6a3c3b3d405c89"
+      "5a719369b5c20b70b7b146c0d781fe27cb2b29882aee5d3b32104777162e9a15"
     ],
     [
       "R",
-      "512987cc23f0c246cfd0387cee18870cb6f423f784d3be15ab4321e3e79fbd68"
+      "786e1cf31226eaacdbf99fc4428f80e35d7f55e11cb5db355a502cfd2710774c"
+    ],
+    [
+      "R",
+      "35b328f3c8c30bbbcc55f05c79ab6b95ba65154c44baea8c0f8015c5b06c9ee6"
     ]
   ],
   "record": {
-    "E_share": 0.108938,
-    "E_top": 767231.82,
-    "H_top": 0.308333,
-    "config_sha256": "322aad4362bc90f0ff2c6db5edc47751de5c14087943fe35946b9fcaba3add6a",
-    "consensus": 0.907407,
+    "E_share": 0.135656,
+    "E_top": 955407.572,
+    "H_top": 0.358742,
+    "config_sha256": "3f5918a4d06751cbedc4d84a0532aca866b78c9cef0ba2f8ab6944ab20877e17",
     "priority_class": "High",
-    "rank": 3,
-    "score_PROM": 0.607607,
-    "score_SAW": 0.846839,
-    "score_TOPSIS": 0.829951,
+    "priority_score": 0.981481,
+    "rank": 1,
+    "score_PROM": 0.711671,
+    "score_SAW": 0.955696,
+    "score_TOPSIS": 0.92979,
     "unit": 4,
     "unit_name": "Bogor"
   },
-  "root": "42efa3e0f61a0bd81e9df310dc0443760c2ba190059dd3bb270cacd485839554",
+  "root": "87d75c38cb7eda473c7a0fe9a388e76942934eb83ed5c616e5ac9d6894dac9b8",
   "root_key": "units",
   "unit": 4
 }

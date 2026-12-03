@@ -4,40 +4,40 @@
   "proof": [
     [
       "L",
-      "9edbbfb1c6947549cb0b29f87380fea3c80e296b799e898101e48c90c41b155f"
-    ],
-    [
-      "L",
-      "9f131872c834b6e702852bf559bdda3c8040e3721a8d2752fec02c75128ddf7e"
-    ],
-    [
-      "L",
-      "4c6854f74cc958fcc75e5b6aaa453f5ac713de4243aca7b7f88bec9ee732ca3d"
+      "572fe63f87e754a70795a2471dd80a0f4aba6e9997ddd7256bf9cf76bf37c26b"
     ],
     [
       "R",
-      "27f6381deb991a62c5fca029c372277cfa5e6507f782ec124c6a3c3b3d405c89"
+      "4f58066c99d6f84a885edd1cc35bccb75fc58b3ecd11fa2fccbee1d220bbd35f"
+    ],
+    [
+      "L",
+      "3f3ca509bf9eedae89bc6a9093d074cb8ca2e927ba45d606abbd888eedc40fb0"
     ],
     [
       "R",
-      "512987cc23f0c246cfd0387cee18870cb6f423f784d3be15ab4321e3e79fbd68"
+      "786e1cf31226eaacdbf99fc4428f80e35d7f55e11cb5db355a502cfd2710774c"
+    ],
+    [
+      "R",
+      "35b328f3c8c30bbbcc55f05c79ab6b95ba65154c44baea8c0f8015c5b06c9ee6"
     ]
   ],
   "record": {
-    "E_share": 0.100811,
-    "E_top": 105837.503,
-    "H_top": 0.271649,
-    "config_sha256": "322aad4362bc90f0ff2c6db5edc47751de5c14087943fe35946b9fcaba3add6a",
-    "consensus": 0.734568,
+    "E_share": 0.103751,
+    "E_top": 108923.921,
+    "H_top": 0.284565,
+    "config_sha256": "3f5918a4d06751cbedc4d84a0532aca866b78c9cef0ba2f8ab6944ab20877e17",
     "priority_class": "High",
-    "rank": 8,
-    "score_PROM": 0.470046,
-    "score_SAW": 0.740723,
-    "score_TOPSIS": 0.747371,
+    "priority_score": 0.796296,
+    "rank": 6,
+    "score_PROM": 0.512353,
+    "score_SAW": 0.77329,
+    "score_TOPSIS": 0.783836,
     "unit": 20,
     "unit_name": "Kuningan"
   },
-  "root": "42efa3e0f61a0bd81e9df310dc0443760c2ba190059dd3bb270cacd485839554",
+  "root": "87d75c38cb7eda473c7a0fe9a388e76942934eb83ed5c616e5ac9d6894dac9b8",
   "root_key": "units",
   "unit": 20
 }

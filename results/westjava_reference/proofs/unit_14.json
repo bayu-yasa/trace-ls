@@ -3,41 +3,41 @@
   "ledger_step": "priority",
   "proof": [
     [
-      "R",
-      "fb8f3d10dbf23bcd93aa9e145129d42bd9e17be9ef83e0bab3867c27514ca5a7"
-    ],
-    [
-      "R",
-      "7228361cf89b275a38d559571451161484d70dd844cd9c4e133ef232688ce90e"
-    ],
-    [
-      "R",
-      "e67ea1d3712c1599e21fa8c76c019e89a54631be31a5563cc66d47271c5b22ce"
+      "L",
+      "7b2af99d53477cc089499a1b2cb32c485cb65b7124987830bb01a40cbe215eb5"
     ],
     [
       "L",
-      "504385c3912df2abe18419869e4f10a332b72f7c9e99ec7dacc317b0a8931de5"
+      "36076f3cd14d3409136339cbf1d787e75154c25d310edbf4d5b0cb20cf655b79"
+    ],
+    [
+      "L",
+      "3f3ca509bf9eedae89bc6a9093d074cb8ca2e927ba45d606abbd888eedc40fb0"
     ],
     [
       "R",
-      "512987cc23f0c246cfd0387cee18870cb6f423f784d3be15ab4321e3e79fbd68"
+      "786e1cf31226eaacdbf99fc4428f80e35d7f55e11cb5db355a502cfd2710774c"
+    ],
+    [
+      "R",
+      "35b328f3c8c30bbbcc55f05c79ab6b95ba65154c44baea8c0f8015c5b06c9ee6"
     ]
   ],
   "record": {
-    "E_share": 0.175136,
-    "E_top": 183181.802,
-    "H_top": 0.17663,
-    "config_sha256": "322aad4362bc90f0ff2c6db5edc47751de5c14087943fe35946b9fcaba3add6a",
-    "consensus": 0.67284,
+    "E_share": 0.158981,
+    "E_top": 166285.106,
+    "H_top": 0.1875,
+    "config_sha256": "3f5918a4d06751cbedc4d84a0532aca866b78c9cef0ba2f8ab6944ab20877e17",
     "priority_class": "High",
-    "rank": 9,
-    "score_PROM": 0.441581,
-    "score_SAW": 0.742429,
-    "score_TOPSIS": 0.672012,
+    "priority_score": 0.722222,
+    "rank": 8,
+    "score_PROM": 0.463856,
+    "score_SAW": 0.74074,
+    "score_TOPSIS": 0.692186,
     "unit": 14,
     "unit_name": "Kota Bogor"
   },
-  "root": "42efa3e0f61a0bd81e9df310dc0443760c2ba190059dd3bb270cacd485839554",
+  "root": "87d75c38cb7eda473c7a0fe9a388e76942934eb83ed5c616e5ac9d6894dac9b8",
   "root_key": "units",
   "unit": 14
 }
