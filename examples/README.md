@@ -12,7 +12,7 @@ trace-ls simulate --run demo/outputs --config demo/demo_config.yaml --reps 20
 
 ## 2. Verify a published West Java record (no data needed)
 ```bash
-H=018e86f1412046851bfd6bb086c371ea71f2c88853f7a6f0bc1f4f18b11461fa
+H=9331c810002df212410045835659b4f339012bc9df26f6ac01d8f68f4d8cf034
 trace-ls verify-proof results/westjava_reference/proofs/unit_8.json \
     --ledger results/westjava_reference/ledger.jsonl --expected-head $H          # Kab. Garut
 trace-ls verify-proof results/westjava_reference/proofs/cell_c0064940.json \
@@ -28,4 +28,4 @@ trace-ls export-prov --ledger results/westjava_reference/ledger.jsonl --out prov
 ```
 
 ## 4. Reproduce the West Java run
-See the main `README.md` ("Reproducing the West Java results"); the archived inputs and outputs are on Zenodo.
+See the main `README.md` ("Reproducing the West Java results"); the archived inputs and outputs are on Zenodo (https://doi.org/10.5281/zenodo.24590819).
