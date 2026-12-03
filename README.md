@@ -15,10 +15,23 @@ cell-level susceptibility maps and regency/city mitigation priorities, makes eve
   committed in a Merkle tree; one record is verified with ⌈log2 n⌉ hashes, on the command
   line or in any browser (`verifier/verify.html`, no installation).
 * **Bias-aware validation** – positional-accuracy radii are propagated by Monte Carlo
-  relocation; maps are also scored with a *target-group AUC* (background weighted by
-  population, i.e. reporting effort); logistic regression with a reporting-bias covariate
-  (`LR-B`) and MCDA weights derived from it (`PROM-lrb`); two-stage (spatial-block bootstrap
-  × relocation) intervals for every model and paired difference.
+  relocation, scored fold-consistently (a relocated event is never scored by a model fitted to
+  it); maps are also scored with a *target-group AUC* (background weighted by population, i.e.
+  reporting effort) and the continuous Boyce index; logistic regression with a reporting-bias
+  covariate (`LR-B`), MCDA weights derived from it (`PROM-lrb`) and cross-validated hazard
+  ensembles; two-stage (spatial-block bootstrap × relocation) intervals for every model and
+  paired difference.
+* **Reporting share tested against independent records** – the share of the catalogue's
+  population gradient that is reporting effort rather than occurrence is estimated from
+  independent unit records (administrative village counts in West Java), calibrated for
+  positional error, and the validation is swept over it (`effort` step).
+* **Known truths the models do not share** – seven data-generating processes (nonlinear hazard,
+  effort not driven by population, anthropogenic hazard, latent field, exposure-dependent
+  records, ...) test the validation protocols (`misspecified` step); the validation is also
+  repeated for other cross-validation designs (`cv_design` step).
+* **Training under positional uncertainty** – logistic regression at reported cells, on
+  spatially averaged criteria, by Monte Carlo multiple relocation and by location-error EM
+  (with and without bias control), compared on the same folds and in a known-truth test.
 * **Known-truth experiment** – synthetic catalogues drawn on the real grid from a hazard and
   a reporting effort calibrated on the catalogue itself show whether a validation protocol
   recovers the true ranking of maps (`trace-ls simulate`).
@@ -33,7 +46,7 @@ The reference application is West Java, Indonesia (500 m grid, NASA GLC + UGLC i
 ## Installation
 
 ```bash
-git clone [https://github.com/bayu-yasa/trace-ls]
+git clone https://github.com/bayu-yasa/trace-ls.git
 cd trace-ls
 python -m venv .venv && source .venv/bin/activate      # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
@@ -52,7 +65,7 @@ trace-ls demo --dir demo                 # generates SYNTHETIC data and runs eve
 trace-ls verify --ledger demo/outputs/ledger.jsonl --base demo
 trace-ls verify-proof demo/outputs/proofs/unit_101.json --ledger demo/outputs/ledger.jsonl
 trace-ls tamper-test --run demo/outputs --base demo
-python -m unittest discover -s tests     # 37 tests (also run by CI on Linux, Windows, macOS)
+python -m unittest discover -s tests     # 46 tests (also run by CI on Linux, Windows, macOS)
 ```
 The synthetic data contain **no real observations**; they exist only for testing.
 
@@ -83,9 +96,10 @@ The synthetic data contain **no real observations**; they exist only for testing
    `trace-ls timestamp-verify`. On-chain anchoring (`scripts/anchor_web3.py`) is an alternative.
 
 `results/benchmark_reference/` contains the benchmark results reported in the paper
-(2-vCPU Intel Xeon 2.10 GHz, Python 3.11, NumPy 2.4), and `results/westjava_reference/`
-the ledger, verification report, RFC 3161 time-stamp token, PROV export, tamper experiment, summary
-tables and figures of the West Java run reported in the paper (ledger head `018e86f1…461fa`). Re-running steps 1–4 with the
+(2-vCPU Intel Xeon 2.10 GHz, Python 3.11, NumPy 2.4; benchmarks unchanged since 1.0.1), and `results/westjava_reference/`
+the ledger, verification report, RFC 3161 time-stamp, PROV export, tamper experiment, summary
+tables and figures of the West Java run reported in the paper (ledger head `9331c810…cf034`, release 1.2.0; earlier
+releases: 1.1.0 `a34fae3d…40836`, 1.0.1 `018e86f1…461fa`). Re-running steps 1–4 with the
 archived input files reproduces these digests.
 
 See `docs/USER_GUIDE.md` (inputs, outputs, options) and `docs/TUTORIAL.md` (worked examples).

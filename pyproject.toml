@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "trace-ls"
-version = "1.0.1"
+version = "1.2.0"
 description = "Traceable, uncertainty-aware multi-criteria landslide susceptibility and mitigation prioritisation with a hash-chained provenance ledger"
 readme = "README.md"
 license = {text = "MIT"}

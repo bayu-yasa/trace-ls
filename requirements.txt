@@ -1,9 +1,9 @@
-# Versions used for development and for the reference results (Python 3.11)
-numpy==2.4.4
-pandas==3.0.2
-scipy==1.17.1
-scikit-learn==1.8.0
-matplotlib==3.10.9
+# Versions used for the reference results of release 1.1.0 (Python 3.13)
+numpy==2.5.3
+pandas==3.0.5
+scipy==1.18.1
+scikit-learn==1.9.1
+matplotlib==3.11.2
 pyyaml==6.0.3
 # optional
 openpyxl>=3.1      # scripts/prepare_inputs.py (reading the .xlsx workbook)

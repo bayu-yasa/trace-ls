@@ -2,7 +2,7 @@
 #   docker build -t trace-ls .
 #   docker run --rm -v "$PWD":/work -w /work trace-ls demo --dir demo
 #   docker run --rm -v "$PWD":/work -w /work trace-ls run --config config/westjava.yaml
-FROM python:3.11-slim
+FROM python:3.13-slim
 RUN apt-get update && apt-get install -y --no-install-recommends openssl nodejs \
     && rm -rf /var/lib/apt/lists/*
 WORKDIR /opt/trace-ls
