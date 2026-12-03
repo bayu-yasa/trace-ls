@@ -29,6 +29,9 @@
   scoring of relocated positions (kept as `*_unconstrained`), fold-consistent relocation changes no
   P2 AUC by more than 0.003. New reference summaries in `results/westjava_reference/effort`,
   `misspecified` and `cv_design`.
+* Continuous integration: the canonical-JSON test reads the output of the JavaScript verifier as UTF-8
+  (fixes the Windows runs), and the reference-ledger job uses Python 3.13, the stack of the reference
+  results (`requirements.txt`).
 * 46 tests.
 
 ## 1.1.0 (2026-11-19)
