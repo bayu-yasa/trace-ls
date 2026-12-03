@@ -1,0 +1,7 @@
+scheme,n_repeats,spearman_TG_vs_base,spearman_conv_vs_base,spearman_TG_vs_conv,best_TG,best_conv
+main (block 25 km),1,1,1,-0.3,PROM-lrb,LR-S
+block 25 km,5,0.9883116883,0.9844155844,-0.1753246753,PROM-lrb,LR-S
+block 10 km,5,0.9922077922,0.9922077922,-0.2116883117,LR-TG,LR-S
+block 50 km,5,0.9935064935,0.9909090909,-0.2454545455,PROM-lrb,LR-S
+"block 25 km, 10 km buffer",5,0.9753246753,0.961038961,-0.2311688312,PROM-lrb,LR-S
+random cells,5,0.9831168831,0.9857142857,-0.1831168831,LR-TG,LR-S
