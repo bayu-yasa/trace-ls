@@ -10,7 +10,18 @@ from .weights import dirichlet_draws
 
 
 def weight_monte_carlo(ctx, w_center, event_rows, cfg, rng, unit_codes=None, pop=None,
-                       lr_pct=None, cell_area_km2=None, unit_names=None):
+                       lr_pct=None, cell_area_km2=None, unit_names=None, cell_fold=None,
+                       mc_rows=None, tg_weights=None, hz_families=None):
+    """Dirichlet Monte Carlo on the expert weights.
+
+    For every draw and MCDM family the map is evaluated as in the validation step:
+    within-fold percentiles, events at reported cells (P1) and relocated within their
+    accuracy disks (P2), against a uniform and a reporting-effort (target-group)
+    background, so that weight uncertainty is judged by the same protocol as the
+    configurations.  ``hz_families`` are the weight-dependent members of the hazard
+    ensemble; ``lr_pct`` its fixed (e.g. bias-controlled LR) members.
+    """
+    from .validation import FoldRanker
     scfg = cfg["sensitivity"]
     topk = float(cfg["validation"].get("top_area_fraction", 0.2))
     fams = scfg.get("families", ["SAW", "TOPSIS", "PROM"])
@@ -26,27 +37,40 @@ def weight_monte_carlo(ctx, w_center, event_rows, cfg, rng, unit_codes=None, pop
         sq = {f: np.zeros(n) for f in fams}
         top = {f: np.zeros(n) for f in fams}
         do_units = unit_codes is not None and kappa == unit_kappa
+        evf = None if cell_fold is None else cell_fold[event_rows]
+        k = None if cell_fold is None else int(cell_fold.max()) + 1
         for d in range(n_draws):
-            pcts = []
+            pcts = {}
             for f in fams:
-                pc = percentile_rank(ctx.mcdm_score(f, W[d]))
+                sc = ctx.mcdm_score(f, W[d])
+                pc = percentile_rank(sc)
                 sums[f] += pc
                 sq[f] += pc * pc
                 top[f] += pc >= 1.0 - topk
-                auc_rows.append({"kappa": kappa, "draw": d, "family": f,
-                                 "auc_P1_provincewide": float(pc[event_rows].mean()),
-                                 "capture_P1": float((pc[event_rows] >= 1.0 - topk).mean())})
-                pcts.append(pc)
+                row = {"kappa": kappa, "draw": d, "family": f,
+                       "auc_P1_provincewide": float(pc[event_rows].mean()),
+                       "capture_P1": float((pc[event_rows] >= 1.0 - topk).mean())}
+                if cell_fold is not None:
+                    frk = FoldRanker([sc] * k, cell_fold)
+                    row["auc_P1"] = float(np.nanmean(frk.pct(evf, *frk.index(evf, event_rows[None, :]))))
+                    if mc_rows is not None:
+                        lo, hi = frk.index(evf, mc_rows)
+                        row["auc_P2"] = float(np.nanmean(frk.pct(evf, lo, hi)))
+                        if tg_weights is not None:
+                            row["auc_TG_P2"] = float(np.nanmean(frk.pct(evf, lo, hi, weights=tg_weights)))
+                auc_rows.append(row)
+                pcts[f] = pc
             if do_units:
                 # fixed (weight-independent) members of the hazard ensemble, e.g. LR-B
                 fixed = [] if lr_pct is None else (list(lr_pct) if isinstance(lr_pct, (list, tuple)) else [lr_pct])
-                comp = pcts + fixed
+                comp = [pcts[f] for f in (hz_families or fams)] + fixed
                 hz = percentile_rank(np.mean(comp, axis=0))
                 ind = aggregate_units(unit_codes, hz, pop, cell_area_km2, topk,
                                       keep_units=set(unit_names or {}) or None)
                 if unit_names is not None:
                     ind["unit_name"] = ind["unit"].map(unit_names)
-                rk = rank_units(ind, cfg["priority"]["criteria"], cfg["priority"].get("promethee"))
+                rk = rank_units(ind, cfg["priority"]["criteria"], cfg["priority"].get("promethee"),
+                                method=cfg["priority"].get("method", "PROM"))
                 for _, r in rk.iterrows():
                     unit_rank_rows.append({"draw": d, "unit": r["unit"], "rank": int(r["rank"])})
         for f in fams:

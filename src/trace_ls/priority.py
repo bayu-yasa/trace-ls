@@ -39,8 +39,14 @@ def aggregate_units(adm_codes, hazard_pct, pop, cell_area_km2: float, top_frac: 
     return out.reset_index()
 
 
-def rank_units(ind: pd.DataFrame, crit_cfg: list, prom_cfg: dict | None = None) -> pd.DataFrame:
-    """SAW, TOPSIS and PROMETHEE II on unit indicators plus a consensus rank."""
+def rank_units(ind: pd.DataFrame, crit_cfg: list, prom_cfg: dict | None = None,
+               method: str = "PROM") -> pd.DataFrame:
+    """Unit priority by one MCDM method (default PROMETHEE II) on the unit indicators.
+
+    SAW and TOPSIS scores are kept as a robustness check of the aggregation method;
+    ``consensus`` (mean percentile of the three) is reported but not used for ranking.
+    ``priority_score`` is the percentile of the ranking method's score.
+    """
     prom_cfg = prom_cfg or {"q_frac": 0.0, "p_frac": 0.5}
     cols, dirs, w = [], [], []
     for c in crit_cfg:
@@ -62,10 +68,12 @@ def rank_units(ind: pd.DataFrame, crit_cfg: list, prom_cfg: dict | None = None) 
         out[f"rank_{m}"] = out[f"score_{m}"].rank(ascending=False, method="min").astype(int)
     out["consensus"] = np.mean([percentile_rank(out[f"score_{m}"]) for m in ("SAW", "TOPSIS", "PROM")],
                                axis=0)
-    out["rank"] = out["consensus"].rank(ascending=False, method="min").astype(int)
-    t1, t2 = np.quantile(out["consensus"], [1 / 3, 2 / 3])
-    out["priority_class"] = np.where(out["consensus"] > t2, "High",
-                                     np.where(out["consensus"] > t1, "Medium", "Low"))
+    method = method if method in ("SAW", "TOPSIS", "PROM") else "PROM"
+    out["priority_score"] = percentile_rank(out[f"score_{method}"])
+    out["rank"] = out[f"score_{method}"].rank(ascending=False, method="min").astype(int)
+    t1, t2 = np.quantile(out["priority_score"], [1 / 3, 2 / 3])
+    out["priority_class"] = np.where(out["priority_score"] > t2, "High",
+                                     np.where(out["priority_score"] > t1, "Medium", "Low"))
     return out.sort_values("rank").reset_index(drop=True)
 
 
@@ -162,16 +170,17 @@ def external_check(ranked: pd.DataFrame, rng: np.random.Generator, n_boot: int =
     if len(d) < 5:
         return {"n_units": int(len(d)), "note": "too few matched units"}
     d["density"] = d["recorded_events"] / d["area_km2"] * 1000.0
-    res = {"n_units": int(len(d))}
+    score = "priority_score" if "priority_score" in d else "consensus"
+    res = {"n_units": int(len(d)), "priority_column": score}
     for target in ("recorded_events", "density"):
-        rho = spearmanr(d["consensus"], d[target]).statistic
+        rho = spearmanr(d[score], d[target]).statistic
         boots = []
         n = len(d)
         for _ in range(n_boot):
             i = rng.integers(0, n, n)
             if np.unique(i).size < 4:
                 continue
-            boots.append(spearmanr(d["consensus"].to_numpy()[i], d[target].to_numpy()[i]).statistic)
+            boots.append(spearmanr(d[score].to_numpy()[i], d[target].to_numpy()[i]).statistic)
         boots = np.asarray(boots, float)
         res[f"spearman_{target}"] = float(rho)
         res[f"spearman_{target}_ci"] = [float(np.nanpercentile(boots, 2.5)),
@@ -180,9 +189,29 @@ def external_check(ranked: pd.DataFrame, rng: np.random.Generator, n_boot: int =
                            np.column_stack([d["H_top"], np.log1p(d["E_top"])]))
     res["ols_log_density"] = {"terms": ["intercept", "H_top", "log1p_E_top"],
                               "beta": beta.tolist(), "se_hc3": se.tolist(), "r2": r2}
-    # simple baselines: does the consensus add anything over single indicators?
+    # hazard beyond exposure: partial correlation of the hazard indicators with the
+    # log density of recorded events, controlling for log population density
+    def _resid(a, b):
+        A = np.column_stack([np.ones(len(b)), b])
+        return a - A @ np.linalg.lstsq(A, a, rcond=None)[0]
+    ly = np.log(d["density"].to_numpy(float))
+    lpd = np.log(d["pop_total"].to_numpy(float) / d["area_km2"].to_numpy(float))
+    part = {}
+    for col in ("H_top", "H_mean"):
+        if col in d:
+            x = d[col].to_numpy(float)
+            r = float(np.corrcoef(_resid(x, lpd), _resid(ly, lpd))[0, 1])
+            boots = []
+            for _ in range(n_boot):
+                i = rng.integers(0, len(d), len(d))
+                if np.unique(i).size < 5:
+                    continue
+                boots.append(np.corrcoef(_resid(x[i], lpd[i]), _resid(ly[i], lpd[i]))[0, 1])
+            part[col] = {"r": r, "ci": [float(np.nanpercentile(boots, 2.5)), float(np.nanpercentile(boots, 97.5))]}
+    res["hazard_partial_log_density_given_log_pop_density"] = part
+    # simple baselines: does the priority add anything over single indicators?
     base = {}
-    for col in ("consensus", "H_top", "H_mean", "E_top", "pop_total", "area_km2", "mean_slope"):
+    for col in (score, "consensus", "H_top", "H_mean", "E_top", "pop_total", "area_km2", "mean_slope"):
         if col in d:
             base[col] = {t: float(spearmanr(d[col], d[t]).statistic) for t in ("recorded_events", "density")}
     res["baselines_spearman"] = base
@@ -194,8 +223,8 @@ def external_check(ranked: pd.DataFrame, rng: np.random.Generator, n_boot: int =
         off = np.log(d["exposure_units"].to_numpy(float))
         res["poisson_counts"] = {
             "offset": "log(number of villages)",
-            "consensus_only": dict(terms=["intercept", "z_consensus"],
-                                   **poisson_glm(d["recorded_events"].to_numpy(float), z(d["consensus"])[:, None], off)),
+            "priority_only": dict(terms=["intercept", f"z_{score}"],
+                                  **poisson_glm(d["recorded_events"].to_numpy(float), z(d[score])[:, None], off)),
             "hazard_exposure": dict(terms=["intercept", "z_H_top", "z_log1p_E_top"],
                                     **poisson_glm(d["recorded_events"].to_numpy(float),
                                                   np.column_stack([z(d["H_top"]), z(np.log1p(d["E_top"]))]), off)),

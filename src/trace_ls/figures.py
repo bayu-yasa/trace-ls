@@ -18,7 +18,7 @@ BLUE = ["#cde2fb", "#9ec5f4", "#6da7ec", "#3987e5", "#256abf", "#184f95", "#0d36
 SEQ = LinearSegmentedColormap.from_list("seq_blue", BLUE)
 INK, INK2, GRID = "#0b0b0b", "#52514e", "#e4e3df"
 FAMILY_COLOR = {"SAW": CAT[0], "TOPSIS": CAT[1], "PROM": CAT[2], "LR": CAT[6], "LRS": CAT[4],
-                "B0": INK2}
+                "B0": INK2, "ENS": CAT[3]}
 
 plt.rcParams.update({
     "font.size": 8, "axes.titlesize": 8.5, "axes.labelsize": 8, "xtick.labelsize": 7,
@@ -36,6 +36,8 @@ def _family(model: str) -> str:
         return "LRS"
     if model == "LR":
         return "LR"
+    if model.startswith("ENS"):
+        return "ENS"
     return model.split("-")[0]
 
 
@@ -120,7 +122,7 @@ def fig_maps(out: Path, cfg: dict) -> list:
     cm = pd.read_csv(out / "criteria_matrix.csv", usecols=["cell_id", "x_m", "y_m"])
     mp = pd.read_csv(out / "susceptibility_maps.csv")
     cell = cfg["grid"]["cell_size_m"]
-    pref = ["PROM-exp", "PROM-lrb", "LR", "LR-B"]
+    pref = ["PROM-exp", "LR-B", "LR", "ENS-2"]
     show = [m for m in pref if m in mp.columns]
     show += [m for m in ["SAW-exp", "TOPSIS-exp"] if m in mp.columns][:4 - len(show)]
     fig = plt.figure(figsize=(7.2, 5.0))
@@ -237,10 +239,11 @@ def fig_sensitivity_priority(out: Path, cfg: dict) -> list:
     if "recorded_events" in pr.columns and pr["recorded_events"].notna().sum() >= 3:
         dd = pr.dropna(subset=["recorded_events"])
         dens = dd["recorded_events"] / dd["area_km2"] * 1000
-        e.scatter(dd["consensus"], dens, s=18, color=CAT[0], edgecolor="white", linewidth=0.5)
+        sc_col = "priority_score" if "priority_score" in dd else "consensus"
+        e.scatter(dd[sc_col], dens, s=18, color=CAT[0], edgecolor="white", linewidth=0.5)
         if (dens > 0).all() and dens.max() / max(dens.min(), 1e-9) > 20:
             e.set_yscale("log")
-        e.set_xlabel("Priority consensus score")
+        e.set_xlabel("Priority score (PROMETHEE II, percentile)")
         e.set_ylabel("Recorded events per 1000 km$^2$")
         ext = json.loads((out / "priority_external_check.json").read_text(encoding="utf-8"))["external_check"]
         if "spearman_density" in ext:
@@ -307,10 +310,159 @@ def fig_simulation(out: Path, cfg: dict) -> list:
     return _save(fig, out, "fig8_known_truth_experiment")
 
 
+def fig_effort(out: Path, cfg: dict) -> list:
+    """Attribution of the population gradient, effort sweep and independent-record agreement."""
+    ed = out / "effort"
+    if not (ed / "attribution_share.json").exists():
+        return []
+    A = json.loads((ed / "attribution_share.json").read_text(encoding="utf-8"))
+    pc = pd.read_csv(ed / "attribution_predicted_counts.csv")
+    cal = pd.DataFrame(A["calibration_curve"])
+    sw = pd.read_csv(ed / "share_sweep_pairs.csv")
+    ag = pd.read_csv(ed / "external_agreement.csv")
+    fig, axs = plt.subplots(2, 2, figsize=(7.2, 6.0))
+    a, b, c, d = axs.ravel()
+    lim = [pc[["log_D", "s0", "s_hat", "s1"]].min().min() - 0.3, pc[["log_D", "s0", "s_hat", "s1"]].max().max() + 0.3]
+    for col, lab, colr, mk in (("s0", "s = 0", CAT[1], "s"), ("s1", "s = 1", CAT[6], "^"),
+                               ("s_hat", f"s = {A['s_hat_raw']:.2f}", CAT[2], "o")):
+        a.plot(pc[col], pc["log_D"], mk, color=colr, ms=4, mec="white", mew=0.4, alpha=0.9,
+               label=f"{lab} (R$^2$ = {A['r2_log_' + col]:.2f})")
+    a.plot(lim, lim, color=INK2, lw=0.6, ls=":")
+    a.set_xlim(lim)
+    a.set_ylim(lim)
+    a.set_xlabel("Predicted log records (catalogue model, share s)")
+    a.set_ylabel("Observed log village records")
+    a.set_title("(a) Independent records per regency", loc="left")
+    a.legend(frameon=False, fontsize=6.3, loc="upper left")
+    a.grid(color=GRID, lw=0.5)
+    b.errorbar(cal["s_true"], cal["s_hat_mean"], yerr=[cal["s_hat_mean"] - cal["s_hat_lo"],
+                                                       cal["s_hat_hi"] - cal["s_hat_mean"]],
+               fmt="o-", color=CAT[0], ms=4, lw=1.2, capsize=0, label="Simulated (mean, 95% range)")
+    b.plot([0, 1], [0, 1], color=INK2, lw=0.6, ls=":")
+    b.axhline(A["s_hat_raw"], color=CAT[1], lw=0.9, ls="--")
+    b.axvline(A["s_calibrated"], color=CAT[1], lw=0.9, ls="--")
+    lo, hi = A.get("ci_bootstrap_calibrated") or A["ci_profile_calibrated"]
+    b.axvspan(lo, hi, color=CAT[1], alpha=0.12, lw=0)
+    b.text(A["s_calibrated"], b.get_ylim()[1] - 0.05, f" calibrated s = {A['s_calibrated']:.2f}",
+           color=CAT[1], fontsize=6.3, va="top")
+    if A.get("em_corrected"):
+        em = A["em_corrected"]
+        y0 = b.get_ylim()[0] + 0.12 * (b.get_ylim()[1] - b.get_ylim()[0])
+        b.errorbar([em["s_hat"]], [y0], xerr=[[em["s_hat"] - em["ci_profile"][0]], [em["ci_profile"][1] - em["s_hat"]]],
+                   fmt="D", color=CAT[5], ms=4.5, lw=1.1, capsize=0,
+                   label=f"EM-corrected estimate {em['s_hat']:.2f} (profile 95% CI)")
+    b.set_xlabel("True reporting share s")
+    b.set_ylabel("Estimated share")
+    b.set_title("(b) Calibration of the estimator", loc="left")
+    b.legend(frameon=False, fontsize=6.3, loc="upper left")
+    b.grid(color=GRID, lw=0.5)
+    pairs = [("LR-B", "LR", CAT[6]), ("PROM-exp", "LR", CAT[2]), ("ENS-2", "LR", CAT[3]),
+             ("PROM-exp", "LR-B", CAT[4])]
+    for ma, mb, colr in pairs:
+        g = sw[(sw["model_a"] == ma) & (sw["model_b"] == mb)].sort_values("s")
+        if g.empty:
+            continue
+        c.fill_between(g["s"], g["delta_lo"], g["delta_hi"], color=colr, alpha=0.15, lw=0)
+        c.plot(g["s"], g["delta_mean"], "-", color=colr, lw=1.4, label=f"{ma} \u2212 {mb}")
+    c.axhline(0, color=INK2, lw=0.6)
+    c.axvspan(lo, hi, color=CAT[1], alpha=0.10, lw=0)
+    c.axvline(A["s_used"], color=CAT[1], lw=0.9, ls="--")
+    c.set_xlabel("Share s of the population gradient treated as reporting effort")
+    c.set_ylabel("Paired AUC difference (P2)")
+    c.set_title("(c) Effort-adjusted validation", loc="left")
+    c.legend(frameon=False, fontsize=6.3, loc="upper left")
+    c.grid(color=GRID, lw=0.5)
+    for _, r in ag.iterrows():
+        colr = FAMILY_COLOR.get(_family(r["model"]), INK2)
+        d.plot(r["auc_TG_P2_mean"], r["partial_r_log_density"], "o", color=colr, ms=5, mec="white", mew=0.5)
+        d.plot(r["auc_P2_mean"], r["partial_r_log_density"], "o", mfc="white", mec=colr, ms=4.2, mew=0.9)
+    ea = A["external_agreement"]["agreement_spearman_across_configurations"]["partial_r_log_density"]
+    d.set_xlabel("AUC: target-group (filled) or conventional (open)")
+    d.set_ylabel("Partial r with independent records")
+    d.set_title(f"(d) Agreement: \u03c1 = {ea['target_group']:.2f} (TG), {ea['conventional']:.2f} (conv.)",
+                loc="left")
+    d.grid(color=GRID, lw=0.5)
+    fig.tight_layout()
+    return _save(fig, out, "fig9_reporting_effort")
+
+
+def fig_misspecified(out: Path, cfg: dict) -> list:
+    md = out / "misspecified"
+    if not (md / "misspec_fidelity.csv").exists():
+        return []
+    f = pd.read_csv(md / "misspec_fidelity.csv")
+    prot = [("CONV", "Conventional", CAT[1]), ("TG1", "Target-group (exponent 1)", CAT[0]),
+            ("TGs", "Effort-adjusted (estimated share)", CAT[2])]
+    fig, (a, b) = plt.subplots(1, 2, figsize=(7.2, 3.2), gridspec_kw={"width_ratios": [1.4, 1]})
+    xx = np.arange(len(f))
+    w = 0.26
+    for k, (p, lab, colr) in enumerate(prot):
+        a.bar(xx + (k - 1) * w, f[f"rho_{p}"], width=w, color=colr, label=lab)
+    a.axhline(0, color=INK2, lw=0.6)
+    a.set_xticks(xx)
+    a.set_xticklabels(f["dgp"])
+    a.set_ylim(-1, 1)
+    a.set_ylabel("Spearman \u03c1 with true AUC")
+    a.set_title("(a) Ranking fidelity by data-generating process", loc="left")
+    a.grid(axis="y", color=GRID, lw=0.5)
+    a.set_axisbelow(True)
+    a.legend(frameon=False, ncol=3, fontsize=6.3, loc="upper center", bbox_to_anchor=(0.5, -0.1))
+    ok = f["s_true"].notna()
+    g = f[ok].copy()
+    jit = {}
+    for st, grp in g.groupby("s_true"):
+        for k, d in enumerate(grp["dgp"]):
+            jit[d] = (k - (len(grp) - 1) / 2) * 0.06
+    g["x"] = g["s_true"] + g["dgp"].map(jit)
+    for _, r in g.iterrows():
+        colr = CAT[1] if r["dgp"] == "G6" else CAT[0]
+        b.errorbar([r["x"]], [r["s_hat_mean"]], yerr=[[r["s_hat_mean"] - r["s_hat_lo"]], [r["s_hat_hi"] - r["s_hat_mean"]]],
+                   fmt="o", color=colr, ms=4, lw=1.1, capsize=0)
+        b.annotate(r["dgp"], (r["x"], r["s_hat_mean"]), textcoords="offset points", xytext=(4, -9), fontsize=6.3,
+                   ha="left", color=colr)
+    b.plot([0, 1], [0, 1], color=INK2, lw=0.6, ls=":")
+    b.set_xlabel("True reporting share")
+    b.set_ylabel("Calibrated estimate (mean, 95% range)")
+    b.set_title("(b) Share recovered from village records", loc="left")
+    b.grid(color=GRID, lw=0.5)
+    fig.tight_layout()
+    return _save(fig, out, "fig10_misspecified_truth")
+
+
+def fig_cv_design(out: Path, cfg: dict) -> list:
+    dd = out / "cv_design"
+    if not (dd / "cv_design_summary.csv").exists():
+        return []
+    S = pd.read_csv(dd / "cv_design_summary.csv")
+    schemes = list(dict.fromkeys(S["scheme"]))
+    base = S[S["scheme"] == schemes[0]].sort_values("auc_TG_P2_mean")
+    order = list(base["model"])
+    fig, (a, b) = plt.subplots(1, 2, figsize=(7.2, 4.2), sharey=True)
+    mk = ["o", "s", "^", "v", "D", "P"]
+    for k, sc in enumerate(schemes):
+        g = S[S["scheme"] == sc].set_index("model").reindex(order)
+        yy = np.arange(len(order)) + (k - len(schemes) / 2) * 0.1
+        a.plot(g["auc_TG_P2_mean"], yy, mk[k % len(mk)], ms=3.5, color=CAT[k % len(CAT)], label=sc)
+        b.plot(g["auc_P2_mean"], yy, mk[k % len(mk)], ms=3.5, color=CAT[k % len(CAT)])
+    a.set_yticks(range(len(order)))
+    a.set_yticklabels(order, fontsize=6.5)
+    a.set_xlabel("Target-group AUC (P2)")
+    b.set_xlabel("Conventional AUC (P2)")
+    a.set_title("(a) Target-group AUC", loc="left")
+    b.set_title("(b) Conventional AUC", loc="left")
+    for ax in (a, b):
+        ax.grid(axis="x", color=GRID, lw=0.5)
+        ax.axvline(0.5, color=INK2, lw=0.6, ls=":")
+    a.legend(frameon=False, fontsize=6, loc="lower right")
+    fig.tight_layout()
+    return _save(fig, out, "figS_cv_design")
+
+
 def make_all(out: str | Path, cfg: dict) -> list:
     out = Path(out)
     files = []
-    for f in (fig_inventory, fig_maps, fig_validation, fig_sensitivity_priority, fig_simulation):
+    for f in (fig_inventory, fig_maps, fig_validation, fig_sensitivity_priority, fig_simulation,
+              fig_effort, fig_misspecified, fig_cv_design):
         files += f(out, cfg)
     return files
 

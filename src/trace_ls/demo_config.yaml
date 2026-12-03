@@ -110,11 +110,49 @@ validation:
   mc_realizations: 100
   support_radius_km: 5      # focal-mean radius for the support-matched LR-S model
   accuracy_bins_km: [0, 1, 5, 10, 1.0e+9]
+  ensembles:
+    ENS-2: [PROM-exp, LR-B]
+    ENS-4: [SAW-exp, TOPSIS-exp, PROM-exp, LR-B]
 
 simulation:
   enabled: true
   n_rep: 3
   n_real: 5
+  calibration_bg_ratio: 50
+
+effort:
+  enabled: true
+  n_boot: 5
+  n_boot_severity: 5
+  n_boot_sweep: 20
+  n_boot_agreement: 20
+  calibration_shares: [0.0, 0.5, 1.0]
+  calibration_reps: 3
+  em_check: true
+
+misspecified:
+  enabled: true
+  n_rep: 2
+  n_real: 3
+  calibration_bg_ratio: 10
+
+cv_design:
+  enabled: true
+  n_boot: 20
+  schemes:
+    - {name: "main", type: main}
+    - {name: "block 50 km", type: block, block_km: 50, repeats: 1}
+    - {name: "random cells", type: random, repeats: 1}
+
+positional:
+  enabled: true
+  mc_relocations: 5
+  em_max_iter: 50
+  em_tol: 1.0e-5
+  simulation:
+    enabled: true
+    n_rep: 2
+    mc_relocations: 3
 
 sensitivity:
   families: [SAW, TOPSIS, PROM]
@@ -123,7 +161,8 @@ sensitivity:
   n_draws: 100
 
 priority:
-  hazard_models: [SAW-exp, TOPSIS-exp, PROM-exp, LR-B]   # ensemble mean percentile
+  hazard_ensemble: ENS-2    # operational map: cross-validated ensemble (validation.ensembles)
+  method: PROM
   criteria:
     - {id: H_top, direction: benefit, weight: 0.4}
     - {id: E_top, direction: benefit, weight: 0.4, transform: log1p}

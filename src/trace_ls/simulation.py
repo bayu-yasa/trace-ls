@@ -49,7 +49,7 @@ def _fit(D, pos, bg, C=1e4):
 
 def calibrate(Z, lp, rows, rng, bg_ratio=20):
     """Hazard coefficients (per SD of each criterion) and reporting exponent from a catalogue."""
-    bg = rng.choice(Z.shape[0], size=bg_ratio * len(rows), replace=False)
+    bg = rng.choice(Z.shape[0], size=min(bg_ratio * len(rows), Z.shape[0]), replace=False)
     b = _fit(np.column_stack([Z, lp]), rows, bg)
     return b[:-1], float(b[-1])
 
@@ -77,7 +77,8 @@ def _report(grid, x, y, radius_m, rng, max_tries=100):
 
 def run_experiment(run_dir: str | Path, out_dir: str | Path, n_events: int | None = None, n_rep: int = 200,
                    n_real: int = 50, bg_ratio: int = 10, seed: int = 20261002, cell_size: float = 500.0,
-                   gamma: float | None = None, criteria=None, directions=None, expert_w=None) -> dict:
+                   gamma: float | None = None, criteria=None, directions=None, expert_w=None,
+                   calib_bg_ratio: int = 20) -> dict:
     """Run the experiment on the files of a run.
 
     Candidate maps are fitted on one synthetic catalogue and evaluated on an
@@ -101,7 +102,7 @@ def run_experiment(run_dir: str | Path, out_dir: str | Path, n_events: int | Non
     pop = np.clip(cm["pop"].fillna(0).to_numpy(float), 0, None)
     lp = np.log1p(pop)
     rng = np.random.default_rng(seed)
-    beta, gamma_hat = calibrate(Z, lp, ev["row"].to_numpy(), rng)
+    beta, gamma_hat = calibrate(Z, lp, ev["row"].to_numpy(), rng, bg_ratio=calib_bg_ratio)
     gamma = gamma_hat if gamma is None else float(gamma)
     eta = Z @ beta
     lam = np.exp(eta - eta.max())
@@ -205,6 +206,7 @@ def run_experiment(run_dir: str | Path, out_dir: str | Path, n_events: int | Non
             "calibrated_beta_per_sd": dict(zip(CRIT, map(float, beta))), "gamma_hat": gamma_hat,
             "gamma_used": gamma, "expert_weights": dict(zip(CRIT, EXPERT_W)), "n_events": n_events,
             "n_rep": n_rep, "n_real": n_real, "bg_ratio": bg_ratio, "seed": seed,
+            "calibration_bg_ratio": calib_bg_ratio,
             "true_auc_fixed_maps": fixed_true,
             "radii_source": "accuracy_km of the run's harmonised events (resampled)"}
     (out / "sim_meta.json").write_text(json.dumps(meta, indent=2), encoding="utf-8", newline="\n")
