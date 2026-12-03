@@ -137,11 +137,78 @@ validation:
   extra_models: [LR-TG, LR-L, LR-B, PROM-lrb]
   target_group_evaluation: true   # AUC against a population-weighted background (reporting effort)
   target_group_gamma: 1.0         # background weight = (population + 1) ** gamma
+  # Hazard ensembles are cross-validated like single configurations.  ENS-2 is fixed a priori:
+  # one knowledge-driven member (expert-weighted PROMETHEE II) and one data-driven, bias-controlled
+  # member (LR-B); ENS-4 is the ensemble of release 1.1 (three expert-weighted MCDM maps + LR-B).
+  ensembles:
+    ENS-2: [PROM-exp, LR-B]
+    ENS-4: [SAW-exp, TOPSIS-exp, PROM-exp, LR-B]
+  pairs:                    # paired differences with two-stage intervals
+    - [PROM-exp, SAW-exp]
+    - [PROM-exp, TOPSIS-exp]
+    - [PROM-exp, B0-proposal]
+    - [PROM-lr, PROM-exp]
+    - [SAW-lr, SAW-exp]
+    - [SAW-lr, LR]
+    - [LR-S, LR]
+    - [PROM-exp, LR]
+    - [PROM-crit, PROM-exp]
+    - [LR-B, LR]
+    - [LR-L, LR]
+    - [PROM-lrb, PROM-exp]
+    - [PROM-lrb, PROM-lr]
+    - [PROM-exp, LR-B]
+    - [ENS-2, LR]
+    - [ENS-2, LR-B]
+    - [ENS-2, PROM-exp]
+    - [ENS-2, ENS-4]
+    - [LR-TG, LR]
 
 simulation:                 # known-truth experiment on the real grid (trace_ls/simulation.py)
   enabled: true
   n_rep: 200                # synthetic catalogues per scenario
   n_real: 50                # relocation realisations per catalogue (P2)
+  calibration_bg_ratio: 100 # uniform background cells per event for calibrating beta and gamma
+
+positional:                 # training under positional uncertainty (trace_ls/positional.py)
+  enabled: true
+  mc_relocations: 50        # relocated catalogues per fit for LR-MC / LR-B-MC
+  em_max_iter: 200          # location-error EM (LR-EM / LR-B-EM)
+  em_tol: 1.0e-6            # convergence: largest change of a presence weight
+  simulation:               # known-truth test of the training strategies
+    enabled: true
+    n_rep: 100
+    mc_relocations: 20
+
+effort:                     # is population reporting effort? (trace_ls/effort.py)
+  enabled: true             # needs paths.unit_counts (independent records per unit)
+  n_boot: 200               # two-stage bootstrap of the attribution share
+  n_boot_severity: 200
+  n_boot_sweep: 500
+  n_boot_agreement: 1000
+  calibration_shares: [0.0, 0.25, 0.5, 0.75, 1.0]   # parametric bootstrap of the estimator
+  calibration_reps: 60
+  em_check: true            # attribution profile with location-error-EM coefficients
+
+misspecified:               # known truth under processes the models do not share (trace_ls/misspec.py)
+  enabled: true
+  n_rep: 200
+  n_real: 20
+  calibration_bg_ratio: 30
+  field_sd: 0.75            # latent Gaussian field (G5), log-intensity units
+  field_length_km: 10
+  media_hubs_lonlat: [[106.8272, -6.1754], [107.6191, -6.9175]]   # Jakarta, Bandung (G2)
+
+cv_design:                  # validation repeated for other cross-validation designs (trace_ls/spatialcv.py)
+  enabled: true
+  n_boot: 500
+  schemes:                  # the first scheme is the reference: the folds of the main validation
+    - {name: "main (block 25 km)", type: main}
+    - {name: "block 25 km", type: block, block_km: 25, repeats: 5}
+    - {name: "block 10 km", type: block, block_km: 10, repeats: 5}
+    - {name: "block 50 km", type: block, block_km: 50, repeats: 5}
+    - {name: "block 25 km, 10 km buffer", type: block, block_km: 25, buffer_km: 10, repeats: 5}
+    - {name: "random cells", type: random, repeats: 5}
 
 sensitivity:
   families: [SAW, TOPSIS, PROM]
@@ -150,9 +217,10 @@ sensitivity:
   n_draws: 500
 
 priority:
-  # ensemble mean percentile; the data-driven member is LR-B (reporting-bias controlled),
-  # because uniform-background LR reverses the land-cover effect under catalogue reporting bias
-  hazard_models: [SAW-exp, TOPSIS-exp, PROM-exp, LR-B]
+  # operational hazard map: the cross-validated ensemble ENS-2 (validation.ensembles);
+  # population enters the priority only as exposure (E_top, E_share), never through the hazard map
+  hazard_ensemble: ENS-2
+  method: PROM              # unit ranking by PROMETHEE II; SAW and TOPSIS are reported for agreement
   criteria:
     - {id: H_top, direction: benefit, weight: 0.4}
     - {id: E_top, direction: benefit, weight: 0.4, transform: log1p}
