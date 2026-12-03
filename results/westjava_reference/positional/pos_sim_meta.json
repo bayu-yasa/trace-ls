@@ -1,0 +1,23 @@
+{
+  "inputs": {
+    "criteria_matrix.csv": "c51dec6cd6168874a8acbd1532a15bbbec6a0839caf883f6b28abdd57530c170",
+    "events.csv": "103eefaa0695187d2f881c03f2897aa899957b53becbda9d675b7dbbb9ae86d6"
+  },
+  "beta_per_sd": {
+    "slope": 0.6392667408602097,
+    "rain_map": 0.7248825299050263,
+    "rain_r3max": -0.1743777804694707,
+    "landcover": -0.1916618636854248,
+    "material": 0.1949334756215528,
+    "dist_river": -0.015248462107903343
+  },
+  "gamma": 1.2429896975179782,
+  "n_rep": 100,
+  "n_mc": 20,
+  "bg_ratio": 10,
+  "seed": 20261003,
+  "support_radius_km": 5.0,
+  "em_max_iter": 200,
+  "em_tol": 1e-06,
+  "n_events": 162
+}

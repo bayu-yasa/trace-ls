@@ -1,0 +1,97 @@
+scenario,model,criterion,true,mean,lo,hi,bias,p_wrong_sign
+"catalogue radii, no reporting bias",LR,slope,0.6393,0.3162,0.0850,0.5345,-0.3231,0.0100
+"catalogue radii, no reporting bias",LR,rain_map,0.7249,0.8578,0.5083,1.2319,0.1329,0.0000
+"catalogue radii, no reporting bias",LR,rain_r3max,-0.1744,-0.2706,-0.6232,0.0288,-0.0962,0.0600
+"catalogue radii, no reporting bias",LR,landcover,-0.1917,-0.0932,-0.3739,0.2314,0.0985,0.3000
+"catalogue radii, no reporting bias",LR,material,0.1949,0.1412,0.0007,0.3434,-0.0537,0.0300
+"catalogue radii, no reporting bias",LR,dist_river,-0.0152,0.0233,-0.1297,0.2103,0.0385,0.6300
+"catalogue radii, no reporting bias",LR*,slope,0.6393,0.6206,0.3743,0.8492,-0.0187,0.0000
+"catalogue radii, no reporting bias",LR*,rain_map,0.7249,0.7495,0.3438,1.1199,0.0247,0.0000
+"catalogue radii, no reporting bias",LR*,rain_r3max,-0.1744,-0.2023,-0.5627,0.1187,-0.0279,0.1400
+"catalogue radii, no reporting bias",LR*,landcover,-0.1917,-0.2107,-0.6198,0.1381,-0.0190,0.1200
+"catalogue radii, no reporting bias",LR*,material,0.1949,0.2037,0.0323,0.4051,0.0087,0.0100
+"catalogue radii, no reporting bias",LR*,dist_river,-0.0152,-0.0121,-0.1842,0.1455,0.0031,0.4400
+"catalogue radii, no reporting bias",LR-B,slope,0.6393,0.2912,0.0601,0.5058,-0.3480,0.0100
+"catalogue radii, no reporting bias",LR-B,rain_map,0.7249,0.8758,0.5151,1.2658,0.1510,0.0000
+"catalogue radii, no reporting bias",LR-B,rain_r3max,-0.1744,-0.2781,-0.6250,0.0109,-0.1038,0.0500
+"catalogue radii, no reporting bias",LR-B,landcover,-0.1917,-0.0429,-0.3243,0.3733,0.1488,0.4000
+"catalogue radii, no reporting bias",LR-B,material,0.1949,0.1423,0.0022,0.3481,-0.0526,0.0200
+"catalogue radii, no reporting bias",LR-B,dist_river,-0.0152,0.0185,-0.1352,0.2085,0.0337,0.6000
+"catalogue radii, no reporting bias",LR-B*,slope,0.6393,0.6182,0.3623,0.8276,-0.0211,0.0000
+"catalogue radii, no reporting bias",LR-B*,rain_map,0.7249,0.7522,0.3421,1.1190,0.0273,0.0000
+"catalogue radii, no reporting bias",LR-B*,rain_r3max,-0.1744,-0.2033,-0.5567,0.1167,-0.0289,0.1200
+"catalogue radii, no reporting bias",LR-B*,landcover,-0.1917,-0.2060,-0.7353,0.2856,-0.0144,0.1500
+"catalogue radii, no reporting bias",LR-B*,material,0.1949,0.2046,0.0382,0.3983,0.0097,0.0100
+"catalogue radii, no reporting bias",LR-B*,dist_river,-0.0152,-0.0124,-0.1838,0.1558,0.0028,0.4300
+"catalogue radii, no reporting bias",LR-B-EM,slope,0.6393,0.6490,0.2734,1.0672,0.0098,0.0000
+"catalogue radii, no reporting bias",LR-B-EM,rain_map,0.7249,0.7587,0.3827,1.1748,0.0338,0.0000
+"catalogue radii, no reporting bias",LR-B-EM,rain_r3max,-0.1744,-0.2142,-0.5662,0.1417,-0.0398,0.1300
+"catalogue radii, no reporting bias",LR-B-EM,landcover,-0.1917,-0.2213,-0.9805,0.5827,-0.0296,0.2700
+"catalogue radii, no reporting bias",LR-B-EM,material,0.1949,0.2284,-0.0763,0.5414,0.0334,0.0900
+"catalogue radii, no reporting bias",LR-B-EM,dist_river,-0.0152,-0.0197,-0.3930,0.3923,-0.0045,0.4300
+"catalogue radii, no reporting bias",LR-B-MC,slope,0.6393,0.2794,0.1290,0.4248,-0.3599,0.0000
+"catalogue radii, no reporting bias",LR-B-MC,rain_map,0.7249,0.8595,0.5144,1.2093,0.1347,0.0000
+"catalogue radii, no reporting bias",LR-B-MC,rain_r3max,-0.1744,-0.2777,-0.5817,0.0077,-0.1033,0.0700
+"catalogue radii, no reporting bias",LR-B-MC,landcover,-0.1917,-0.0373,-0.2596,0.1964,0.1544,0.3500
+"catalogue radii, no reporting bias",LR-B-MC,material,0.1949,0.1422,0.0139,0.2804,-0.0527,0.0200
+"catalogue radii, no reporting bias",LR-B-MC,dist_river,-0.0152,-0.0008,-0.1026,0.0875,0.0145,0.4900
+"catalogue radii, no reporting bias",LR-EM,slope,0.6393,0.6513,0.2730,1.0737,0.0120,0.0000
+"catalogue radii, no reporting bias",LR-EM,rain_map,0.7249,0.7545,0.3656,1.1862,0.0296,0.0000
+"catalogue radii, no reporting bias",LR-EM,rain_r3max,-0.1744,-0.2139,-0.5679,0.1550,-0.0395,0.1200
+"catalogue radii, no reporting bias",LR-EM,landcover,-0.1917,-0.2199,-0.9104,0.4529,-0.0282,0.2700
+"catalogue radii, no reporting bias",LR-EM,material,0.1949,0.2259,-0.0716,0.5420,0.0310,0.0900
+"catalogue radii, no reporting bias",LR-EM,dist_river,-0.0152,-0.0195,-0.3863,0.3699,-0.0042,0.4500
+"catalogue radii, no reporting bias",LR-MC,slope,0.6393,0.2984,0.1675,0.4551,-0.3409,0.0000
+"catalogue radii, no reporting bias",LR-MC,rain_map,0.7249,0.8450,0.5047,1.2024,0.1201,0.0000
+"catalogue radii, no reporting bias",LR-MC,rain_r3max,-0.1744,-0.2719,-0.5799,0.0139,-0.0975,0.0500
+"catalogue radii, no reporting bias",LR-MC,landcover,-0.1917,-0.0753,-0.2932,0.1298,0.1164,0.2600
+"catalogue radii, no reporting bias",LR-MC,material,0.1949,0.1412,0.0137,0.2816,-0.0537,0.0200
+"catalogue radii, no reporting bias",LR-MC,dist_river,-0.0152,0.0029,-0.0953,0.0878,0.0181,0.5300
+"catalogue radii, reporting bias",LR,slope,0.6393,0.0735,-0.1700,0.3310,-0.5657,0.2800
+"catalogue radii, reporting bias",LR,rain_map,0.7249,0.9827,0.6692,1.2845,0.2578,0.0000
+"catalogue radii, reporting bias",LR,rain_r3max,-0.1744,-0.2469,-0.5570,0.0439,-0.0726,0.0600
+"catalogue radii, reporting bias",LR,landcover,-0.1917,0.5693,0.2875,0.8676,0.7610,1.0000
+"catalogue radii, reporting bias",LR,material,0.1949,0.0551,-0.1100,0.2188,-0.1399,0.2600
+"catalogue radii, reporting bias",LR,dist_river,-0.0152,-0.0139,-0.1823,0.1608,0.0014,0.4200
+"catalogue radii, reporting bias",LR*,slope,0.6393,0.2887,0.0265,0.5362,-0.3505,0.0200
+"catalogue radii, reporting bias",LR*,rain_map,0.7249,0.9113,0.5994,1.1816,0.1864,0.0000
+"catalogue radii, reporting bias",LR*,rain_r3max,-0.1744,-0.1523,-0.4524,0.1203,0.0220,0.1900
+"catalogue radii, reporting bias",LR*,landcover,-0.1917,0.7857,0.5105,0.9969,0.9773,1.0000
+"catalogue radii, reporting bias",LR*,material,0.1949,0.1433,-0.0377,0.3402,-0.0516,0.0900
+"catalogue radii, reporting bias",LR*,dist_river,-0.0152,-0.0916,-0.2925,0.1069,-0.0763,0.1900
+"catalogue radii, reporting bias",LR-B,slope,0.6393,0.3307,0.0999,0.5600,-0.3085,0.0000
+"catalogue radii, reporting bias",LR-B,rain_map,0.7249,0.7788,0.4147,1.1701,0.0539,0.0000
+"catalogue radii, reporting bias",LR-B,rain_r3max,-0.1744,-0.2245,-0.5792,0.1082,-0.0501,0.1300
+"catalogue radii, reporting bias",LR-B,landcover,-0.1917,-0.0844,-0.3540,0.2901,0.1073,0.2700
+"catalogue radii, reporting bias",LR-B,material,0.1949,0.0985,-0.0859,0.2667,-0.0964,0.1400
+"catalogue radii, reporting bias",LR-B,dist_river,-0.0152,0.0449,-0.1334,0.2279,0.0602,0.7000
+"catalogue radii, reporting bias",LR-B*,slope,0.6393,0.6231,0.3636,0.8812,-0.0161,0.0000
+"catalogue radii, reporting bias",LR-B*,rain_map,0.7249,0.6688,0.2984,1.0427,-0.0561,0.0000
+"catalogue radii, reporting bias",LR-B*,rain_r3max,-0.1744,-0.1245,-0.4570,0.2479,0.0499,0.2700
+"catalogue radii, reporting bias",LR-B*,landcover,-0.1917,-0.1826,-0.5549,0.1411,0.0090,0.1100
+"catalogue radii, reporting bias",LR-B*,material,0.1949,0.2095,-0.0040,0.4550,0.0146,0.0400
+"catalogue radii, reporting bias",LR-B*,dist_river,-0.0152,-0.0107,-0.2051,0.2032,0.0046,0.4500
+"catalogue radii, reporting bias",LR-B-EM,slope,0.6393,0.6207,0.1527,0.9622,-0.0185,0.0000
+"catalogue radii, reporting bias",LR-B-EM,rain_map,0.7249,0.6870,0.2733,1.1577,-0.0379,0.0100
+"catalogue radii, reporting bias",LR-B-EM,rain_r3max,-0.1744,-0.1298,-0.5401,0.2403,0.0446,0.2400
+"catalogue radii, reporting bias",LR-B-EM,landcover,-0.1917,-0.1463,-0.7730,0.5384,0.0453,0.3400
+"catalogue radii, reporting bias",LR-B-EM,material,0.1949,0.2240,-0.0652,0.5068,0.0290,0.0900
+"catalogue radii, reporting bias",LR-B-EM,dist_river,-0.0152,0.0137,-0.5762,0.5890,0.0289,0.5300
+"catalogue radii, reporting bias",LR-B-MC,slope,0.6393,0.3128,0.1368,0.4570,-0.3265,0.0000
+"catalogue radii, reporting bias",LR-B-MC,rain_map,0.7249,0.7789,0.4723,1.1114,0.0540,0.0000
+"catalogue radii, reporting bias",LR-B-MC,rain_r3max,-0.1744,-0.2281,-0.5264,0.0925,-0.0537,0.1100
+"catalogue radii, reporting bias",LR-B-MC,landcover,-0.1917,-0.0692,-0.2510,0.1500,0.1225,0.2100
+"catalogue radii, reporting bias",LR-B-MC,material,0.1949,0.0769,-0.0626,0.1891,-0.1181,0.1300
+"catalogue radii, reporting bias",LR-B-MC,dist_river,-0.0152,0.0402,-0.0966,0.1594,0.0555,0.7700
+"catalogue radii, reporting bias",LR-EM,slope,0.6393,0.5827,0.0987,0.9557,-0.0566,0.0100
+"catalogue radii, reporting bias",LR-EM,rain_map,0.7249,1.0259,0.6361,1.4431,0.3011,0.0000
+"catalogue radii, reporting bias",LR-EM,rain_r3max,-0.1744,-0.1187,-0.5161,0.2911,0.0556,0.2500
+"catalogue radii, reporting bias",LR-EM,landcover,-0.1917,1.4085,0.9778,1.8193,1.6002,1.0000
+"catalogue radii, reporting bias",LR-EM,material,0.1949,0.1868,-0.0812,0.4465,-0.0081,0.1200
+"catalogue radii, reporting bias",LR-EM,dist_river,-0.0152,-0.0534,-0.5796,0.5097,-0.0382,0.4300
+"catalogue radii, reporting bias",LR-MC,slope,0.6393,0.0682,-0.1062,0.2033,-0.5711,0.1900
+"catalogue radii, reporting bias",LR-MC,rain_map,0.7249,0.9782,0.6858,1.2561,0.2534,0.0000
+"catalogue radii, reporting bias",LR-MC,rain_r3max,-0.1744,-0.2529,-0.5328,0.0306,-0.0785,0.0600
+"catalogue radii, reporting bias",LR-MC,landcover,-0.1917,0.5395,0.3492,0.7348,0.7312,1.0000
+"catalogue radii, reporting bias",LR-MC,material,0.1949,0.0367,-0.0995,0.1611,-0.1582,0.3000
+"catalogue radii, reporting bias",LR-MC,dist_river,-0.0152,-0.0146,-0.1173,0.0895,0.0006,0.4000
